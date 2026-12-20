@@ -155,9 +155,40 @@ bool AudioEngine::start(int inputDevice,int outputDevice,int sampleRate,unsigned
 #endif
     // Dois streams independentes: combina WASAPI/ASIO/ALSA/CoreAudio conforme disponibilidade.
     // Exigem a MESMA taxa de amostragem; relógios independentes podem causar drift.
-    PaError e=Pa_OpenStream(&inStream_,&pIn,nullptr,sampleRate_,blockFrames_,paNoFlag,&AudioEngine::inputCallback,this);
+    // V2.7.15: WASAPI exclusive is refused by many devices and virtual cables (format, channel
+    // count, or "allow exclusive control" turned off in Windows). Try the other channel count,
+    // then fall back to shared mode and tell the user, instead of not starting at all.
+    exclusiveRefused_=0;exclusiveReason_.clear();
+    auto openIn=[&](bool exclusive,int channels){
+#ifdef _WIN32
+        wasapiIn.flags=exclusive?paWinWasapiExclusive:paWinWasapiAutoConvert;
+#else
+        (void)exclusive;
+#endif
+        inputChannels_=channels;pIn.channelCount=channels;inStream_=nullptr;
+        return Pa_OpenStream(&inStream_,&pIn,nullptr,sampleRate_,blockFrames_,paNoFlag,&AudioEngine::inputCallback,this);};
+    auto openOut=[&](bool exclusive,int channels){
+#ifdef _WIN32
+        wasapiOut.flags=exclusive?paWinWasapiExclusive:paWinWasapiAutoConvert;
+#else
+        (void)exclusive;
+#endif
+        outputChannels_=channels;pOut.channelCount=channels;outStream_=nullptr;
+        return Pa_OpenStream(&outStream_,nullptr,&pOut,sampleRate_,blockFrames_,paNoFlag,&AudioEngine::outputCallback,this);};
+    bool exclusiveIn=false,exclusiveOut=false;
+#ifdef _WIN32
+    exclusiveIn=wasapiExclusive_.load()&&pIn.hostApiSpecificStreamInfo;exclusiveOut=wasapiExclusive_.load()&&pOut.hostApiSpecificStreamInfo;
+#endif
+    const int wantIn=inputChannels_,wantOut=outputChannels_;
+    PaError e=openIn(exclusiveIn,wantIn);
+    if(e!=paNoError&&exclusiveIn){const PaError first=e;
+        if(wantIn==2)e=openIn(true,1);else if(in->maxInputChannels>=2)e=openIn(true,2);
+        if(e!=paNoError){e=openIn(false,wantIn);if(e==paNoError){exclusiveRefused_|=1;exclusiveReason_=Pa_GetErrorText(first);}}}
     if(e!=paNoError){error(std::string("Entrada: ")+Pa_GetErrorText(e));stop();return false;}
-    e=Pa_OpenStream(&outStream_,nullptr,&pOut,sampleRate_,blockFrames_,paNoFlag,&AudioEngine::outputCallback,this);
+    e=openOut(exclusiveOut,wantOut);
+    if(e!=paNoError&&exclusiveOut){const PaError first=e;
+        if(wantOut==2)e=openOut(true,1);else if(out->maxOutputChannels>=2)e=openOut(true,2);
+        if(e!=paNoError){e=openOut(false,wantOut);if(e==paNoError){exclusiveRefused_|=2;if(exclusiveReason_.empty())exclusiveReason_=Pa_GetErrorText(first);}}}
     if(e!=paNoError){error(std::string("Saída: ")+Pa_GetErrorText(e));stop();return false;}
     if(const auto* si=Pa_GetStreamInfo(inStream_)) baseInputLatency_=si->inputLatency;
     if(const auto* so=Pa_GetStreamInfo(outStream_)) baseOutputLatency_=so->outputLatency;

@@ -62,7 +62,12 @@ if errorlevel 1 (
  goto falhou
 )
 if exist "%SAIDA%\NRDSPStudio.exe" del "%SAIDA%\NRDSPStudio.exe" >> "%LOG%" 2>&1
-if not exist "%SAIDA%\Qt6Core.dll" windeployqt --release --no-translations "%SAIDA%\HamDSPStudio.exe" >> "%LOG%" 2>&1
+rem V2.7.15: o aviso de versao nova usa o Qt Network (e o plugin tls); instalar se faltar.
+set "DEPLOY="
+if not exist "%SAIDA%\Qt6Core.dll" set "DEPLOY=1"
+if not exist "%SAIDA%\Qt6Network.dll" set "DEPLOY=1"
+if not exist "%SAIDA%\tls" set "DEPLOY=1"
+if defined DEPLOY windeployqt --release --no-translations "%SAIDA%\HamDSPStudio.exe" >> "%LOG%" 2>&1
 echo [4/4] Testes automaticos...
 ctest --test-dir build --output-on-failure >> "%LOG%" 2>&1
 if errorlevel 1 (

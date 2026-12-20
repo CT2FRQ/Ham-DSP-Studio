@@ -9,7 +9,7 @@
 #include "audioengine.h"
 #include "meterballistics.h"
 #include <QElapsedTimer>
-class QBoxLayout;class NrTabBar;class ChainWidget;class QSplitter;class QComboBox;class QLabel;class QToolButton;class QPushButton;class QCheckBox;class QSlider;class QProgressBar;class QTabBar;class QStackedWidget;class QDialog;class QTabWidget;class ScopeWidget;
+class QBoxLayout;class QNetworkAccessManager;class NrTabBar;class ChainWidget;class QSplitter;class QComboBox;class QLabel;class QToolButton;class QPushButton;class QCheckBox;class QSlider;class QProgressBar;class QTabBar;class QStackedWidget;class QDialog;class QTabWidget;class ScopeWidget;
 struct ParamDef {QString key,label;int mode,id;double value,minimum,maximum,step;int decimals;QStringList choices;bool supported=true;};
 class MainWindow final:public QMainWindow {
  Q_OBJECT
@@ -19,6 +19,7 @@ public:
  bool applyProfile(const QJsonObject&,QString* error=nullptr);
  bool runUiTests(const QString& directory);
  void selectMode(int);
+ void startServices(); // V2.7.15: update check and desktop shortcut, only in normal use (not in tests)
 private:
  std::unique_ptr<AudioEngine> audio_;
  uint64_t lastRecoverySeen_=0;
@@ -57,5 +58,7 @@ private:
  QString profileDir()const;QString modelPath()const;
  QJsonObject controlsJson()const;
  void routeLock(bool running);void refreshHelp();
+ QLabel* version_=nullptr;QNetworkAccessManager* net_=nullptr;QJsonObject appState_;
+ void applyPanelVisibility();void loadAppState();void saveAppState();void updateVersionLabel();void checkForUpdate(bool manual);void checkDesktopShortcut();
 protected:bool eventFilter(QObject*,QEvent*)override;void resizeEvent(QResizeEvent*)override;void showEvent(QShowEvent*)override;void closeEvent(QCloseEvent*)override;
 };

@@ -1,5 +1,13 @@
 # Alterações
 
+## V2.7.15 (20/12/2026)
+
+- **WASAPI exclusivo:** se o dispositivo ou o Windows recusar o modo exclusivo, o programa tenta com o outro número de canais e, se ainda falhar, arranca em modo partilhado e avisa (antes não arrancava, com "invalid sample rate").
+- **Aviso de versão nova:** uma vez por dia o programa vê as Releases no GitHub. Se houver versão nova, a versão no topo da janela fica a vermelho e um clique abre a página. Desliga-se em Definições → Geral, onde também há "Procurar agora".
+- **Painéis da janela principal:** em Definições → Geral escolhe-se que painéis aparecem (Notch, NB, Sintonia SSB, Filtros NR, RX Leveler, Gate, AGC). Esconder um painel não desliga a função.
+- **Atalho no ambiente de trabalho:** na primeira vez que o programa abre numa pasta, oferece criar o atalho ou, se já houver um para outra versão, pô-lo a abrir esta. Pergunta só uma vez por pasta (guardado em `config\app_state.json`).
+- Compilar: o `COMPILAR.cmd` volta a instalar as DLL do Qt se faltar o Qt Network (preciso para o aviso de versão nova).
+
 ## V2.7.14 (20/12/2026)
 
 - **NB adaptativo:** mede sozinho onde acaba o áudio do rádio (2,9, 4, 5 kHz…, pela média do espetro de entrada) e só procura estalidos dentro dessa banda, na parte de cima dela (de 40 % a 95 % do limite). Antes olhava sobretudo para cima dos 3 kHz, onde um filtro estreito só deixa o ruído da placa, e com sensibilidades baixas inventava ritmos.

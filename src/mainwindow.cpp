@@ -68,6 +68,10 @@
 #include <QContextMenuEvent>
 #include <cmath>
 #include <algorithm>
+#include <QNetworkAccessManager>
+#include <QNetworkReply>
+#include <QNetworkRequest>
+#include "updatecheck.h"
 namespace {
 class GuardedSettings final:public QDialog {public:using QDialog::QDialog;std::function<bool()> permitClose;void done(int result)override{if(!permitClose||permitClose())QDialog::done(result);}};
 QString tx(const QString& source){return QCoreApplication::translate("MainWindow",source.toUtf8().constData());}
@@ -264,7 +268,7 @@ QWidget* MainWindow::number(const ParamDef& d){
 void MainWindow::build(){
  setWindowTitle(tx("Ham DSP Studio · %1 · compilado %2").arg(nrVersion(),nrBuildStamp()));setMinimumSize(600,360);auto* mainGrip=new QSizeGrip(this);mainGrip->setObjectName("mainResizeGrip");mainGrip->setFixedSize(22,22);mainGrip->setToolTip(tx("Arrastar para redimensionar a janela."));mainGrip->show();
  auto* root=new MaterialSurface;root->setObjectName("root");auto* layout=new QVBoxLayout(root);layout->setContentsMargins(10,8,10,8);layout->setSpacing(6);setCentralWidget(root);
- auto* callsign=new QLabel("CT2FRQ");callsign->setObjectName("callsign");auto* brand=new QWidget;auto* brandLayout=new QHBoxLayout(brand);brandLayout->setContentsMargins(0,0,0,0);brandLayout->setSpacing(7);auto* title=new QLabel("HAM DSP STUDIO");title->setObjectName("title");brandLayout->addWidget(title);
+ auto* callsign=new QLabel("CT2FRQ");callsign->setObjectName("callsign");auto* brand=new QWidget;auto* brandLayout=new QHBoxLayout(brand);brandLayout->setContentsMargins(0,0,0,0);brandLayout->setSpacing(7);auto* title=new QLabel("HAM DSP STUDIO");title->setObjectName("title");brandLayout->addWidget(title);version_=new QLabel;version_->setObjectName("versionLabel");version_->setTextFormat(Qt::RichText);connect(version_,&QLabel::linkActivated,this,[](const QString& link){QDesktopServices::openUrl(QUrl(link));});brandLayout->addWidget(version_,0,Qt::AlignBottom);
  auto* transport=new QWidget;auto* header=new QHBoxLayout(transport);header->setContentsMargins(0,0,0,0);header->setSpacing(6);state_=textLabel("Stopped");state_->setObjectName("engineState");header->addWidget(state_);
  auto* refresh=new QToolButton;refresh->setText("↻");refresh->setToolTip(tx("Refresh devices"));refresh->setProperty("sourceTooltip","Refresh devices");connect(refresh,&QToolButton::clicked,this,[this]{if(audio_->running()){status_->setText(tx("Parar o áudio para procurar dispositivos novos."));return;}audio_->rescanDevices();refreshDevices();});header->addWidget(refresh);
  start_=button("Start audio");start_->setObjectName("startAudio");connect(start_,&QPushButton::clicked,this,[this]{startStop();});header->addWidget(start_);
@@ -393,8 +397,8 @@ void MainWindow::build(){
  auto* autoHelp=textLabel("OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings.");autoHelp->setObjectName("autoHelp");av->addWidget(autoHelp);
  auto* relearn=button("Relearn noise");relearn->setObjectName("relearnNoise");relearn->setToolTip(tx("Rebuild the noise reference from incoming audio. Use a pause with real background noise; digital silence cannot calibrate the radio noise."));connect(relearn,&QPushButton::clicked,this,[this]{audio_->relearnNoise();});relearn->setProperty("prominentAction",true);filterFlow->addWidget(relearn);
  parameters_->addWidget(autoPage);
- auto* inputReset=button("Defaults");inputReset->setObjectName("defaults/input");connect(inputReset,&QPushButton::clicked,this,[this]{loading_=true;for(auto k:defaults_.keys())if(k.startsWith("agc/"))setValue(k,defaults_[k]);loading_=false;applyControls();});agcHeader->addWidget(inputReset,0,Qt::AlignTop);auto* inputCard=card(inputContent);inputCard->setProperty("functionKey","agc");addFoldButton("agc",agcHeader,agcDetails);
- connect(tabs_,&QTabBar::currentChanged,this,[this](int i){selectMode(i==1?7:(i>1?i-1:0));});connect(tabs_,&QTabBar::tabBarClicked,this,[this](int i){clickNrTab(i,tabs_->clickedSelectedTab());});nrLayout->addWidget(parameters_);auto* nrCard=card(nrContent);nrCard->setProperty("functionKey","nr");nrCard->setProperty("nrPanel",true);addFoldButton("nr",filterHeader,parameters_);
+ auto* inputReset=button("Defaults");inputReset->setObjectName("defaults/input");connect(inputReset,&QPushButton::clicked,this,[this]{loading_=true;for(auto k:defaults_.keys())if(k.startsWith("agc/"))setValue(k,defaults_[k]);loading_=false;applyControls();});agcHeader->addWidget(inputReset,0,Qt::AlignTop);auto* inputCard=card(inputContent);inputCard->setProperty("functionKey","agc");inputCard->setProperty("panelKey","agc");addFoldButton("agc",agcHeader,agcDetails);
+ connect(tabs_,&QTabBar::currentChanged,this,[this](int i){selectMode(i==1?7:(i>1?i-1:0));});connect(tabs_,&QTabBar::tabBarClicked,this,[this](int i){clickNrTab(i,tabs_->clickedSelectedTab());});nrLayout->addWidget(parameters_);auto* nrCard=card(nrContent);nrCard->setProperty("functionKey","nr");nrCard->setProperty("nrPanel",true);nrCard->setProperty("panelKey","nr");addFoldButton("nr",filterHeader,parameters_);
  {// V27.6: notch before every filter, as in Thetis: automatic (ANF) and manual (right-click on the spectrum).
   auto* content=new QWidget;auto* nv=new QVBoxLayout(content);nv->setContentsMargins(0,0,0,0);auto* nh=new QHBoxLayout;
   auto* autoOn=caption(new QCheckBox,"Notch automático (ANF)");bind("notch/auto",autoOn,false);nh->addWidget(autoOn);
@@ -409,7 +413,7 @@ void MainWindow::build(){
   auto* mf=new QWidget;auto* mflow=new FlowLayout(mf,10);
   for(int i=1;i<=4;i++){mflow->addWidget(number({QString("notch/f%1").arg(i).toUtf8().constData(),QString("Notch %1 (Hz)").arg(i).toUtf8().constData(),0,-1,0,0,20000,1,0,{}}));mflow->addWidget(number({QString("notch/w%1").arg(i).toUtf8().constData(),"Largura (Hz)",0,-1,60,5,500,5,0,{}}));}
   bv->addWidget(mf);bv->addWidget(textLabel("Botão direito no espetro ou nas barras para pôr um notch nessa frequência. 0 Hz = notch desligado."));
-  nv->addWidget(body);addFoldButton("notch",nh,body);auto* notchCard=card(content);notchCard->setProperty("functionKey","notch");v->addWidget(notchCard);
+  nv->addWidget(body);addFoldButton("notch",nh,body);auto* notchCard=card(content);notchCard->setProperty("functionKey","notch");notchCard->setProperty("panelKey","notch");v->addWidget(notchCard);
  }
  {// V27.8: predictive blanker for repetitive clicks, with a report of every rhythm found.
   auto* content=new QWidget;auto* bv=new QVBoxLayout(content);bv->setContentsMargins(0,0,0,0);auto* bh=new QHBoxLayout;
@@ -419,7 +423,7 @@ void MainWindow::build(){
   fl->addWidget(number({"nb/threshold","Sensibilidade (dB acima do normal)",0,-1,12,10,30,1,0,{}}));fl->addWidget(number({"nb/width","Largura do corte (ms, 0 = automática)",0,-1,0,0,10,0.5,1,{}}));bl->addWidget(fw);
   auto* log=new QLabel;log->setObjectName("nbLog");log->setWordWrap(true);bl->addWidget(log);
   bl->addWidget(textLabel("Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som. Só olha para a banda que o rádio deixa passar, medida sozinha no espetro da entrada."));
-  bv->addWidget(body);addFoldButton("nb",bh,body);auto* nbCard=card(content);nbCard->setProperty("functionKey","nb");v->addWidget(nbCard);
+  bv->addWidget(body);addFoldButton("nb",bh,body);auto* nbCard=card(content);nbCard->setProperty("functionKey","nb");nbCard->setProperty("panelKey","nb");v->addWidget(nbCard);
  }
  {// V27.7: SSB tuning correction, from the audio alone.
   auto* content=new QWidget;auto* tv=new QVBoxLayout(content);tv->setContentsMargins(0,0,0,0);auto* th=new QHBoxLayout;
@@ -429,20 +433,23 @@ void MainWindow::build(){
   tflow->addWidget(number({"tune/method","Correção",0,-1,2,1,2,1,0,{"Manual","Automática"}}));
   tflow->addWidget(number({"tune/manual","Deslocamento manual (Hz)",0,-1,0,-500,500,5,0,{}}));
   tflow->addWidget(number({"tune/release","Voltar a zero após (s, 0 = nunca)",0,-1,5,0,30,1,0,{}}));
-  tv->addWidget(body);addFoldButton("tune",th,body);auto* tuneCard=card(content);tuneCard->setProperty("functionKey","tune");v->addWidget(tuneCard);
+  tv->addWidget(body);addFoldButton("tune",th,body);auto* tuneCard=card(content);tuneCard->setProperty("functionKey","tune");tuneCard->setProperty("panelKey","tune");v->addWidget(tuneCard);
  }
  v->addWidget(nrCard);
  auto* levelerContent=new QWidget;auto* lv=new QVBoxLayout(levelerContent);lv->setContentsMargins(0,0,0,0);auto* lh=new QHBoxLayout;
  auto* enabled=caption(new QCheckBox,"RX Leveler · after NR");bind("leveler/enabled",enabled,false);lh->addWidget(enabled);levelerGain_=new QLabel;levelerGain_->setWordWrap(true);lh->addWidget(levelerGain_,1);auto* reset=button("Defaults");reset->setObjectName("defaults/leveler");connect(reset,&QPushButton::clicked,this,[this]{loading_=true;for(const auto& key:defaults_.keys())if(key.startsWith("leveler/"))setValue(key,defaults_[key]);loading_=false;applyControls();});lh->addWidget(reset,0,Qt::AlignTop);lv->addLayout(lh);
  auto* lf=new QWidget;auto* lflow=new FlowLayout(lf,10);
  const QList<ParamDef> ldefs={{"leveler/target","Target (dBFS)",0,-1,-20,-40,-6,1,0,{}},{"leveler/boost","Maximum boost (dB)",0,-1,12,0,30,1,0,{}},{"leveler/gate","Boost threshold (dBFS)",0,-1,-52,-85,-20,1,0,{}},{"leveler/attack","Attack (ms)",0,-1,25,1,500,1,0,{}},{"leveler/release","Release (ms)",0,-1,400,20,5000,10,0,{}},{"leveler/hang","Hold / Hang (ms)",0,-1,0,0,3000,10,0,{}}};
- for(const auto& d:ldefs)lflow->addWidget(number(d));lv->addWidget(lf);addFoldButton("leveler",lh,lf);auto* levelerCard=card(levelerContent);levelerCard->setProperty("functionKey","leveler");v->addWidget(levelerCard);auto* gateContent=new QWidget;auto* gv=new QVBoxLayout(gateContent);gv->setContentsMargins(0,0,0,0);auto* gh=new QHBoxLayout;auto* gateEnable=caption(new QCheckBox,"Soft output gate");bind("gate/enabled",gateEnable,false);gh->addWidget(gateEnable);auto* gateStatus=new QLabel;gateStatus->setObjectName("gateStatus");gh->addWidget(gateStatus,1);auto* gateDefaults=button("Defaults");gateDefaults->setObjectName("defaults/gate");gh->addWidget(gateDefaults,0,Qt::AlignTop);connect(gateDefaults,&QPushButton::clicked,this,[this]{loading_=true;for(const auto& key:defaults_.keys())if(key.startsWith("gate/"))setValue(key,defaults_[key]);loading_=false;applyControls();});gv->addLayout(gh);
+ for(const auto& d:ldefs)lflow->addWidget(number(d));lv->addWidget(lf);addFoldButton("leveler",lh,lf);auto* levelerCard=card(levelerContent);levelerCard->setProperty("functionKey","leveler");levelerCard->setProperty("panelKey","leveler");v->addWidget(levelerCard);auto* gateContent=new QWidget;auto* gv=new QVBoxLayout(gateContent);gv->setContentsMargins(0,0,0,0);auto* gh=new QHBoxLayout;auto* gateEnable=caption(new QCheckBox,"Soft output gate");bind("gate/enabled",gateEnable,false);gh->addWidget(gateEnable);auto* gateStatus=new QLabel;gateStatus->setObjectName("gateStatus");gh->addWidget(gateStatus,1);auto* gateDefaults=button("Defaults");gateDefaults->setObjectName("defaults/gate");gh->addWidget(gateDefaults,0,Qt::AlignTop);connect(gateDefaults,&QPushButton::clicked,this,[this]{loading_=true;for(const auto& key:defaults_.keys())if(key.startsWith("gate/"))setValue(key,defaults_[key]);loading_=false;applyControls();});gv->addLayout(gh);
  auto* gateFields=new QWidget;gateFields->setObjectName("gateFields");auto* gf=new FlowLayout(gateFields,10);
- const QList<ParamDef> gdefs={{"gate/threshold","Gate threshold (dBFS)",0,-1,-50,-95,-10,1,0,{}},{"gate/hysteresis","Hysteresis (dB)",0,-1,4,.5,20,.5,1,{}},{"gate/hold","Gate hold (ms)",0,-1,180,0,3000,10,0,{}},{"gate/attack","Attack (ms)",0,-1,5,1,100,1,0,{}},{"gate/release","Release (ms)",0,-1,180,10,3000,10,0,{}},{"gate/depth","Gate attenuation (dB)",0,-1,18,0,60,1,0,{}}};for(const auto& d:gdefs)gf->addWidget(number(d));gv->addWidget(gateFields);auto* gateCard=card(gateContent);gateCard->setProperty("functionKey","leveler");addFoldButton("gate",gh,gateFields);v->addWidget(gateCard);v->addWidget(inputCard);
+ const QList<ParamDef> gdefs={{"gate/threshold","Gate threshold (dBFS)",0,-1,-50,-95,-10,1,0,{}},{"gate/hysteresis","Hysteresis (dB)",0,-1,4,.5,20,.5,1,{}},{"gate/hold","Gate hold (ms)",0,-1,180,0,3000,10,0,{}},{"gate/attack","Attack (ms)",0,-1,5,1,100,1,0,{}},{"gate/release","Release (ms)",0,-1,180,10,3000,10,0,{}},{"gate/depth","Gate attenuation (dB)",0,-1,18,0,60,1,0,{}}};for(const auto& d:gdefs)gf->addWidget(number(d));gv->addWidget(gateFields);auto* gateCard=card(gateContent);gateCard->setProperty("functionKey","leveler");gateCard->setProperty("panelKey","gate");addFoldButton("gate",gh,gateFields);v->addWidget(gateCard);v->addWidget(inputCard);
  status_=textLabel("Ready. Select a safe input and output route.");status_->setObjectName("statusMessage");v->addStretch(1);scroll->setWidget(body);layout->addWidget(scroll,1);layout->addWidget(status_); // always visible, never scrolled away
  // Visualization numeric settings also live in the profile registry.
  auto hiddenNumber=[&](const QString& key,double def,double min,double max,double step,int decimals){auto* n=new Numeric(this);n->setRange(min,max);n->setDecimals(decimals);n->setSingleStep(step);bind(key,n,def);n->hide();};
  auto* helpEnabled=new QCheckBox(this);bind("ui/tooltips",helpEnabled,true);helpEnabled->hide();
+ // V2.7.15: new-version check and the panels shown in the main window.
+ auto* updateCheck=new QCheckBox(this);bind("update/check",updateCheck,true);updateCheck->hide();
+ for(const char* panel:{"notch","nb","tune","nr","leveler","gate","agc"}){auto* shown=new QCheckBox(this);bind(QString("ui/panel/")+panel,shown,true);shown->hide();}
  auto* autoContrast=new QCheckBox(this);bind("appearance/autoContrast",autoContrast,true);autoContrast->hide();
  auto hiddenChoice=[&](const QString& key,const QStringList& labels,const QList<QVariant>& values,QVariant initial){auto* c=new QComboBox(this);for(int i=0;i<labels.size();i++)c->addItem(tx(labels[i]),values[i]);c->setProperty("sourceItems",labels);bind(key,c,initial);c->hide();};
  hiddenChoice("appearance/material",{"Cor do tema","Carbono cinzento","Preto","Alumínio escovado","Metálico","Granito negro","Mármore rosa","Imagem personalizada"},{0,1,2,3,4,5,6,7},0);auto* backgroundFile=new QLineEdit(this);bind("appearance/backgroundFile",backgroundFile,QString());backgroundFile->hide();
@@ -470,7 +477,7 @@ QString MainWindow::modelPath()const {
  if(choice==2)return dir.filePath("models/rnnoise_weights_small.bin");if(choice==3)return dir.filePath("models/rnnoise_weights_large.bin");
  return choice==1?dir.filePath(value("nr3/file").toString()):QString();
 }
-void MainWindow::applyControls(){if(controls_.contains("nb/enabled"))audio_->setBlanker(value("nb/enabled").toBool(),value("nb/threshold").toDouble(),value("nb/width").toDouble());if(controls_.contains("tune/method")){audio_->setSsbTune(value("tune/enabled").toBool()?value("tune/method").toInt():0,value("tune/manual").toDouble(),value("tune/release").toDouble());controls_["tune/manual"]->setEnabled(value("tune/method").toInt()==1);controls_["tune/release"]->setEnabled(value("tune/method").toInt()==2);}if(controls_.contains("notch/auto")){audio_->setAutoNotch(value("notch/auto").toBool(),value("notch/taps").toInt(),value("notch/delay").toInt(),value("notch/gain").toDouble(),value("notch/leak").toDouble());int n=0;if(value("notch/manual").toBool())for(int i=1;i<=4;i++){const double f=value(QString("notch/f%1").arg(i)).toDouble();if(f>0)audio_->setManualNotch(n++,f,value(QString("notch/w%1").arg(i)).toDouble());}audio_->setManualNotchCount(n);if(auto* st=findChild<QLabel*>("notchStatus"))st->setText(tx("%1 manuais%2").arg(n).arg(value("notch/auto").toBool()?tx(" · automático ligado"):""));}if(tabs_&&controls_.contains("nr2/plus"))tabs_->setTabText(3,value("nr2/plus").toDouble()>0?"NR2+":"NR2");
+void MainWindow::applyControls(){applyPanelVisibility();if(controls_.contains("nb/enabled"))audio_->setBlanker(value("nb/enabled").toBool(),value("nb/threshold").toDouble(),value("nb/width").toDouble());if(controls_.contains("tune/method")){audio_->setSsbTune(value("tune/enabled").toBool()?value("tune/method").toInt():0,value("tune/manual").toDouble(),value("tune/release").toDouble());controls_["tune/manual"]->setEnabled(value("tune/method").toInt()==1);controls_["tune/release"]->setEnabled(value("tune/method").toInt()==2);}if(controls_.contains("notch/auto")){audio_->setAutoNotch(value("notch/auto").toBool(),value("notch/taps").toInt(),value("notch/delay").toInt(),value("notch/gain").toDouble(),value("notch/leak").toDouble());int n=0;if(value("notch/manual").toBool())for(int i=1;i<=4;i++){const double f=value(QString("notch/f%1").arg(i)).toDouble();if(f>0)audio_->setManualNotch(n++,f,value(QString("notch/w%1").arg(i)).toDouble());}audio_->setManualNotchCount(n);if(auto* st=findChild<QLabel*>("notchStatus"))st->setText(tx("%1 manuais%2").arg(n).arg(value("notch/auto").toBool()?tx(" · automático ligado"):""));}if(tabs_&&controls_.contains("nr2/plus"))tabs_->setTabText(3,value("nr2/plus").toDouble()>0?"NR2+":"NR2");
  if(loading_||!gainIn_||!gainOut_||!tabs_||!controls_.contains("leveler/release"))return;
  if(value("visual/waterFloor").toDouble()>=value("visual/waterCeiling").toDouble())setValue("visual/waterCeiling",value("visual/waterFloor").toDouble()+1);
  for(auto* fold:findChildren<QToolButton*>())if(fold->property("foldBody").isValid()){auto* body=qobject_cast<QWidget*>(fold->property("foldBody").value<QObject*>());if(body)body->setVisible(!fold->isChecked());fold->setArrowType(fold->isChecked()?Qt::RightArrow:Qt::DownArrow);}
@@ -561,7 +568,9 @@ void MainWindow::startStop(){
  if(mode_==3&&value("nr3/model").toInt()!=0&&!QFileInfo::exists(modelPath())){startProblem(tx("External model file not found"));return;}
  applyControls();
  if(!audio_->start(input_->currentData().toInt(),output_->currentData().toInt(),value("audio/rate").toInt(),value("audio/buffer").toUInt(),value("audio/prefill").toUInt())){const QString problem=QString::fromStdString(audio_->lastError());routeLock(false);startProblem(problem);return;}
- routeLock(true);status_->setText(tx("Audio running. Latency is estimated, not measured by loopback."));if(recordArmed_)toggleRecording();
+ routeLock(true);status_->setText(tx("Audio running. Latency is estimated, not measured by loopback."));
+ if(const int refused=audio_->exclusiveRefused()){const QString where=refused==3?tx("entrada e saída"):refused==1?tx("entrada"):tx("saída");const QString notice=tx("O dispositivo ou o Windows recusou o WASAPI exclusivo na %1 (%2). O áudio arrancou em modo partilhado. Ver nas propriedades do dispositivo, separador Avançadas: \"Permitir que as aplicações assumam o controlo exclusivo\".").arg(where,QString::fromStdString(audio_->exclusiveReason()));status_->setText(notice);if(isVisible()){auto* box=new QMessageBox(QMessageBox::Information,"Ham DSP Studio",notice,QMessageBox::Ok,this);box->setObjectName("exclusiveRefused");box->setAttribute(Qt::WA_DeleteOnClose);box->open();}}
+ if(recordArmed_)toggleRecording();
 }
 void MainWindow::updateAudio(){
  const bool running=audio_->running();const auto s=audio_->stats();updateRecording();
@@ -787,7 +796,7 @@ void MainWindow::showSettings(const QString& section){
  auto numeric=[&](QVBoxLayout* parent,const QString& key,const QString& label){auto* source=qobject_cast<QDoubleSpinBox*>(controls_[key]);auto* n=new Numeric;n->setObjectName("settings/"+key);n->setRange(source->minimum(),source->maximum());n->setDecimals(source->decimals());n->setSingleStep(source->singleStep());n->setValue(source->value());n->setToolTip(source->toolTip());auto* row=new QHBoxLayout;row->addWidget(textLabel(label),1);row->addWidget(n);parent->addLayout(row);connect(n,QOverload<double>::of(&QDoubleSpinBox::valueChanged),&dialog,[this,key](double x){if(!controls_[key]->isEnabled())return;setValue(key,x);applyControls();});return n;};
  auto combo=[&](QVBoxLayout* parent,const QString& key,const QString& label){auto* source=qobject_cast<QComboBox*>(controls_[key]);auto* c=new QComboBox;c->setObjectName("settings/"+key);for(int i=0;i<source->count();i++)c->addItem(source->itemText(i),source->itemData(i));c->setCurrentIndex(source->currentIndex());c->setEnabled(source->isEnabled());c->setToolTip(source->toolTip());auto* row=new QHBoxLayout;row->addWidget(textLabel(label),1);row->addWidget(c);parent->addLayout(row);connect(c,QOverload<int>::of(&QComboBox::currentIndexChanged),&dialog,[this,key,c](int){if(!controls_[key]->isEnabled())return;setValue(key,c->currentData());applyControls();});return c;};
  QStringList names={"General","Appearance and colors","Language","Visualizations","Profiles","Gravação","Advanced / Diagnostics"};tabs->setProperty("sourceTabs",names);
- auto* general=page(names[0]);general->addWidget(new QLabel(tx("Ham DSP Studio · %1 · compilado %2").arg(nrVersion(),nrBuildStamp())));{const QString folder=userDir_.isEmpty()?configDir_:userDir_;{auto* where=new QLabel(tx("As definições (entrada, saída e todas as opções) são guardadas sozinhas ao fechar, em:")+"\n"+QDir::toNativeSeparators(folder)+"\n"+tx("Os perfis ficam na subpasta Perfis. Novas versões usam a mesma pasta."));where->setWordWrap(true);general->addWidget(where);}auto* open=button("Abrir pasta das definições");open->setObjectName("openSettingsFolder");general->addWidget(open);connect(open,&QPushButton::clicked,this,[folder]{QDesktopServices::openUrl(QUrl::fromLocalFile(folder));});}general->addWidget(textLabel("Settings and JSON profiles are portable. Audio never starts automatically."));checkbox(general,"ui/tooltips","Show parameter help balloons");general->addStretch();
+ auto* general=page(names[0]);general->addWidget(new QLabel(tx("Ham DSP Studio · %1 · compilado %2").arg(nrVersion(),nrBuildStamp())));{const QString folder=userDir_.isEmpty()?configDir_:userDir_;{auto* where=new QLabel(tx("As definições (entrada, saída e todas as opções) são guardadas sozinhas ao fechar, em:")+"\n"+QDir::toNativeSeparators(folder)+"\n"+tx("Os perfis ficam na subpasta Perfis. Novas versões usam a mesma pasta."));where->setWordWrap(true);general->addWidget(where);}auto* open=button("Abrir pasta das definições");open->setObjectName("openSettingsFolder");general->addWidget(open);connect(open,&QPushButton::clicked,this,[folder]{QDesktopServices::openUrl(QUrl::fromLocalFile(folder));});}general->addWidget(textLabel("Settings and JSON profiles are portable. Audio never starts automatically."));checkbox(general,"ui/tooltips","Show parameter help balloons");{auto* panels=group(general,"Painéis na janela principal");panels->addWidget(textLabel("Esconder um painel não desliga a função: o que estiver ligado continua a funcionar."));const QList<QPair<QString,QString>> shown={{"notch","Notch"},{"nb","NB adaptativo"},{"tune","Sintonia SSB"},{"nr","Filtros NR"},{"leveler","RX Leveler"},{"gate","Soft output gate"},{"agc","AGC WDSP"}};for(const auto& p:shown)checkbox(panels,"ui/panel/"+p.first,p.second);auto* updates=group(general,"Versões novas");checkbox(updates,"update/check","Procurar versões novas no GitHub uma vez por dia");auto* now=button("Procurar agora");now->setObjectName("checkUpdateNow");updates->addWidget(now);connect(now,&QPushButton::clicked,this,[this]{checkForUpdate(true);});}general->addStretch();
  auto* appearance=page(names[1]);auto* schemes=new QComboBox;QStringList schemeNames={"Orange and black","SDR turquoise","Midnight blue","Graphite"};for(const auto& name:schemeNames)schemes->addItem(tx(name));schemes->setProperty("sourceItems",schemeNames);appearance->addWidget(schemes);checkbox(appearance,"appearance/autoContrast","Automatic text contrast");
  auto* backgrounds=group(appearance,"Fundos e bordas");
  auto* materialChoice=combo(backgrounds,"appearance/material","Material do fundo");connect(materialChoice,QOverload<int>::of(&QComboBox::currentIndexChanged),&dialog,[this]{applyTheme();});
@@ -1018,4 +1027,67 @@ void MainWindow::updateRecording(){
  if(r.active()&&!recordingWasActive_)recordingBlink_.start();recordingWasActive_=r.active();record_->setEnabled(true);recordPause_->setEnabled(r.active());recordStop_->setEnabled(r.active());recordPause_->setText(r.paused()?tx("Continuar"):tx("Pausa"));recordPause_->setStyleSheet(r.active()&&r.paused()&&(!recordingBlink_.isValid()||(recordingBlink_.elapsed()/1000)%2==0)?"QToolButton{background:#cc8a15;color:#111111;border:2px solid #ffca52;}":"");bool red=r.active()&&!r.paused()&&(!recordingBlink_.isValid()||(recordingBlink_.elapsed()/1000)%2==0);record_->setStyleSheet(red?"QToolButton{background:#ba232b;color:white;border:2px solid #ff5151;}":r.active()||recordArmed_?"QToolButton{border:2px solid #ff5151;}":"");record_->setText(recordArmed_&&!r.active()?"REC ⏳":"REC");
  uint64_t frames=std::max(r.frames(0),r.frames(1));int seconds=int(frames/std::max(1,r.sampleRate()));recordStop_->setText(QString("Stop %1:%2:%3").arg(seconds/3600,2,10,QChar('0')).arg((seconds/60)%60,2,10,QChar('0')).arg(seconds%60,2,10,QChar('0')));
  for(auto it=controls_.begin();it!=controls_.end();++it)if(it.key().startsWith("recording/"))it.value()->setEnabled(!r.active());if(!r.active()){controls_["recording/bitrate"]->setEnabled(value("recording/format").toInt()==2);controls_["recording/bits"]->setEnabled(value("recording/format").toInt()!=2);controls_["recording/channels"]->setEnabled(value("recording/taps").toInt()!=4);controls_["recording/sync"]->setEnabled(value("recording/taps").toInt()>=3);controls_["recording/maxMinutes"]->setEnabled(value("recording/timePreset").toInt()<0);}
+}
+
+// V2.7.15: panels chosen in Definições → Geral. Hiding a panel does not turn its function off.
+void MainWindow::applyPanelVisibility(){
+ for(auto* frame:findChildren<QFrame*>()){const QVariant panel=frame->property("panelKey");if(!panel.isValid())continue;const QString key="ui/panel/"+panel.toString();if(controls_.contains(key))frame->setVisible(value(key).toBool());}
+}
+// Small file next to session.json for things that are not settings (last update check, shortcut).
+void MainWindow::loadAppState(){QFile file(configDir_+"/app_state.json");if(file.open(QIODevice::ReadOnly)){const auto doc=QJsonDocument::fromJson(file.readAll());if(doc.isObject())appState_=doc.object();}}
+void MainWindow::saveAppState(){QSaveFile file(configDir_+"/app_state.json");if(file.open(QIODevice::WriteOnly)){file.write(QJsonDocument(appState_).toJson(QJsonDocument::Indented));file.commit();}}
+void MainWindow::startServices(){
+ loadAppState();updateVersionLabel();
+ QTimer::singleShot(1500,this,[this]{checkDesktopShortcut();});
+ QTimer::singleShot(8000,this,[this]{checkForUpdate(false);});
+ auto* daily=new QTimer(this);daily->setInterval(60*60*1000);connect(daily,&QTimer::timeout,this,[this]{checkForUpdate(false);});daily->start();
+}
+void MainWindow::updateVersionLabel(){
+ if(!version_)return;const QString tag=appState_.value("updateLatestTag").toString(),url=appState_.value("updateLatestUrl").toString();
+ if(value("update/check").toBool()&&releaseNewer(tag,nrVersion())&&url.startsWith("https://github.com/")){
+  version_->setText(QString("<a href=\"%1\" style=\"color:#ff3b3b;text-decoration:none;font-weight:700;\">%2 → %3</a>").arg(url.toHtmlEscaped(),QString(nrVersion()),tag.toHtmlEscaped()));
+  version_->setToolTip(tx("Versão nova no GitHub: %1. Clica para abrir a página da versão.").arg(tag));version_->setCursor(Qt::PointingHandCursor);
+ }else{version_->setText(QString("<span style=\"color:#8a8a8a;\">%1</span>").arg(nrVersion()));version_->setToolTip({});version_->unsetCursor();}
+}
+void MainWindow::checkForUpdate(bool manual){
+ if(!manual){if(!value("update/check").toBool())return;const auto last=QDateTime::fromString(appState_.value("updateLastCheck").toString(),Qt::ISODate);if(last.isValid()&&last.secsTo(QDateTime::currentDateTimeUtc())<23*3600)return;}
+ if(!net_)net_=new QNetworkAccessManager(this);
+ QNetworkRequest request(QUrl("https://api.github.com/repos/CT2FRQ/Ham-DSP-Studio/releases?per_page=30"));
+ request.setHeader(QNetworkRequest::UserAgentHeader,QString("HamDSPStudio/")+nrVersion());request.setRawHeader("Accept","application/vnd.github+json");request.setTransferTimeout(20000);
+ if(manual)status_->setText(tx("A procurar versões novas no GitHub…"));
+ auto* reply=net_->get(request);
+ connect(reply,&QNetworkReply::finished,this,[this,reply,manual]{
+  reply->deleteLater();
+  if(reply->error()!=QNetworkReply::NoError){if(manual)status_->setText(tx("Não foi possível ver as versões no GitHub: %1").arg(reply->errorString()));return;}
+  const ReleaseInfo best=newestRelease(reply->readAll());
+  appState_["updateLastCheck"]=QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
+  if(!best.tag.isEmpty()){appState_["updateLatestTag"]=best.tag;appState_["updateLatestUrl"]=best.url;}
+  saveAppState();updateVersionLabel();
+  if(manual)status_->setText(releaseNewer(best.tag,nrVersion())?tx("Há uma versão nova: %1. Clica na versão, no topo da janela, para abrir a página.").arg(best.tag):tx("Tens a versão mais recente (%1).").arg(nrVersion()));
+ });
+}
+// V2.7.15: once per program folder, offer a desktop shortcut (or to point the old one at this version).
+void MainWindow::checkDesktopShortcut(){
+#ifdef Q_OS_WIN
+ const QString exe=QDir::toNativeSeparators(QCoreApplication::applicationFilePath()),dir=QDir::toNativeSeparators(QCoreApplication::applicationDirPath());
+ if(appState_.value("shortcutCheckedDir").toString().compare(dir,Qt::CaseInsensitive)==0)return;
+ const QString desktop=QStandardPaths::writableLocation(QStandardPaths::DesktopLocation);if(desktop.isEmpty()||!QDir(desktop).exists())return;
+ QString ours,older,olderTarget;
+ for(const auto& info:QDir(desktop).entryInfoList({"*.lnk"},QDir::Files)){
+  const QString target=QDir::toNativeSeparators(info.symLinkTarget());if(target.isEmpty())continue;const QString name=QFileInfo(target).fileName();
+  if(name.compare("HamDSPStudio.exe",Qt::CaseInsensitive)!=0&&name.compare("NRDSPStudio.exe",Qt::CaseInsensitive)!=0)continue;
+  if(target.compare(exe,Qt::CaseInsensitive)==0){ours=info.absoluteFilePath();break;}
+  if(older.isEmpty()){older=info.absoluteFilePath();olderTarget=target;}
+ }
+ appState_["shortcutCheckedDir"]=dir;saveAppState(); // ask only once for each folder
+ if(!ours.isEmpty())return;
+ const bool update=!older.isEmpty();const QString linkPath=update?older:desktop+"/Ham DSP Studio.lnk";
+ const QString question=update?tx("O atalho no ambiente de trabalho abre o Ham DSP Studio noutra pasta:\n%1\n\nQueres que passe a abrir esta versão?\n%2").arg(olderTarget,exe):tx("Não há atalho do Ham DSP Studio no ambiente de trabalho. Queres criar um para esta versão?\n%1").arg(exe);
+ auto* box=new QMessageBox(QMessageBox::Question,"Ham DSP Studio",question,QMessageBox::Yes|QMessageBox::No,this);box->setObjectName("desktopShortcut");box->setAttribute(Qt::WA_DeleteOnClose);
+ box->button(QMessageBox::Yes)->setText(update?tx("Atualizar atalho"):tx("Criar atalho"));box->button(QMessageBox::No)->setText(tx("Agora não"));
+ connect(box,&QMessageBox::finished,this,[this,linkPath](int answer){
+  if(answer!=QMessageBox::Yes)return;if(QFile::exists(linkPath))QFile::remove(linkPath);
+  status_->setText(QFile::link(QCoreApplication::applicationFilePath(),linkPath)?tx("Atalho no ambiente de trabalho pronto."):tx("Não foi possível criar o atalho no ambiente de trabalho."));});
+ box->open();
+#endif
 }

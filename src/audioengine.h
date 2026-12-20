@@ -165,6 +165,8 @@ public:
     bool nr4Ready() const noexcept {return processor_.nr4Ready();}
     uint64_t dspFaults() const noexcept {return processor_.faults()+(autoEnabled_.load()?secondary_.faults():0)+controlFaults_.load();}
     void setRecordingSync(bool on)noexcept{recordingSync_=on;}void setWasapiExclusive(bool on)noexcept{wasapiExclusive_=on;}
+    // V2.7.15: after start, which streams fell back from WASAPI exclusive to shared (1 = input, 2 = output) and why.
+    int exclusiveRefused()const noexcept{return exclusiveRefused_;}std::string exclusiveReason()const{return exclusiveReason_;}
     uint64_t alignmentMisses()const noexcept{return alignmentMisses_;}
     AudioRecorder& recorder()noexcept{return recorder_;}
     AudioStats stats() const noexcept;
@@ -226,6 +228,7 @@ private:
     unsigned prefillFrames_=1024;
     bool timerRaised_=false;
     std::string lastError_;
+    int exclusiveRefused_=0;std::string exclusiveReason_;
     std::string wdspPath_,rnPath_,specPath_;
     int inputChannels_ = 2, outputChannels_ = 2, sampleRate_ = 48000;
     unsigned blockFrames_ = 256;

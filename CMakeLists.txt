@@ -18,7 +18,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-find_package(Qt6 6.4 REQUIRED COMPONENTS Core Gui Widgets)
+find_package(Qt6 6.4 REQUIRED COMPONENTS Core Gui Widgets Network)
 set(NR_RUNTIME_DIR "${CMAKE_SOURCE_DIR}/Ham-DSP-Studio" CACHE PATH "Portable runtime and diagnostic DLL directory")
 add_subdirectory(cmake/codecs)
 option(NR_FETCH_PORTAUDIO "Download PortAudio v19.7.0 if not found locally" ON)
@@ -61,6 +61,7 @@ add_executable(NRDSPStudio WIN32
   src/thirdparty_nr.h src/thirdparty_nr.cpp
   src/wdspprobe.h src/wdspprobe.cpp
   src/buildstamp.cpp
+  src/updatecheck.h
 )
 # Build date and time for the title bar: regenerated on every build.
 set(NR_STAMP_HEADER "${CMAKE_BINARY_DIR}/generated/buildstamp.h")
@@ -70,7 +71,7 @@ add_custom_target(NRBuildStamp ALL
 set_target_properties(NRDSPStudio PROPERTIES OUTPUT_NAME HamDSPStudio)
 add_dependencies(NRDSPStudio NRBuildStamp)
 target_include_directories(NRDSPStudio PRIVATE "${CMAKE_BINARY_DIR}/generated")
-target_link_libraries(NRDSPStudio PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets ${NR_PORTAUDIO_TARGET})
+target_link_libraries(NRDSPStudio PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::Network ${NR_PORTAUDIO_TARGET})
 if(WIN32)
  target_sources(NRDSPStudio PRIVATE assets/app.rc)
  target_link_libraries(NRDSPStudio PRIVATE avrt winmm)
@@ -170,7 +171,7 @@ list(REMOVE_ITEM NR_REVIEW_SOURCES src/main.cpp assets/app.rc)
 add_executable(NRGuiReview tests/review_gui.cpp ${NR_REVIEW_SOURCES})
 target_include_directories(NRGuiReview PRIVATE src "${CMAKE_BINARY_DIR}/generated")
 add_dependencies(NRGuiReview NRBuildStamp)
-target_link_libraries(NRGuiReview PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets ${NR_PORTAUDIO_TARGET})
+target_link_libraries(NRGuiReview PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::Network ${NR_PORTAUDIO_TARGET})
 if(WIN32)
  target_link_libraries(NRGuiReview PRIVATE avrt winmm)
  target_compile_definitions(NRGuiReview PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)

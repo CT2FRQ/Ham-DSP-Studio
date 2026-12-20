@@ -4758,5 +4758,249 @@
   "Automática: ao fim destes segundos sem voz, a correção volta a 0 Hz e a medição recomeça do zero, pronta para a próxima estação (cada uma tem o seu desvio). Pausas da mesma estação mais curtas do que isto não mexem na correção. 0 = mantém sempre a última correção.": {
     "en_GB": "Automatic: after this many seconds without voice, the correction goes back to 0 Hz and the measurement starts again from nothing, ready for the next station (each one has its own offset). Pauses of the same station shorter than this do not touch the correction. 0 = always keep the last correction.",
     "pt_PT": "Automática: ao fim destes segundos sem voz, a correção volta a 0 Hz e a medição recomeça do zero, pronta para a próxima estação (cada uma tem o seu desvio). Pausas da mesma estação mais curtas do que isto não mexem na correção. 0 = mantém sempre a última correção."
+  },
+  "entrada e saída": {
+    "en_GB": "input and output",
+    "fr_FR": "entrée et sortie",
+    "es_ES": "entrada y salida",
+    "de_DE": "Eingang und Ausgang",
+    "it_IT": "ingresso e uscita",
+    "nl_NL": "ingang en uitgang",
+    "pl_PL": "wejściu i wyjściu",
+    "pt_PT": "entrada e saída"
+  },
+  "entrada": {
+    "en_GB": "input",
+    "fr_FR": "entrée",
+    "es_ES": "entrada",
+    "de_DE": "Eingang",
+    "it_IT": "ingresso",
+    "nl_NL": "ingang",
+    "pl_PL": "wejściu",
+    "pt_PT": "entrada"
+  },
+  "saída": {
+    "en_GB": "output",
+    "fr_FR": "sortie",
+    "es_ES": "salida",
+    "de_DE": "Ausgang",
+    "it_IT": "uscita",
+    "nl_NL": "uitgang",
+    "pl_PL": "wyjściu",
+    "pt_PT": "saída"
+  },
+  "Painéis na janela principal": {
+    "en_GB": "Panels in the main window",
+    "fr_FR": "Panneaux de la fenêtre principale",
+    "es_ES": "Paneles en la ventana principal",
+    "de_DE": "Bereiche im Hauptfenster",
+    "it_IT": "Pannelli nella finestra principale",
+    "nl_NL": "Panelen in het hoofdvenster",
+    "pl_PL": "Panele w oknie głównym",
+    "pt_PT": "Painéis na janela principal"
+  },
+  "Esconder um painel não desliga a função: o que estiver ligado continua a funcionar.": {
+    "en_GB": "Hiding a panel does not turn its function off: whatever is on keeps working.",
+    "fr_FR": "Masquer un panneau ne désactive pas sa fonction : ce qui est activé continue de fonctionner.",
+    "es_ES": "Ocultar un panel no desactiva su función: lo que esté activado sigue funcionando.",
+    "de_DE": "Das Ausblenden eines Bereichs schaltet seine Funktion nicht aus: Was eingeschaltet ist, läuft weiter.",
+    "it_IT": "Nascondere un pannello non disattiva la sua funzione: ciò che è attivo continua a funzionare.",
+    "nl_NL": "Een paneel verbergen zet de functie niet uit: wat aan staat, blijft werken.",
+    "pl_PL": "Ukrycie panelu nie wyłącza jego funkcji: to, co włączone, nadal działa.",
+    "pt_PT": "Esconder um painel não desliga a função: o que estiver ligado continua a funcionar."
+  },
+  "Notch": {
+    "en_GB": "Notch",
+    "fr_FR": "Notch",
+    "es_ES": "Notch",
+    "de_DE": "Notch",
+    "it_IT": "Notch",
+    "nl_NL": "Notch",
+    "pl_PL": "Notch",
+    "pt_PT": "Notch"
+  },
+  "NB adaptativo": {
+    "en_GB": "Adaptive NB",
+    "fr_FR": "NB adaptatif",
+    "es_ES": "NB adaptativo",
+    "de_DE": "Adaptiver NB",
+    "it_IT": "NB adattivo",
+    "nl_NL": "Adaptieve NB",
+    "pl_PL": "Adaptacyjny NB",
+    "pt_PT": "NB adaptativo"
+  },
+  "Filtros NR": {
+    "en_GB": "NR filters",
+    "fr_FR": "Filtres NR",
+    "es_ES": "Filtros NR",
+    "de_DE": "NR-Filter",
+    "it_IT": "Filtri NR",
+    "nl_NL": "NR-filters",
+    "pl_PL": "Filtry NR",
+    "pt_PT": "Filtros NR"
+  },
+  "RX Leveler": {
+    "en_GB": "RX Leveler",
+    "fr_FR": "RX Leveler",
+    "es_ES": "RX Leveler",
+    "de_DE": "RX Leveler",
+    "it_IT": "RX Leveler",
+    "nl_NL": "RX Leveler",
+    "pl_PL": "RX Leveler",
+    "pt_PT": "RX Leveler"
+  },
+  "Versões novas": {
+    "en_GB": "New versions",
+    "fr_FR": "Nouvelles versions",
+    "es_ES": "Versiones nuevas",
+    "de_DE": "Neue Versionen",
+    "it_IT": "Nuove versioni",
+    "nl_NL": "Nieuwe versies",
+    "pl_PL": "Nowe wersje",
+    "pt_PT": "Versões novas"
+  },
+  "Procurar versões novas no GitHub uma vez por dia": {
+    "en_GB": "Check GitHub for new versions once a day",
+    "fr_FR": "Rechercher de nouvelles versions sur GitHub une fois par jour",
+    "es_ES": "Buscar versiones nuevas en GitHub una vez al día",
+    "de_DE": "Einmal täglich auf GitHub nach neuen Versionen suchen",
+    "it_IT": "Cerca nuove versioni su GitHub una volta al giorno",
+    "nl_NL": "Eén keer per dag op GitHub naar nieuwe versies zoeken",
+    "pl_PL": "Sprawdzaj nowe wersje na GitHubie raz dziennie",
+    "pt_PT": "Procurar versões novas no GitHub uma vez por dia"
+  },
+  "Procurar agora": {
+    "en_GB": "Check now",
+    "fr_FR": "Rechercher maintenant",
+    "es_ES": "Buscar ahora",
+    "de_DE": "Jetzt suchen",
+    "it_IT": "Cerca ora",
+    "nl_NL": "Nu zoeken",
+    "pl_PL": "Sprawdź teraz",
+    "pt_PT": "Procurar agora"
+  },
+  "Versão nova no GitHub: %1. Clica para abrir a página da versão.": {
+    "en_GB": "New version on GitHub: %1. Click to open its page.",
+    "fr_FR": "Nouvelle version sur GitHub : %1. Cliquer pour ouvrir sa page.",
+    "es_ES": "Versión nueva en GitHub: %1. Haz clic para abrir su página.",
+    "de_DE": "Neue Version auf GitHub: %1. Klicken, um die Seite zu öffnen.",
+    "it_IT": "Nuova versione su GitHub: %1. Clicca per aprire la pagina.",
+    "nl_NL": "Nieuwe versie op GitHub: %1. Klik om de pagina te openen.",
+    "pl_PL": "Nowa wersja na GitHubie: %1. Kliknij, aby otworzyć stronę.",
+    "pt_PT": "Versão nova no GitHub: %1. Clica para abrir a página da versão."
+  },
+  "A procurar versões novas no GitHub…": {
+    "en_GB": "Checking GitHub for new versions…",
+    "fr_FR": "Recherche de nouvelles versions sur GitHub…",
+    "es_ES": "Buscando versiones nuevas en GitHub…",
+    "de_DE": "Suche auf GitHub nach neuen Versionen…",
+    "it_IT": "Ricerca di nuove versioni su GitHub…",
+    "nl_NL": "Zoeken naar nieuwe versies op GitHub…",
+    "pl_PL": "Sprawdzanie nowych wersji na GitHubie…",
+    "pt_PT": "A procurar versões novas no GitHub…"
+  },
+  "Não foi possível ver as versões no GitHub: %1": {
+    "en_GB": "Could not read the versions on GitHub: %1",
+    "fr_FR": "Impossible de lire les versions sur GitHub : %1",
+    "es_ES": "No se pudieron leer las versiones en GitHub: %1",
+    "de_DE": "Die Versionen auf GitHub konnten nicht gelesen werden: %1",
+    "it_IT": "Impossibile leggere le versioni su GitHub: %1",
+    "nl_NL": "Kon de versies op GitHub niet lezen: %1",
+    "pl_PL": "Nie udało się odczytać wersji z GitHuba: %1",
+    "pt_PT": "Não foi possível ver as versões no GitHub: %1"
+  },
+  "Há uma versão nova: %1. Clica na versão, no topo da janela, para abrir a página.": {
+    "en_GB": "A new version is available: %1. Click the version at the top of the window to open its page.",
+    "fr_FR": "Une nouvelle version est disponible : %1. Cliquer sur la version, en haut de la fenêtre, pour ouvrir sa page.",
+    "es_ES": "Hay una versión nueva: %1. Haz clic en la versión, arriba en la ventana, para abrir su página.",
+    "de_DE": "Eine neue Version ist verfügbar: %1. Auf die Version oben im Fenster klicken, um die Seite zu öffnen.",
+    "it_IT": "È disponibile una nuova versione: %1. Clicca sulla versione, in alto nella finestra, per aprire la pagina.",
+    "nl_NL": "Er is een nieuwe versie: %1. Klik op de versie bovenaan het venster om de pagina te openen.",
+    "pl_PL": "Dostępna jest nowa wersja: %1. Kliknij wersję u góry okna, aby otworzyć stronę.",
+    "pt_PT": "Há uma versão nova: %1. Clica na versão, no topo da janela, para abrir a página."
+  },
+  "Tens a versão mais recente (%1).": {
+    "en_GB": "You have the latest version (%1).",
+    "fr_FR": "Vous avez la version la plus récente (%1).",
+    "es_ES": "Tienes la versión más reciente (%1).",
+    "de_DE": "Du hast die neueste Version (%1).",
+    "it_IT": "Hai la versione più recente (%1).",
+    "nl_NL": "Je hebt de nieuwste versie (%1).",
+    "pl_PL": "Masz najnowszą wersję (%1).",
+    "pt_PT": "Tens a versão mais recente (%1)."
+  },
+  "Atualizar atalho": {
+    "en_GB": "Update shortcut",
+    "fr_FR": "Mettre à jour le raccourci",
+    "es_ES": "Actualizar acceso directo",
+    "de_DE": "Verknüpfung aktualisieren",
+    "it_IT": "Aggiorna collegamento",
+    "nl_NL": "Snelkoppeling bijwerken",
+    "pl_PL": "Zaktualizuj skrót",
+    "pt_PT": "Atualizar atalho"
+  },
+  "Criar atalho": {
+    "en_GB": "Create shortcut",
+    "fr_FR": "Créer un raccourci",
+    "es_ES": "Crear acceso directo",
+    "de_DE": "Verknüpfung erstellen",
+    "it_IT": "Crea collegamento",
+    "nl_NL": "Snelkoppeling maken",
+    "pl_PL": "Utwórz skrót",
+    "pt_PT": "Criar atalho"
+  },
+  "Agora não": {
+    "en_GB": "Not now",
+    "fr_FR": "Pas maintenant",
+    "es_ES": "Ahora no",
+    "de_DE": "Jetzt nicht",
+    "it_IT": "Non ora",
+    "nl_NL": "Nu niet",
+    "pl_PL": "Nie teraz",
+    "pt_PT": "Agora não"
+  },
+  "Atalho no ambiente de trabalho pronto.": {
+    "en_GB": "Desktop shortcut ready.",
+    "fr_FR": "Raccourci sur le bureau prêt.",
+    "es_ES": "Acceso directo en el escritorio listo.",
+    "de_DE": "Desktop-Verknüpfung bereit.",
+    "it_IT": "Collegamento sul desktop pronto.",
+    "nl_NL": "Snelkoppeling op het bureaublad klaar.",
+    "pl_PL": "Skrót na pulpicie gotowy.",
+    "pt_PT": "Atalho no ambiente de trabalho pronto."
+  },
+  "Não foi possível criar o atalho no ambiente de trabalho.": {
+    "en_GB": "Could not create the desktop shortcut.",
+    "fr_FR": "Impossible de créer le raccourci sur le bureau.",
+    "es_ES": "No se pudo crear el acceso directo en el escritorio.",
+    "de_DE": "Die Desktop-Verknüpfung konnte nicht erstellt werden.",
+    "it_IT": "Impossibile creare il collegamento sul desktop.",
+    "nl_NL": "Kon de snelkoppeling op het bureaublad niet maken.",
+    "pl_PL": "Nie udało się utworzyć skrótu na pulpicie.",
+    "pt_PT": "Não foi possível criar o atalho no ambiente de trabalho."
+  },
+  "O atalho no ambiente de trabalho abre o Ham DSP Studio noutra pasta:\n%1\n\nQueres que passe a abrir esta versão?\n%2": {
+    "en_GB": "The desktop shortcut opens Ham DSP Studio from another folder:\n%1\n\nDo you want it to open this version instead?\n%2",
+    "fr_FR": "Le raccourci du bureau ouvre Ham DSP Studio depuis un autre dossier :\n%1\n\nVoulez-vous qu'il ouvre plutôt cette version ?\n%2",
+    "es_ES": "El acceso directo del escritorio abre Ham DSP Studio desde otra carpeta:\n%1\n\n¿Quieres que abra esta versión?\n%2",
+    "de_DE": "Die Desktop-Verknüpfung öffnet Ham DSP Studio aus einem anderen Ordner:\n%1\n\nSoll sie stattdessen diese Version öffnen?\n%2",
+    "it_IT": "Il collegamento sul desktop apre Ham DSP Studio da un'altra cartella:\n%1\n\nVuoi che apra invece questa versione?\n%2",
+    "nl_NL": "De snelkoppeling op het bureaublad opent Ham DSP Studio uit een andere map:\n%1\n\nWil je dat hij voortaan deze versie opent?\n%2",
+    "pl_PL": "Skrót na pulpicie otwiera Ham DSP Studio z innego folderu:\n%1\n\nCzy ma otwierać tę wersję?\n%2",
+    "pt_PT": "O atalho no ambiente de trabalho abre o Ham DSP Studio noutra pasta:\n%1\n\nQueres que passe a abrir esta versão?\n%2"
+  },
+  "Não há atalho do Ham DSP Studio no ambiente de trabalho. Queres criar um para esta versão?\n%1": {
+    "en_GB": "There is no Ham DSP Studio shortcut on the desktop. Do you want to create one for this version?\n%1",
+    "fr_FR": "Il n'y a pas de raccourci Ham DSP Studio sur le bureau. Voulez-vous en créer un pour cette version ?\n%1",
+    "es_ES": "No hay acceso directo de Ham DSP Studio en el escritorio. ¿Quieres crear uno para esta versión?\n%1",
+    "de_DE": "Auf dem Desktop gibt es keine Verknüpfung zu Ham DSP Studio. Soll eine für diese Version erstellt werden?\n%1",
+    "it_IT": "Non c'è un collegamento a Ham DSP Studio sul desktop. Vuoi crearne uno per questa versione?\n%1",
+    "nl_NL": "Er staat geen snelkoppeling naar Ham DSP Studio op het bureaublad. Wil je er een maken voor deze versie?\n%1",
+    "pl_PL": "Na pulpicie nie ma skrótu do Ham DSP Studio. Utworzyć go dla tej wersji?\n%1",
+    "pt_PT": "Não há atalho do Ham DSP Studio no ambiente de trabalho. Queres criar um para esta versão?\n%1"
+  },
+  "O dispositivo ou o Windows recusou o WASAPI exclusivo na %1 (%2). O áudio arrancou em modo partilhado. Ver nas propriedades do dispositivo, separador Avançadas: \"Permitir que as aplicações assumam o controlo exclusivo\".": {
+    "en_GB": "The device or Windows refused WASAPI exclusive mode on the %1 (%2). Audio started in shared mode. See the device properties, Advanced tab: \"Allow applications to take exclusive control of this device\".",
+    "pt_PT": "O dispositivo ou o Windows recusou o WASAPI exclusivo na %1 (%2). O áudio arrancou em modo partilhado. Ver nas propriedades do dispositivo, separador Avançadas: \"Permitir que as aplicações assumam o controlo exclusivo\"."
   }
 }

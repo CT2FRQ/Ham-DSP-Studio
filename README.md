@@ -37,6 +37,8 @@ If audio does not start, Windows may be blocking the microphone. This also appli
 
 Settings are kept in `Documents\Ham DSP Studio`, shared by every version.
 
+Once a day the program asks GitHub whether there is a newer release (no personal data is sent). When there is, the version at the top of the window turns red; click it to open the release page. This can be turned off in Settings → General.
+
 ## Build
 
 Windows x64, Visual Studio with C++ and Qt 6.12 (`msvc2022_64`). Run `COMPILAR.cmd`. For another Qt folder, set `QT_DIR` first. The program ends up in `Ham-DSP-Studio`. `FAZER_ZIP.cmd` makes the release ZIP.
@@ -87,6 +89,8 @@ Inclui também: troca automática entre dois filtros pela relação sinal/ruído
 Se o áudio não arrancar, o Windows pode estar a bloquear o microfone. A permissão também vale para cabos virtuais: Definições → Privacidade e segurança → Microfone.
 
 As definições ficam em `Documentos\Ham DSP Studio`, iguais para todas as versões.
+
+Uma vez por dia o programa pergunta ao GitHub se há versão nova (não envia dados pessoais). Se houver, a versão no topo da janela fica a vermelho; um clique abre a página da versão. Desliga-se em Definições → Geral.
 
 ## Compilar
 
