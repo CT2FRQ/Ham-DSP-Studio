@@ -1,5 +1,10 @@
 # Alterações
 
+## V27.12 (20/12/2026)
+
+- Arranque por omissão com barras de frequência em segmentos, cores por nível, e largura de 4 kHz. Os perfis incluídos passam a usar a mesma vista.
+- `FAZER_ZIP.cmd`: a pasta dentro do ZIP leva a versão (ex.: `Ham-DSP-Studio-2.7.12`).
+
 ## V27.11 (20/12/2026)
 
 - O programa passa a chamar-se **Ham DSP Studio** (`HamDSPStudio.exe`). A pasta das definições passa para `Documentos\Ham DSP Studio`; a antiga (`NR DSP Studio`) é mudada automaticamente na primeira vez.

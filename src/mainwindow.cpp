@@ -306,7 +306,7 @@ void MainWindow::build(){
  v->addWidget(routes_);chain_=new ChainWidget;v->addWidget(chain_);v->addWidget(displayControls);
  visualCombo("visual/layout","Monitors",{"Output only","Input and output","Só entrada","Ocultar"},{0,1,2,3},1);
  visualCombo("visual/channel","Channel",{"Mono (L+R)/2","Left","Right"},{0,1,2},0);
- visualCombo("visual/range","Range",{"1 kHz","2 kHz","3 kHz","4 kHz","5 kHz","6 kHz","7 kHz","8 kHz","9 kHz","10 kHz","Nyquist · diagnostics"},{1000,2000,3000,4000,5000,6000,7000,8000,9000,10000,0},10000);
+ visualCombo("visual/range","Range",{"1 kHz","2 kHz","3 kHz","4 kHz","5 kHz","6 kHz","7 kHz","8 kHz","9 kHz","10 kHz","Nyquist · diagnostics"},{1000,2000,3000,4000,5000,6000,7000,8000,9000,10000,0},4000);
  visualPair_=new QSplitter(Qt::Horizontal);visualPair_->setObjectName("visualPair");visualPair_->setChildrenCollapsible(false);
  auto visualBox=[&](const QString& title,ScopeWidget*& plot,bool input){
    auto* box=new QWidget;auto* row=new QVBoxLayout(box);row->setContentsMargins(0,0,0,0);row->setSpacing(0);plot=new ScopeWidget;plot->setMonitorTitle(tx(title));plot->setProperty("monitorTitle",title);row->addWidget(plot);visualPair_->addWidget(box);

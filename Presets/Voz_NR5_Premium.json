@@ -87,7 +87,7 @@
     "visual/ceiling": 0,
     "visual/fft": 4096,
     "visual/floor": -100,
-    "visual/mode": 0,
+    "visual/mode": 3,
     "visual/peakHold": false,
     "visual/smoothing": 0.45,
     "visual/window": 0,
@@ -116,7 +116,7 @@
     "ui/tooltips": true,
     "visual/channel": 0,
     "visual/layout": 1,
-    "visual/range": 10000,
+    "visual/range": 4000,
     "visual/showChain": true
   },
   "version": "15"
