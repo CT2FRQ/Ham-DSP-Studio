@@ -123,7 +123,7 @@ public:
     void setManualNotch(int index,double hz,double widthHz) noexcept {notch_.set(index,hz,widthHz);}
     void setManualNotchCount(int n) noexcept {notch_.setCount(n);}
     // V27.7 SSB tuning correction: 0 off, 1 manual, 2 automatic.
-    void setSsbTune(int mode,double manualHz) noexcept {tune_.setMode(mode);tune_.setManualHz(manualHz);}
+    void setSsbTune(int mode,double manualHz,double releaseS=5) noexcept {tune_.setMode(mode);tune_.setManualHz(manualHz);tune_.setReleaseSeconds(releaseS);}
     double ssbTuneApplied() const noexcept {return tune_.appliedHz();}
     double ssbTuneEstimate() const noexcept {return tune_.estimateHz();}
     double ssbTuneConfidence() const noexcept {return tune_.confidence();}

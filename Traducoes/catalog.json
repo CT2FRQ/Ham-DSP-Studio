@@ -4547,9 +4547,9 @@
     "en_GB": "Shows the NR5+ controls that change the sound little: Max Gain, Alpha, Knee, Tau, Smooth and Spectral smoothing. Their values are still used when hidden.",
     "pt_PT": "Mostra os controlos do NR5+ que mudam pouco o som: Max Gain, Alpha, Knee, Tau, Smooth e Suavização espectral. Os valores continuam a ser usados mesmo escondidos."
   },
-  "NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Cada fonte encontrada ou perdida aparece na lista.": {
-    "en_GB": "Noise blanker that learns the rhythm of repetitive clicks (electric fences, sparks, switching supplies), predicts the next one and cuts only that instant, filling it with the continuation of the sound. No delay. Every source found or lost appears in the list.",
-    "pt_PT": "NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Cada fonte encontrada ou perdida aparece na lista."
+  "NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Mede sozinho onde acaba o áudio do rádio (2,9, 4, 5 kHz…) e só procura estalidos dentro dessa banda; os cortes não acrescentam som acima dela. Cada fonte encontrada ou perdida aparece na lista.": {
+    "en_GB": "Noise blanker that learns the rhythm of repetitive clicks (electric fences, sparks, switching supplies), predicts the next one and cuts only that instant, filling it with the continuation of the sound. No delay. It measures by itself where the radio's audio ends (2.9, 4, 5 kHz…) and only looks for clicks inside that band; the cuts add no sound above it. Every source found or lost appears in the list.",
+    "pt_PT": "NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Mede sozinho onde acaba o áudio do rádio (2,9, 4, 5 kHz…) e só procura estalidos dentro dessa banda; os cortes não acrescentam som acima dela. Cada fonte encontrada ou perdida aparece na lista."
   },
   "NR2+: passa o áudio por um segundo NR2 depois do primeiro. As pausas ficam muito mais silenciosas (−63 dBFS em vez de −47 na tua gravação). 0 = NR2 original. Valores altos podem tornar a voz mais \"aguada\" em sinais fracos; aí usa o NR5+ ou o AUTO.": {
     "en_GB": "NR2+: runs the audio through a second NR2 after the first. Pauses become much quieter (−63 dBFS instead of −47 in a test recording). 0 = original NR2. High values can make the voice sound \"watery\" on weak signals; use NR5+ or AUTO there.",
@@ -4611,13 +4611,13 @@
     "en_GB": "Extra preservation in treble areas the network attenuates little. Keeps the processed phase and does not mix in the original. Can increase residual noise.",
     "pt_PT": "Preservação adicional nas zonas de agudos pouco atenuadas pela rede. Mantém a fase processada e não mistura o original. Pode aumentar ruído residual."
   },
-  "Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som.": {
-    "en_GB": "Looks for clicks that repeat with a steady rhythm (electric fences, sparks, switching supplies: 0.7 to 66 per second), predicts the next one and cuts only that instant, filling the gap with the continuation of the sound.",
-    "pt_PT": "Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som."
+  "Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som. Só olha para a banda que o rádio deixa passar, medida sozinha no espetro da entrada.": {
+    "en_GB": "Looks for clicks that repeat with a steady rhythm (electric fences, sparks, switching supplies: 0.7 to 66 per second), predicts the next one and cuts only that instant, filling the gap with the continuation of the sound. It only looks at the band the radio lets through, measured automatically from the input spectrum.",
+    "pt_PT": "Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som. Só olha para a banda que o rádio deixa passar, medida sozinha no espetro da entrada."
   },
-  "Quantos dB um estalido tem de estar acima do som normal para contar. Mais baixo apanha estalidos fracos, mas pode confundir-se com a voz.": {
-    "en_GB": "How many dB a click must be above the normal sound to count. Lower catches weak clicks but can be confused with the voice.",
-    "pt_PT": "Quantos dB um estalido tem de estar acima do som normal para contar. Mais baixo apanha estalidos fracos, mas pode confundir-se com a voz."
+  "Quantos dB um estalido tem de estar acima do som normal (dentro da banda do rádio) para contar. Não depende do nível de entrada. 10 a 12 dB apanha estalidos fracos; sobe se aparecerem ritmos que não existem.": {
+    "en_GB": "How many dB a click must be above the normal sound (inside the radio's band) to count. It does not depend on the input level. 10 to 12 dB catches weak clicks; raise it if rhythms appear that are not there.",
+    "pt_PT": "Quantos dB um estalido tem de estar acima do som normal (dentro da banda do rádio) para contar. Não depende do nível de entrada. 10 a 12 dB apanha estalidos fracos; sobe se aparecerem ritmos que não existem."
   },
   "Relative path of the imported RNNoise model. Aceita modelos clássicos ou binários modernos com a arquitetura validada. O ficheiro é copiado para models dentro da pasta portable.": {
     "en_GB": "Relative path of the imported RNNoise model. Accepts classic models or modern binaries with the validated architecture. The file is copied to the models folder inside the program folder.",
@@ -4714,5 +4714,49 @@
     "nl_NL": "Hervatten",
     "pl_PL": "Wznów",
     "pt_PT": "Continuar"
+  },
+  "banda %1–%2 kHz": {
+    "en_GB": "band %1–%2 kHz",
+    "fr_FR": "bande %1–%2 kHz",
+    "es_ES": "banda %1–%2 kHz",
+    "de_DE": "Band %1–%2 kHz",
+    "it_IT": "banda %1–%2 kHz",
+    "nl_NL": "band %1–%2 kHz",
+    "pl_PL": "pasmo %1–%2 kHz",
+    "pt_PT": "banda %1–%2 kHz"
+  },
+  "%1 estalidos/s": {
+    "en_GB": "%1 clicks/s",
+    "fr_FR": "%1 clics/s",
+    "es_ES": "%1 chasquidos/s",
+    "de_DE": "%1 Klicks/s",
+    "it_IT": "%1 scatti/s",
+    "nl_NL": "%1 tikken/s",
+    "pl_PL": "%1 trzasków/s",
+    "pt_PT": "%1 estalidos/s"
+  },
+  "banda: a medir": {
+    "en_GB": "band: measuring",
+    "fr_FR": "bande : mesure en cours",
+    "es_ES": "banda: midiendo",
+    "de_DE": "Band: wird gemessen",
+    "it_IT": "banda: in misura",
+    "nl_NL": "band: wordt gemeten",
+    "pl_PL": "pasmo: pomiar",
+    "pt_PT": "banda: a medir"
+  },
+  "Voltar a zero após (s, 0 = nunca)": {
+    "en_GB": "Back to zero after (s, 0 = never)",
+    "fr_FR": "Retour à zéro après (s, 0 = jamais)",
+    "es_ES": "Volver a cero tras (s, 0 = nunca)",
+    "de_DE": "Zurück auf null nach (s, 0 = nie)",
+    "it_IT": "Ritorno a zero dopo (s, 0 = mai)",
+    "nl_NL": "Terug naar nul na (s, 0 = nooit)",
+    "pl_PL": "Powrót do zera po (s, 0 = nigdy)",
+    "pt_PT": "Voltar a zero após (s, 0 = nunca)"
+  },
+  "Automática: ao fim destes segundos sem voz, a correção volta a 0 Hz e a medição recomeça do zero, pronta para a próxima estação (cada uma tem o seu desvio). Pausas da mesma estação mais curtas do que isto não mexem na correção. 0 = mantém sempre a última correção.": {
+    "en_GB": "Automatic: after this many seconds without voice, the correction goes back to 0 Hz and the measurement starts again from nothing, ready for the next station (each one has its own offset). Pauses of the same station shorter than this do not touch the correction. 0 = always keep the last correction.",
+    "pt_PT": "Automática: ao fim destes segundos sem voz, a correção volta a 0 Hz e a medição recomeça do zero, pronta para a próxima estação (cada uma tem o seu desvio). Pausas da mesma estação mais curtas do que isto não mexem na correção. 0 = mantém sempre a última correção."
   }
 }

@@ -7,6 +7,8 @@
 // pitch changes while the offset does not, only the true offset fits all frames.
 // Measured with clean speech and real band noise: error under 10 Hz 98% of the time at
 // 6 dB SNR, for offsets of -150..+150 Hz, after about 3 s of speech.
+// V2.7.14: after a set time with no voice the correction goes back to 0 Hz and the measurement
+// starts again from nothing, ready for the next station (each one has its own offset).
 #include <algorithm>
 #include <array>
 #include <atomic>
@@ -20,6 +22,8 @@ public:
  static constexpr int kTaps=255,kDelay=127,kFft=4096,kHop=2048,kOffsets=301; // offsets -300..+300 Hz in 2 Hz steps
  void setMode(int mode) noexcept {mode_=std::clamp(mode,0,2);}
  void setManualHz(double hz) noexcept {manual_=std::clamp(hz,-500.0,500.0);}
+ // Seconds without voice before going back to 0 Hz (automatic mode); 0 = keep the last correction.
+ void setReleaseSeconds(double s) noexcept {release_=std::clamp(s,0.0,60.0);}
  double appliedHz() const noexcept {return applied_.load();}
  double estimateHz() const noexcept {return estimate_.load();}
  double confidence() const noexcept {return confidence_.load();}
@@ -27,7 +31,7 @@ public:
  int latency() const noexcept {return mode_.load()?kDelay:0;}
  void reset(double rate) noexcept {
   rate_=rate;phase_=0;current_=0;target_=0;pos_=0;fill_=0;hop_=0;floor_=-200;acc_.fill(0);hist_.fill(0);
-  applied_=0;estimate_=0;confidence_=0;
+  applied_=0;estimate_=0;confidence_=0;silent_=0;released_=false;
   for(int i=0;i<kTaps;i++){const int n=i-kDelay;double h=0;if(n%2!=0)h=2.0/(kTunePi*n);const double w=0.42-0.5*std::cos(2*kTunePi*i/(kTaps-1))+0.08*std::cos(4*kTunePi*i/(kTaps-1));hilbert_[i]=h*w;}
   for(int k=0;k<kFft;k++)window_[k]=0.5-0.5*std::cos(2*kTunePi*k/(kFft-1));
   for(int i=0;i<kFft/2;i++)twiddle_[i]=std::polar(1.0,-2*kTunePi*i/kFft);
@@ -63,7 +67,7 @@ private:
   // Band noise: a slow floor that falls at once and rises 1 dB per second.
   floor_=floor_<-199?db:std::min(db,floor_+kHop/rate_);
   const double decay=std::exp(-kHop/rate_/4.0);for(auto& a:acc_)a*=decay;
-  double conf=0;
+  double conf=0;bool voiced=false;
   if(db>floor_+6){
    // Harmonic peaks only: magnitude minus its local mean.
    for(int k=0;k<m;k++){double s=0;int n=0;for(int j=std::max(0,k-7);j<=std::min(m-1,k+7);j++){s+=mag_[j];n++;}res_[k]=std::max(0.0,mag_[k]-s/n);}
@@ -77,8 +81,13 @@ private:
      for(int h=1;h*f0+off<3000;h++){const double pos=(h*f0+off)/df-lo;if(pos<=0||pos>=m-1)continue;const int a=int(pos);const double f=pos-a;s+=res_[a]*(1-f)+res_[a+1]*f;n++;}
      score_[o]=n?s/n:0;mean+=score_[o];}
     mean/=kOffsets;if(mean>0)for(int o=0;o<kOffsets;o++)acc_[o]+=score_[o]/mean-1;
+    voiced=true;
    }
   }
+  // No voice for a while: back to 0 Hz and forget the old station, so the next one is measured fresh.
+  if(voiced){silent_=0;released_=false;}else silent_+=kHop;
+  const double release=release_.load();
+  if(release>0&&!released_&&silent_>=release*rate_){acc_.fill(0);hist_.fill(1e9);target_=0;released_=true;}
   double mean=0,var=0;int best=0;for(int o=0;o<kOffsets;o++){mean+=acc_[o];if(acc_[o]>acc_[best])best=o;}mean/=kOffsets;
   for(int o=0;o<kOffsets;o++)var+=(acc_[o]-mean)*(acc_[o]-mean);conf=var>0?(acc_[best]-mean)/std::sqrt(var/kOffsets):0;
   const double est=-300+2.0*best;estimate_=est;confidence_=conf;
@@ -87,8 +96,8 @@ private:
   bool steady=true;for(double h:hist_)steady=steady&&std::abs(h-est)<=6;
   if(conf>=3.0&&steady)target_=-est;
  }
- std::atomic<int> mode_{0};std::atomic<double> manual_{0},applied_{0},estimate_{0},confidence_{0};
- double rate_=48000,phase_=0,current_=0,target_=0,floor_=-200;int pos_=0,fill_=0,hop_=0;std::size_t histPos_=0;
+ std::atomic<int> mode_{0};std::atomic<double> release_{5},manual_{0},applied_{0},estimate_{0},confidence_{0};
+ double rate_=48000,phase_=0,current_=0,target_=0,floor_=-200;int pos_=0,fill_=0,hop_=0;double silent_=0;bool released_=false;std::size_t histPos_=0;
  std::array<double,kTaps> hilbert_{};std::array<std::array<double,kTaps>,2> line_{};
  std::array<float,kFft> frame_{};std::array<double,kFft> window_{};std::array<std::complex<double>,kFft> spec_{};std::array<std::complex<double>,kFft/2> twiddle_{};
  std::array<double,kFft/2> mag_{},res_{},ac_{};std::array<double,kOffsets> score_{},acc_{};std::array<double,24> hist_{};

@@ -1,5 +1,13 @@
 # Alterações
 
+## V2.7.14 (20/12/2026)
+
+- **NB adaptativo:** mede sozinho onde acaba o áudio do rádio (2,9, 4, 5 kHz…, pela média do espetro de entrada) e só procura estalidos dentro dessa banda, na parte de cima dela (de 40 % a 95 % do limite). Antes olhava sobretudo para cima dos 3 kHz, onde um filtro estreito só deixa o ruído da placa, e com sensibilidades baixas inventava ritmos.
+- NB: os cortes entram e saem com uma curva suave de 1,5 ms e o som que tapa o buraco é filtrado no limite da banda, para não acrescentar som acima do filtro do rádio.
+- NB: sensibilidade de 10 a 30 dB (antes 6 a 30), 12 dB por omissão. O estado mostra a banda usada e os estalidos por segundo.
+- NB: com ritmos rápidos (25, 50 por segundo) encontra o ritmo certo em vez de 1/2, 1/4… dele; um ritmo encontrado a um múltiplo de outro junta-se ao mesmo.
+- **Sintonia SSB automática:** novo controlo "Voltar a zero após (s)". Ao fim desse tempo sem voz a correção volta a 0 Hz e a medição recomeça do zero, para a próxima estação. 5 s por omissão; 0 = mantém a última correção.
+
 ## V2.7.13 (20/12/2026)
 
 - **Traduções:** com o idioma em inglês, todos os textos passam a aparecer em inglês: painéis Notch, NB e Sintonia SSB, NR2+, NR5+, AUTO, gravação, definições, avisos e estados. Os textos curtos ficam também em francês, espanhol, alemão, italiano, neerlandês e polaco; as ajudas longas aparecem em inglês nessas línguas.

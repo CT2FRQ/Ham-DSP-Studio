@@ -416,9 +416,9 @@ void MainWindow::build(){
   auto* on=caption(new QCheckBox,"NB adaptativo (impulsos repetitivos)");bind("nb/enabled",on,false);bh->addWidget(on);
   auto* status=new QLabel;status->setObjectName("nbStatus");status->setWordWrap(true);bh->addWidget(status,1);bv->addLayout(bh);
   auto* body=new QWidget;auto* bl=new QVBoxLayout(body);bl->setContentsMargins(0,0,0,0);auto* fw=new QWidget;auto* fl=new FlowLayout(fw,10);
-  fl->addWidget(number({"nb/threshold","Sensibilidade (dB acima do normal)",0,-1,15,6,30,1,0,{}}));fl->addWidget(number({"nb/width","Largura do corte (ms, 0 = automática)",0,-1,0,0,10,0.5,1,{}}));bl->addWidget(fw);
+  fl->addWidget(number({"nb/threshold","Sensibilidade (dB acima do normal)",0,-1,12,10,30,1,0,{}}));fl->addWidget(number({"nb/width","Largura do corte (ms, 0 = automática)",0,-1,0,0,10,0.5,1,{}}));bl->addWidget(fw);
   auto* log=new QLabel;log->setObjectName("nbLog");log->setWordWrap(true);bl->addWidget(log);
-  bl->addWidget(textLabel("Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som."));
+  bl->addWidget(textLabel("Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som. Só olha para a banda que o rádio deixa passar, medida sozinha no espetro da entrada."));
   bv->addWidget(body);addFoldButton("nb",bh,body);auto* nbCard=card(content);nbCard->setProperty("functionKey","nb");v->addWidget(nbCard);
  }
  {// V27.7: SSB tuning correction, from the audio alone.
@@ -428,6 +428,7 @@ void MainWindow::build(){
   auto* body=new QWidget;auto* tflow=new FlowLayout(body,10);
   tflow->addWidget(number({"tune/method","Correção",0,-1,2,1,2,1,0,{"Manual","Automática"}}));
   tflow->addWidget(number({"tune/manual","Deslocamento manual (Hz)",0,-1,0,-500,500,5,0,{}}));
+  tflow->addWidget(number({"tune/release","Voltar a zero após (s, 0 = nunca)",0,-1,5,0,30,1,0,{}}));
   tv->addWidget(body);addFoldButton("tune",th,body);auto* tuneCard=card(content);tuneCard->setProperty("functionKey","tune");v->addWidget(tuneCard);
  }
  v->addWidget(nrCard);
@@ -469,7 +470,7 @@ QString MainWindow::modelPath()const {
  if(choice==2)return dir.filePath("models/rnnoise_weights_small.bin");if(choice==3)return dir.filePath("models/rnnoise_weights_large.bin");
  return choice==1?dir.filePath(value("nr3/file").toString()):QString();
 }
-void MainWindow::applyControls(){if(controls_.contains("nb/enabled"))audio_->setBlanker(value("nb/enabled").toBool(),value("nb/threshold").toDouble(),value("nb/width").toDouble());if(controls_.contains("tune/method")){audio_->setSsbTune(value("tune/enabled").toBool()?value("tune/method").toInt():0,value("tune/manual").toDouble());controls_["tune/manual"]->setEnabled(value("tune/method").toInt()==1);}if(controls_.contains("notch/auto")){audio_->setAutoNotch(value("notch/auto").toBool(),value("notch/taps").toInt(),value("notch/delay").toInt(),value("notch/gain").toDouble(),value("notch/leak").toDouble());int n=0;if(value("notch/manual").toBool())for(int i=1;i<=4;i++){const double f=value(QString("notch/f%1").arg(i)).toDouble();if(f>0)audio_->setManualNotch(n++,f,value(QString("notch/w%1").arg(i)).toDouble());}audio_->setManualNotchCount(n);if(auto* st=findChild<QLabel*>("notchStatus"))st->setText(tx("%1 manuais%2").arg(n).arg(value("notch/auto").toBool()?tx(" · automático ligado"):""));}if(tabs_&&controls_.contains("nr2/plus"))tabs_->setTabText(3,value("nr2/plus").toDouble()>0?"NR2+":"NR2");
+void MainWindow::applyControls(){if(controls_.contains("nb/enabled"))audio_->setBlanker(value("nb/enabled").toBool(),value("nb/threshold").toDouble(),value("nb/width").toDouble());if(controls_.contains("tune/method")){audio_->setSsbTune(value("tune/enabled").toBool()?value("tune/method").toInt():0,value("tune/manual").toDouble(),value("tune/release").toDouble());controls_["tune/manual"]->setEnabled(value("tune/method").toInt()==1);controls_["tune/release"]->setEnabled(value("tune/method").toInt()==2);}if(controls_.contains("notch/auto")){audio_->setAutoNotch(value("notch/auto").toBool(),value("notch/taps").toInt(),value("notch/delay").toInt(),value("notch/gain").toDouble(),value("notch/leak").toDouble());int n=0;if(value("notch/manual").toBool())for(int i=1;i<=4;i++){const double f=value(QString("notch/f%1").arg(i)).toDouble();if(f>0)audio_->setManualNotch(n++,f,value(QString("notch/w%1").arg(i)).toDouble());}audio_->setManualNotchCount(n);if(auto* st=findChild<QLabel*>("notchStatus"))st->setText(tx("%1 manuais%2").arg(n).arg(value("notch/auto").toBool()?tx(" · automático ligado"):""));}if(tabs_&&controls_.contains("nr2/plus"))tabs_->setTabText(3,value("nr2/plus").toDouble()>0?"NR2+":"NR2");
  if(loading_||!gainIn_||!gainOut_||!tabs_||!controls_.contains("leveler/release"))return;
  if(value("visual/waterFloor").toDouble()>=value("visual/waterCeiling").toDouble())setValue("visual/waterCeiling",value("visual/waterFloor").toDouble()+1);
  for(auto* fold:findChildren<QToolButton*>())if(fold->property("foldBody").isValid()){auto* body=qobject_cast<QWidget*>(fold->property("foldBody").value<QObject*>());if(body)body->setVisible(!fold->isChecked());fold->setArrowType(fold->isChecked()?Qt::RightArrow:Qt::DownArrow);}
@@ -589,7 +590,8 @@ void MainWindow::updateAudio(){
  if(running){dspSum_+=s.dspCpuPercent;dspCount_++;dspMs_+=meterMs;if(dspMs_>=1000){dspHistory_.push_back(dspSum_/std::max(1,dspCount_));dspFilter_.push_back(tabs_->tabText(tabs_->currentIndex()));if(dspHistory_.size()>300){dspHistory_.removeFirst();dspFilter_.removeFirst();}dspSum_=dspMs_=0;dspCount_=0;}}
  if(auto* meter=static_cast<AutoLevelMeter*>(autoMeter_)){const bool on=running&&value("auto/enabled").toBool()&&value("auto/method").toInt()==2;const double snr=value("auto/snr").toDouble(),hyst=std::clamp(value("auto/hysteresis").toDouble(),.5,snr*.5);meter->setVisible(value("auto/method").toInt()==2);auto key=[](int m){return m==1?QString("nr"):"nr"+QString::number(m);};meter->colors(QColor(colors_.value(key(value("auto/weak").toInt()),"#ff7900")),QColor(colors_.value(key(value("auto/strong").toInt()),"#35c875")));meter->set(s.noiseDbfs,s.signalDbfs,s.noiseDbfs+snr,s.noiseDbfs+snr-hyst,s.autoStrong,on);}
  if(auto* ns=findChild<QLabel*>("nbStatus")){const auto& nb=audio_->blanker();QStringList found;for(int i=0;i<ImpulseBlanker::kSources;i++)if(nb.sourceHz(i)>0)found<<tx("%1 Hz (corte %2 ms)").arg(nb.sourceHz(i),0,'f',nb.sourceHz(i)<10?2:1).arg(nb.sourceWidthMs(i),0,'f',1);
-  ns->setText(!value("nb/enabled").toBool()?tx("desligado"):found.isEmpty()?tx("à procura de ritmos"):tx("a cortar: ")+found.join(" · "));
+  const QString band=!nb.bandMeasured()?tx("banda: a medir"):tx("banda %1–%2 kHz").arg(nb.bandLowHz()/1000,0,'f',1).arg(nb.bandHighHz()/1000,0,'f',1)+" · "+tx("%1 estalidos/s").arg(nb.clicksPerSecond());
+  ns->setText(!value("nb/enabled").toBool()?tx("desligado"):(found.isEmpty()?tx("à procura de ritmos"):tx("a cortar: ")+found.join(" · "))+" · "+band);
   if(nb.changes()!=nbSeen_){nbSeen_=nb.changes();QString was=nbFound_.join(" · "),now=found.join(" · ");
    for(const auto& f:found)if(!nbFound_.contains(f.section(" (",0,0)))nbLog_.prepend(QTime::currentTime().toString("HH:mm:ss")+"  "+tx("nova fonte:")+" "+f);
    for(const auto& f:nbFound_)if(std::none_of(found.begin(),found.end(),[&](const QString& g){return g.startsWith(f);}))nbLog_.prepend(QTime::currentTime().toString("HH:mm:ss")+"  "+tx("fonte terminou:")+" "+f+" Hz");
