@@ -1,5 +1,12 @@
 # Alterações
 
+## V2.7.16 (20/12/2026)
+
+- **Aviso de versão nova:** passa a ver o GitHub em cada arranque (e depois uma vez por dia, se o programa ficar aberto).
+- **Filtros NR visíveis:** em Definições → Geral escolhe-se que separadores aparecem (AUTO, NR, NR2+, NR3, NR4, NR5, NR5+). O OFF fica sempre, e o filtro em uso só desaparece quando se escolher outro.
+- **ANF:** deixa de recomeçar do zero sempre que se mexia em qualquer controlo da janela (de cada vez uma portadora passava cerca de 1 s com o nível todo). Agora só recomeça se mudarem os Taps ou o Delay, como no WDSP 2.2.0.
+- **Tamanho:** o ZIP volta a ~25 MB. O `windeployqt` (chamado na V2.7.15 por causa do Qt Network) juntava o OpenGL por software, compiladores de shaders e o instalador vc_redist, que o programa não usa; o `COMPILAR.cmd` apaga-os e o `FAZER_ZIP.cmd` deixa-os de fora.
+
 ## V2.7.15 (20/12/2026)
 
 - **WASAPI exclusivo:** se o dispositivo ou o Windows recusar o modo exclusivo, o programa tenta com o outro número de canais e, se ainda falhar, arranca em modo partilhado e avisa (antes não arrancava, com "invalid sample rate").

@@ -151,10 +151,12 @@ PORT int nr_af_parameter(NR_AF* a,int id,double value) {
         case 18:e->post2.tc_decay=value;e->post2.rate_decay=exp(-e->fsize/(value*e->rate*e->ovrlp));e->post2.olddmag=0;break;
         case 19:e->post2.taper=value/100.0;post2_calc_w(e);break;
         case 40:a->anf_run=(int)value;break;
-        case 41:a->anf[c]->n_taps=(int)value;flush_anf(a->anf[c]);break;
-        case 42:a->anf[c]->delay=(int)value;flush_anf(a->anf[c]);break;
-        case 43:a->anf[c]->two_mu=value;flush_anf(a->anf[c]);break;
-        case 44:a->anf[c]->gamma=value;flush_anf(a->anf[c]);break;
+        /* V2.7.16, as in WDSP 2.2.0: only new taps or delay start the adaptation again; a new gain or
+           leakage acts on the filter as it is, and the same value changes nothing. */
+        case 41:if(a->anf[c]->n_taps!=(int)value){a->anf[c]->n_taps=(int)value;flush_anf(a->anf[c]);}break;
+        case 42:if(a->anf[c]->delay!=(int)value){a->anf[c]->delay=(int)value;flush_anf(a->anf[c]);}break;
+        case 43:a->anf[c]->two_mu=value;break;
+        case 44:a->anf[c]->gamma=value;break;
         case 30:a->nnr[c]->mask_floor=value;NNR_ALL_MODELS(a->nnr[c],setFloor_nnet(n,value));break;
         case 31:NNR_ALL_MODELS(a->nnr[c],setMaxGain_nnet(n,value));break;
         case 32:NNR_ALL_MODELS(a->nnr[c],setAlpha_nnet(n,value));break;

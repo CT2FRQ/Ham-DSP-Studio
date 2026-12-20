@@ -68,6 +68,8 @@ if not exist "%SAIDA%\Qt6Core.dll" set "DEPLOY=1"
 if not exist "%SAIDA%\Qt6Network.dll" set "DEPLOY=1"
 if not exist "%SAIDA%\tls" set "DEPLOY=1"
 if defined DEPLOY windeployqt --release --no-translations "%SAIDA%\HamDSPStudio.exe" >> "%LOG%" 2>&1
+rem V2.7.16: o windeployqt junta ~60 MB que o programa nao usa (OpenGL por software, shaders, vc_redist).
+for %%F in (opengl32sw.dll d3dcompiler_47.dll dxcompiler.dll dxil.dll vc_redist.x64.exe) do if exist "%SAIDA%\%%F" del "%SAIDA%\%%F" >> "%LOG%" 2>&1
 echo [4/4] Testes automaticos...
 ctest --test-dir build --output-on-failure >> "%LOG%" 2>&1
 if errorlevel 1 (

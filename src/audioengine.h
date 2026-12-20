@@ -119,7 +119,9 @@ public:
     void setInputAgc(const AgcConfig& c) noexcept;
     void setBandwidth(double hz) noexcept {bandwidthHz_=hz;}
     // V27.6 notch before every filter: automatic (WDSP ANF, as in Thetis) and up to 8 manual.
-    void setAutoNotch(bool on,int taps,int delay,double gainMicro,double leakMilli) noexcept {anfOn_=on;anfTaps_=taps;anfDelay_=delay;anfGain_=gainMicro;anfLeak_=leakMilli;anfRevision_.fetch_add(1);}
+    // V2.7.16: only when something changed. Before, every control in the window sent the ANF values
+    // again, and each one restarted its adaptation (a carrier passed at full level for about 1 s).
+    void setAutoNotch(bool on,int taps,int delay,double gainMicro,double leakMilli) noexcept {if(anfOn_.load()==on&&anfTaps_.load()==taps&&anfDelay_.load()==delay&&anfGain_.load()==gainMicro&&anfLeak_.load()==leakMilli)return;anfOn_=on;anfTaps_=taps;anfDelay_=delay;anfGain_=gainMicro;anfLeak_=leakMilli;anfRevision_.fetch_add(1);}
     void setManualNotch(int index,double hz,double widthHz) noexcept {notch_.set(index,hz,widthHz);}
     void setManualNotchCount(int n) noexcept {notch_.setCount(n);}
     // V27.7 SSB tuning correction: 0 off, 1 manual, 2 automatic.

@@ -5002,5 +5002,25 @@
   "O dispositivo ou o Windows recusou o WASAPI exclusivo na %1 (%2). O áudio arrancou em modo partilhado. Ver nas propriedades do dispositivo, separador Avançadas: \"Permitir que as aplicações assumam o controlo exclusivo\".": {
     "en_GB": "The device or Windows refused WASAPI exclusive mode on the %1 (%2). Audio started in shared mode. See the device properties, Advanced tab: \"Allow applications to take exclusive control of this device\".",
     "pt_PT": "O dispositivo ou o Windows recusou o WASAPI exclusivo na %1 (%2). O áudio arrancou em modo partilhado. Ver nas propriedades do dispositivo, separador Avançadas: \"Permitir que as aplicações assumam o controlo exclusivo\"."
+  },
+  "Filtros NR visíveis": {
+    "en_GB": "Visible NR filters",
+    "fr_FR": "Filtres NR visibles",
+    "es_ES": "Filtros NR visibles",
+    "de_DE": "Sichtbare NR-Filter",
+    "it_IT": "Filtri NR visibili",
+    "nl_NL": "Zichtbare NR-filters",
+    "pl_PL": "Widoczne filtry NR",
+    "pt_PT": "Filtros NR visíveis"
+  },
+  "O OFF aparece sempre, e o filtro em uso só desaparece quando se escolher outro. O AUTO continua a poder usar qualquer filtro.": {
+    "en_GB": "OFF is always shown, and the filter in use only disappears once another is chosen. AUTO can still use any filter.",
+    "fr_FR": "OFF reste toujours affiché, et le filtre utilisé ne disparaît qu'une fois un autre choisi. AUTO peut toujours utiliser n'importe quel filtre.",
+    "es_ES": "OFF aparece siempre, y el filtro en uso solo desaparece al elegir otro. AUTO puede seguir usando cualquier filtro.",
+    "de_DE": "OFF wird immer angezeigt, und der aktive Filter verschwindet erst, wenn ein anderer gewählt wird. AUTO kann weiterhin jeden Filter verwenden.",
+    "it_IT": "OFF è sempre visibile, e il filtro in uso scompare solo quando se ne sceglie un altro. AUTO può comunque usare qualsiasi filtro.",
+    "nl_NL": "OFF blijft altijd zichtbaar, en het filter in gebruik verdwijnt pas als je een ander kiest. AUTO kan nog steeds elk filter gebruiken.",
+    "pl_PL": "OFF jest zawsze widoczne, a używany filtr znika dopiero po wybraniu innego. AUTO nadal może używać każdego filtra.",
+    "pt_PT": "O OFF aparece sempre, e o filtro em uso só desaparece quando se escolher outro. O AUTO continua a poder usar qualquer filtro."
   }
 }

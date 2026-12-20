@@ -59,6 +59,6 @@ private:
  QJsonObject controlsJson()const;
  void routeLock(bool running);void refreshHelp();
  QLabel* version_=nullptr;QNetworkAccessManager* net_=nullptr;QJsonObject appState_;
- void applyPanelVisibility();void loadAppState();void saveAppState();void updateVersionLabel();void checkForUpdate(bool manual);void checkDesktopShortcut();
+ void applyPanelVisibility();void loadAppState();void saveAppState();void updateVersionLabel();void checkForUpdate(bool manual,bool atStart=false);void checkDesktopShortcut();
 protected:bool eventFilter(QObject*,QEvent*)override;void resizeEvent(QResizeEvent*)override;void showEvent(QShowEvent*)override;void closeEvent(QCloseEvent*)override;
 };
