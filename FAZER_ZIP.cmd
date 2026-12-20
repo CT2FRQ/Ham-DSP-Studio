@@ -1,16 +1,21 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-rem Faz o ZIP para publicar numa Release do GitHub.
+rem Faz o ZIP para publicar numa Release do GitHub. O COMPILAR.cmd chama-o no fim.
+rem A versao vem de src\buildstamp.cpp (nrVersion), a mesma que aparece no titulo.
 rem Fica fora: config, gravacoes, session.json e os modelos rnnoise_weights_*.bin.
+set "PAUSA=1"
+if /i "%~1"=="--sem-pausa" set "PAUSA="
 if not exist "Ham-DSP-Studio\HamDSPStudio.exe" (
   echo Falta compilar primeiro ^(COMPILAR.cmd^).
-  pause
-  exit /b 1
+  goto fim
 )
-set "VER=%~1"
-if "%VER%"=="" set /p "VER=Versao (ex: 2.7.12): "
-if "%VER%"=="" exit /b 1
+set "VER="
+for /f tokens^=2^ delims^=^" %%V in ('findstr /c:"nrVersion()" "src\buildstamp.cpp"') do set "VER=%%V"
+if "%VER%"=="" (
+  echo Nao encontrei a versao em src\buildstamp.cpp.
+  goto fim
+)
 set "TMPD=%TEMP%\HamDSP_zip"
 if exist "%TMPD%" rmdir /s /q "%TMPD%"
 robocopy "Ham-DSP-Studio" "%TMPD%\Ham-DSP-Studio-%VER%" /E /XD config Gravacoes /XF rnnoise_weights_*.bin session.json *.log /NFL /NDL /NJH /NJS >nul
@@ -20,8 +25,9 @@ if exist "%ZIP%" del "%ZIP%"
 powershell -NoProfile -Command "Compress-Archive -Path '%TMPD%\Ham-DSP-Studio-%VER%' -DestinationPath '%ZIP%'"
 rmdir /s /q "%TMPD%"
 if exist "%ZIP%" (
-  echo PRONTO: %ZIP%
+  echo ZIP PRONTO: %ZIP%
 ) else (
   echo NAO FEZ O ZIP
 )
-pause
+:fim
+if defined PAUSA pause

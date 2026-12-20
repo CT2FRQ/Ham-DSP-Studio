@@ -17,7 +17,7 @@
 
 ## Pedidos de 20/12/2026
 - **Corrigir WASAPI exclusivo:** dá erro na entrada "invalid sample rate".
-- **Traduções:** com o idioma em inglês ficam muitas coisas em português, sobretudo dentro dos NR e nos painéis novos (Notch, NB, Sintonia SSB). Rever todas as línguas.
+- **Traduções:** inglês completo na V2.7.13. Falta traduzir as ajudas longas (balões) para francês, espanhol, alemão, italiano, neerlandês e polaco; hoje aparecem em inglês nessas línguas.
 - **Atalho no ambiente de trabalho:** na primeira vez que o programa abre numa pasta, ver se há atalho no ambiente de trabalho para essa pasta; se não houver, perguntar se quer criar. Guardar nas definições (`config/session.json`) a pasta já verificada, para não procurar em cada arranque. Se a pasta mudar (versão nova noutra pasta), perguntar se quer atualizar o atalho.
 - **Escolher o que aparece na janela principal:** nas definições, marcar que painéis aparecem (do Notch ao AGC: Notch, NB, Sintonia SSB, NR, Leveler, Gate, AGC…); só aparecem os escolhidos.
 - **Modo demonstração:** um guião por função (NR2, Notch, NB…): com áudio a passar, vai mexendo nos controlos e mostra um balão a explicar cada um.

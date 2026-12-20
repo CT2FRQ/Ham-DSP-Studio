@@ -3,8 +3,114 @@
   <context>
     <name>MainWindow</name>
     <message>
+      <source>
+
+O que já foi gravado ficou guardado.</source>
+      <translation>
+
+Das bereits Aufgenommene wurde gespeichert.</translation>
+    </message>
+    <message>
+      <source>
+Relógios entrada/saída: %1</source>
+      <translation>
+Takt Eingang/Ausgang: %1</translation>
+    </message>
+    <message>
+      <source> · Recuperação: %1 ms · Máximo: %2 dB</source>
+      <translation> · Erholung: %1 ms · Maximum: %2 dB</translation>
+    </message>
+    <message>
+      <source> · automático ligado</source>
+      <translation> · automatisch an</translation>
+    </message>
+    <message>
+      <source>%1 Hz (corte %2 ms)</source>
+      <translation>%1 Hz (Schnitt %2 ms)</translation>
+    </message>
+    <message>
+      <source>%1 dB acima do ruído · troca aos %2 dB</source>
+      <translation>%1 dB über Rauschen · Wechsel bei %2 dB</translation>
+    </message>
+    <message>
+      <source>%1 manuais%2</source>
+      <translation>%1 manuell%2</translation>
+    </message>
+    <message>
       <source>(test version)</source>
       <translation>(Testversion)</translation>
+    </message>
+    <message>
+      <source>1 hora</source>
+      <translation>1 Stunde</translation>
+    </message>
+    <message>
+      <source>10 minutos</source>
+      <translation>10 Minuten</translation>
+    </message>
+    <message>
+      <source>128 kbit/s — normal</source>
+      <translation>128 kbit/s — normal</translation>
+    </message>
+    <message>
+      <source>16-bit</source>
+      <translation>16 Bit</translation>
+    </message>
+    <message>
+      <source>16000 Hz · AF ≤ 6 kHz</source>
+      <translation>16000 Hz · AF ≤ 6 kHz</translation>
+    </message>
+    <message>
+      <source>192 kbit/s — alta qualidade</source>
+      <translation>192 kbit/s — hohe Qualität</translation>
+    </message>
+    <message>
+      <source>2 horas</source>
+      <translation>2 Stunden</translation>
+    </message>
+    <message>
+      <source>24-bit</source>
+      <translation>24 Bit</translation>
+    </message>
+    <message>
+      <source>30 minutos</source>
+      <translation>30 Minuten</translation>
+    </message>
+    <message>
+      <source>320 kbit/s — máxima qualidade MP3</source>
+      <translation>320 kbit/s — beste MP3-Qualität</translation>
+    </message>
+    <message>
+      <source>32000 Hz · AF ≤ 10 kHz</source>
+      <translation>32000 Hz · AF ≤ 10 kHz</translation>
+    </message>
+    <message>
+      <source>64 kbit/s — compacto</source>
+      <translation>64 kbit/s — kompakt</translation>
+    </message>
+    <message>
+      <source>96 kbit/s — voz</source>
+      <translation>96 kbit/s — Sprache</translation>
+    </message>
+    <message>
+      <source>A gravação não começou.
+
+</source>
+      <translation>Die Aufnahme ist nicht gestartet.
+
+</translation>
+    </message>
+    <message>
+      <source>A gravação parou antes do tempo.
+
+</source>
+      <translation>Die Aufnahme wurde vorzeitig beendet.
+
+</translation>
+    </message>
+    <message>
+      <source>A imagem importada é reduzida para 1920×1080 e copiada para backgrounds dentro da pasta portable. Copiar essa pasta com o programa para preservar a imagem.</source>
+      <translation>The imported image is reduced to 1920×1080 and copied to the backgrounds folder inside the program folder. Copy that folder with the program to keep the image.</translation>
     </message>
     <message>
       <source>AE Filter</source>
@@ -127,8 +233,28 @@
       <translation>AUTO runs both filters continuously and aligns their delays. CPU use increases. Level is measured before AGC/NR/Leveler; tabs display parameters.</translation>
     </message>
     <message>
+      <source>AUTO · sinal/ruído %1 dB · %2 → %3 acima de %4 dB · agora %5%6</source>
+      <translation>AUTO · Signal/Rauschen %1 dB · %2 → %3 über %4 dB · jetzt %5%6</translation>
+    </message>
+    <message>
       <source>AUTO: first click opens its settings; click again while selected to disable. When disabled, click to enable.</source>
       <translation>AUTO: first click opens its settings; click again while selected to disable. When disabled, click to enable.</translation>
+    </message>
+    <message>
+      <source>Abrir Definições desta função…</source>
+      <translation>Einstellungen dieser Funktion öffnen…</translation>
+    </message>
+    <message>
+      <source>Abrir definições</source>
+      <translation>Einstellungen öffnen</translation>
+    </message>
+    <message>
+      <source>Abrir pasta das definições</source>
+      <translation>Einstellungsordner öffnen</translation>
+    </message>
+    <message>
+      <source>Abrir pasta das gravações</source>
+      <translation>Aufnahmeordner öffnen</translation>
     </message>
     <message>
       <source>Accent / active controls</source>
@@ -191,6 +317,34 @@
       <translation>Erweitert / Diagnose</translation>
     </message>
     <message>
+      <source>Agudos (dB)</source>
+      <translation>Höhen (dB)</translation>
+    </message>
+    <message>
+      <source>Agudos desde (Hz)</source>
+      <translation>Höhen ab (Hz)</translation>
+    </message>
+    <message>
+      <source>Ajusta apenas as cores pelo fundo e máximo observados, separadamente em IN e OUT. O eixo continua em dBFS absolutos; vermelho significa topo relativo quando Auto está ativo, não clipping.</source>
+      <translation>Adjusts only the colours to the observed floor and maximum, separately for IN and OUT. The axis stays in absolute dBFS; red means relative top when Auto is on, not clipping.</translation>
+    </message>
+    <message>
+      <source>Ajusta o ganho das zonas espectrais já pouco atenuadas pela rede. Não mistura o áudio original e mantém a fase processada. Zero desativa esta correção; valores altos podem deixar passar mais ruído.</source>
+      <translation>Adjusts the gain of spectral areas the network already attenuates little. Does not mix in the original audio and keeps the processed phase. Zero turns this correction off; high values can let more noise through.</translation>
+    </message>
+    <message>
+      <source>Ajusta suavemente o contraste visual pelo nível dos bins na banda selecionada. Não altera o áudio. Desativar usa os limites manuais nas Definições.</source>
+      <translation>Gently adjusts the visual contrast to the level of the bins in the selected band. Does not change the audio. When off, the manual limits in Settings are used.</translation>
+    </message>
+    <message>
+      <source>Ajuste dos agudos do espectro processado, com transição de 1500 a 4000 Hz. Zero mantém o equilíbrio original. Pode aumentar ruído residual e clipping.</source>
+      <translation>Treble adjustment of the processed spectrum, with a transition from 1500 to 4000 Hz. Zero keeps the original balance. Can increase residual noise and clipping.</translation>
+    </message>
+    <message>
+      <source>Ajuste dos graves do espectro já processado. Transição até 600 Hz. Aumentar também pode levantar ruído residual e picos.</source>
+      <translation>Bass adjustment of the processed spectrum. Transition up to 600 Hz. Raising it can also lift residual noise and peaks.</translation>
+    </message>
+    <message>
       <source>Algorithms 1–3 are Temporal / NLM / NLM+DFTT in this API. Rescale adjusts noise-profile power; SNR Threshold is not exposed.</source>
       <translation>In dieser API: 1–3 = Temporal / NLM / NLM+DFTT. Rescale ändert die Profilleistung; SNR Threshold fehlt.</translation>
     </message>
@@ -201,6 +355,18 @@
     <message>
       <source>Alpha Knee (dB)</source>
       <translation>Alpha Knee (dB)</translation>
+    </message>
+    <message>
+      <source>Altura das visualizações. Nos VU, arrastar o canto inferior direito ajusta a altura; o separador central ajusta a largura relativa.</source>
+      <translation>Height of the displays. On the VU meters, drag the bottom-right corner to change the height; the centre divider changes the relative width.</translation>
+    </message>
+    <message>
+      <source>Altura dos monitores (px)</source>
+      <translation>Monitorhöhe (px)</translation>
+    </message>
+    <message>
+      <source>Alumínio escovado</source>
+      <translation>Gebürstetes Aluminium</translation>
     </message>
     <message>
       <source>Amplitude</source>
@@ -233,6 +399,26 @@
     <message>
       <source>Apply original WDSP AGC. Prepared dry and AGC paths allow live enable and disable with a short ramp.</source>
       <translation>Apply original WDSP AGC. Prepared dry and AGC paths allow live enable and disable with a short ramp.</translation>
+    </message>
+    <message>
+      <source>Arrastar para redimensionar a janela.</source>
+      <translation>Ziehen, um die Fenstergröße zu ändern.</translation>
+    </message>
+    <message>
+      <source>Arrastar para redimensionar a visualização. O VU mantém a proporção 16:9.</source>
+      <translation>Drag to resize the display. The VU keeps a 16:9 ratio.</translation>
+    </message>
+    <message>
+      <source>As alterações ainda não foram guardadas num perfil.</source>
+      <translation>Die Änderungen wurden noch nicht in einem Profil gespeichert.</translation>
+    </message>
+    <message>
+      <source>As definições (entrada, saída e todas as opções) são guardadas sozinhas ao fechar, em:</source>
+      <translation>Die Einstellungen (Eingang, Ausgang und alle Optionen) werden beim Schließen automatisch gespeichert in:</translation>
+    </message>
+    <message>
+      <source>Atraso do notch automático. Valores maiores protegem mais a voz (a voz muda depressa, a portadora não).</source>
+      <translation>Delay of the automatic notch. Larger values protect the voice more (the voice changes quickly, a carrier does not).</translation>
     </message>
     <message>
       <source>Attack (ms)</source>
@@ -271,12 +457,24 @@
       <translation>Audio-Wasserfall — neueste Zeile oben</translation>
     </message>
     <message>
+      <source>Auto: cores relativas ao fundo e máximo, por monitor. O eixo e os níveis continuam em dBFS absolutos.</source>
+      <translation>Auto: colours relative to the floor and maximum of each monitor. The axis and levels stay in absolute dBFS.</translation>
+    </message>
+    <message>
       <source>Automatic text contrast</source>
       <translation>Automatischer Textkontrast</translation>
     </message>
     <message>
       <source>Automatically choose readable rendered text when selected colors have poor contrast.</source>
       <translation>Automatically choose readable rendered text when selected colors have poor contrast.</translation>
+    </message>
+    <message>
+      <source>Automática</source>
+      <translation>Automatisch</translation>
+    </message>
+    <message>
+      <source>Avançado</source>
+      <translation>Erweitert</translation>
     </message>
     <message>
       <source>Average left and right before DSP. WDSP then computes one mono channel and duplicates it, reducing CPU.</source>
@@ -287,12 +485,24 @@
       <translation>Average the processed channels at the final device output.</translation>
     </message>
     <message>
+      <source>Aviso de latência (ms)</source>
+      <translation>Latenzwarnung (ms)</translation>
+    </message>
+    <message>
       <source>Background-noise tracking time. Longer values make the baseline rise more slowly; quieter levels are followed faster. Initial speech may bias the baseline.</source>
       <translation>Background-noise tracking time. Longer values make the baseline rise more slowly; quieter levels are followed faster. Initial speech may bias the baseline.</translation>
     </message>
     <message>
       <source>Barras</source>
       <translation>Balken</translation>
+    </message>
+    <message>
+      <source>Barras contínuas, quadrados ou segmentos horizontais. Altera apenas o desenho.</source>
+      <translation>Solid bars, squares or horizontal segments. Only changes the drawing.</translation>
+    </message>
+    <message>
+      <source>Barras de frequência</source>
+      <translation>Frequenzbalken</translation>
     </message>
     <message>
       <source>Base visual zoom. Mouse-wheel zoom is additional; dragging pans and double-click resets mouse zoom.</source>
@@ -303,8 +513,16 @@
       <translation>Below this fast RMS threshold, positive leveler gain returns toward unity. It does not mute the input.</translation>
     </message>
     <message>
+      <source>Bitrate MP3 TOTAL de cada ficheiro, partilhado pelos canais: 64 kbit/s compacto; 96 voz; 128 normal; 192/320 maior qualidade. Uma hora a 96 kbit/s ocupa cerca de 43,2 MB por ficheiro; dois ficheiros cerca de 86,4 MB. MP3 grava a 48 kHz, reamostrando apenas a gravação quando necessário.</source>
+      <translation>TOTAL MP3 bitrate of each file, shared by the channels: 64 kbit/s compact; 96 voice; 128 normal; 192/320 higher quality. One hour at 96 kbit/s takes about 43.2 MB per file; two files about 86.4 MB. MP3 records at 48 kHz, resampling only the recording when needed.</translation>
+    </message>
+    <message>
       <source>Blackman</source>
       <translation>Blackman</translation>
+    </message>
+    <message>
+      <source>Bom compromisso entre limpeza e naturalidade.</source>
+      <translation>Guter Kompromiss zwischen Reinigung und Natürlichkeit.</translation>
     </message>
     <message>
       <source>Boost threshold (dBFS)</source>
@@ -315,16 +533,48 @@
       <translation>Rahmen</translation>
     </message>
     <message>
+      <source>Botão direito no espetro ou nas barras para pôr um notch nessa frequência. 0 Hz = notch desligado.</source>
+      <translation>Rechtsklick auf Spektrum oder Balken setzt einen Notch auf diese Frequenz. 0 Hz = Notch aus.</translation>
+    </message>
+    <message>
       <source>Buffer</source>
       <translation>Puffer</translation>
+    </message>
+    <message>
+      <source>Básico</source>
+      <translation>Grundlegend</translation>
     </message>
     <message>
       <source>Callback CPU</source>
       <translation>Callback-CPU</translation>
     </message>
     <message>
+      <source>Canais</source>
+      <translation>Kanäle</translation>
+    </message>
+    <message>
+      <source>Canal</source>
+      <translation>Kanal</translation>
+    </message>
+    <message>
       <source>Capture device. Changing it requires stopping the audio streams.</source>
       <translation>Capture device. Changing it requires stopping the audio streams.</translation>
+    </message>
+    <message>
+      <source>Carbono cinzento</source>
+      <translation>Graues Carbon</translation>
+    </message>
+    <message>
+      <source>Carga do DSP agora: %1% (média de %2 s). Gráfico dos últimos 5 minutos; em cima, a média de cada filtro.</source>
+      <translation>DSP-Last jetzt: %1 % (Mittel über %2 s). Diagramm der letzten 5 Minuten; oben der Mittelwert jedes Filters.</translation>
+    </message>
+    <message>
+      <source>Carga do DSP: começa a ser registada quando o áudio está a correr.</source>
+      <translation>DSP-Last: wird aufgezeichnet, sobald Audio läuft.</translation>
+    </message>
+    <message>
+      <source>Carregar imagem de fundo…</source>
+      <translation>Hintergrundbild laden…</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -339,6 +589,10 @@
       <translation>Choose a fixed input RMS threshold or a threshold relative to the estimated background noise. This does not classify RF signal strength.</translation>
     </message>
     <message>
+      <source>Choose color.</source>
+      <translation>Farbe wählen.</translation>
+    </message>
+    <message>
       <source>Choose color…</source>
       <translation>Farbe auswählen…</translation>
     </message>
@@ -351,12 +605,72 @@
       <translation>Choose the built-in standard RNNoise model or a compatible external model. External model replacement requires stopping audio.</translation>
     </message>
     <message>
+      <source>Clica ou arrasta para mudar o ponto de troca para o filtro de sinal forte.</source>
+      <translation>Click or drag to change the switch point to the strong-signal filter.</translation>
+    </message>
+    <message>
       <source>Close</source>
       <translation>Schließen</translation>
     </message>
     <message>
+      <source>Clássica SDR</source>
+      <translation>Klassisch SDR</translation>
+    </message>
+    <message>
+      <source>Compara a máscara com o instante certo do sinal de entrada. Ligado: ataques e finais de palavra mais completos e Max Gain, Alpha e Mask Floor atuam onde devem. Desligado: comportamento antigo (até à V25).</source>
+      <translation>Compares the mask with the right moment of the input signal. On: fuller word starts and endings, and Max Gain, Alpha and Mask Floor act where they should. Off: old behaviour (up to V25).</translation>
+    </message>
+    <message>
+      <source>Compensar atraso entre IN e OUT</source>
+      <translation>Verzögerung zwischen IN und OUT ausgleichen</translation>
+    </message>
+    <message>
+      <source>Comprimento do filtro adaptativo do notch automático. Mais taps separam melhor tons próximos, mas reagem mais devagar.</source>
+      <translation>Length of the adaptive filter of the automatic notch. More taps separate close tones better but react more slowly.</translation>
+    </message>
+    <message>
+      <source>Continuar</source>
+      <translation>Fortsetzen</translation>
+    </message>
+    <message>
+      <source>Cor do tema</source>
+      <translation>Designfarbe</translation>
+    </message>
+    <message>
+      <source>Cores automáticas</source>
+      <translation>Automatische Farben</translation>
+    </message>
+    <message>
       <source>Cores por nível</source>
       <translation>Pegelfarben</translation>
+    </message>
+    <message>
+      <source>Cores verde/amarelo/laranja/vermelho por amplitude. Com Cores automáticas, a escala é relativa ao fundo e pico de cada monitor; sem Auto segue a escala visual fixa. Vermelho relativo não significa clipping.</source>
+      <translation>Green/yellow/orange/red colours by amplitude. With Automatic colours the scale is relative to the floor and peak of each monitor; without Auto it follows the fixed visual scale. Relative red does not mean clipping.</translation>
+    </message>
+    <message>
+      <source>Correção</source>
+      <translation>Korrektur</translation>
+    </message>
+    <message>
+      <source>Corrige uma estação SSB mal sintonizada só pelo áudio, com qualquer rádio. Manual: escolhes os Hz. Automática: o programa mede o desvio pelos harmónicos da voz (precisa de 5 a 10 s de fala) e corrige devagar, até ±300 Hz. Acrescenta 2,6 ms de atraso.</source>
+      <translation>Corrects a mistuned SSB station from the audio alone, with any radio. Manual: you choose the Hz. Automatic: the program measures the offset from the voice harmonics (needs 5 to 10 s of speech) and corrects it slowly, up to ±300 Hz. Adds 2.6 ms of delay.</translation>
+    </message>
+    <message>
+      <source>Corte inferior (Hz)</source>
+      <translation>Untere Grenze (Hz)</translation>
+    </message>
+    <message>
+      <source>Corte inferior após o filtro neural, com transição suave de 100 Hz. Zero desativa o corte inferior. Não recupera frequências removidas pela rede.</source>
+      <translation>Low cut after the neural filter, with a smooth 100 Hz transition. Zero turns the low cut off. Does not bring back frequencies removed by the network.</translation>
+    </message>
+    <message>
+      <source>Corte superior (Hz)</source>
+      <translation>Obere Grenze (Hz)</translation>
+    </message>
+    <message>
+      <source>Corte superior após o filtro neural, com transição de 100 Hz. Abrir a banda permite passar mais conteúdo já existente; não alarga o treino da rede. Amostragem interna 16 kHz.</source>
+      <translation>High cut after the neural filter, with a 100 Hz transition. Opening the band lets more existing content through; it does not widen the network training. Internal sampling 16 kHz.</translation>
     </message>
     <message>
       <source>Crossfade (ms)</source>
@@ -379,12 +693,20 @@
       <translation>Standardwerte</translation>
     </message>
     <message>
+      <source>Definições desta visualização…</source>
+      <translation>Einstellungen dieser Anzeige…</translation>
+    </message>
+    <message>
       <source>Delay</source>
       <translation>Delay</translation>
     </message>
     <message>
       <source>Delay, in samples, between the adaptive filter reference and current input.</source>
       <translation>Delay, in samples, between the adaptive filter reference and current input.</translation>
+    </message>
+    <message>
+      <source>Deslocamento manual (Hz)</source>
+      <translation>Manuelle Verschiebung (Hz)</translation>
     </message>
     <message>
       <source>Detection method</source>
@@ -409,6 +731,26 @@
     <message>
       <source>Driver + queues + declared DSP delay. No round-trip measurement.</source>
       <translation>Treiber + Warteschlangen + deklarierte DSP-Verzögerung. Keine Roundtrip-Messung.</translation>
+    </message>
+    <message>
+      <source>Duração de cada corte. 0 = medida automaticamente em cada estalido (o filtro do rádio estica-os para 1 a 8 ms).</source>
+      <translation>Length of each cut. 0 = measured automatically on each click (the radio filter stretches them to 1 to 8 ms).</translation>
+    </message>
+    <message>
+      <source>Duração máxima</source>
+      <translation>Maximale Dauer</translation>
+    </message>
+    <message>
+      <source>Duração máxima de áudio efetivamente gravado. A pausa não conta. Ao atingir o limite, os ficheiros são finalizados e a receção continua.</source>
+      <translation>Maximum length of audio actually recorded. Pauses do not count. When the limit is reached, the files are finished and reception continues.</translation>
+    </message>
+    <message>
+      <source>Duração personalizada (min)</source>
+      <translation>Eigene Dauer (min)</translation>
+    </message>
+    <message>
+      <source>Efeito (%)</source>
+      <translation>Wirkung (%)</translation>
     </message>
     <message>
       <source>Effect (%)</source>
@@ -451,8 +793,44 @@
       <translation>Eingang und Ausgang</translation>
     </message>
     <message>
+      <source>Equilibrado</source>
+      <translation>Ausgewogen</translation>
+    </message>
+    <message>
+      <source>Erro ao codificar ou escrever a gravação.</source>
+      <translation>Fehler beim Kodieren oder Schreiben der Aufnahme.</translation>
+    </message>
+    <message>
+      <source>Escala de cinzentos</source>
+      <translation>Graustufen</translation>
+    </message>
+    <message>
+      <source>Escolher estéreo real ou a média mono (L+R)/2. A escolha não altera o processamento recebido.</source>
+      <translation>Choose true stereo or the mono average (L+R)/2. The choice does not change the processing.</translation>
+    </message>
+    <message>
+      <source>Escolher o clássico integrado, o pequeno ou grande modernos incluídos, ou um ficheiro externo compatível. Todos usam 30 ms declarados para manter a troca alinhada. O carregamento é preparado em segundo plano; a troca usa transição sem reabrir os dispositivos. O modelo anterior mantém-se se o ficheiro não for compatível.</source>
+      <translation>Choose the built-in classic model, the small or large modern models, or a compatible external file. All declare 30 ms to keep switching aligned. Loading is prepared in the background; switching uses a crossfade without reopening the devices. The previous model stays if the file is not compatible.</translation>
+    </message>
+    <message>
       <source>Esconder visualizações</source>
       <translation>Visualisierungen ausblenden</translation>
+    </message>
+    <message>
+      <source>Espaço aproximado por hora: %1 MB no total (%2 ficheiro(s)).</source>
+      <translation>Ungefährer Platz pro Stunde: %1 MB insgesamt (%2 Datei(en)).</translation>
+    </message>
+    <message>
+      <source>Espaço livre no disco abaixo da reserva configurada.</source>
+      <translation>Freier Speicher unter der eingestellten Reserve.</translation>
+    </message>
+    <message>
+      <source>Esquecimento do notch automático. Mais alto larga mais depressa uma portadora que desapareceu.</source>
+      <translation>Forgetting rate of the automatic notch. Higher lets go of a carrier that has disappeared more quickly.</translation>
+    </message>
+    <message>
+      <source>Este é o NR2+: o NR2 do Thetis com duas passagens. A segunda limpa o ruído que a primeira deixa nas pausas. Em "NR2+ · 2.ª passagem" escolhes a intensidade; 0 % desliga-a e fica o NR2 original.</source>
+      <translation>This is NR2+: the Thetis NR2 with two passes. The second pass cleans the noise the first leaves in the pauses. Set its strength in "NR2+ · 2nd pass"; 0 % turns it off and leaves the original NR2.</translation>
     </message>
     <message>
       <source>Estimated latency</source>
@@ -461,6 +839,18 @@
     <message>
       <source>Estimated reference - Relearn during a pause if needed</source>
       <translation>Estimated reference - Relearn during a pause if needed</translation>
+    </message>
+    <message>
+      <source>Estéreo</source>
+      <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Estéreo: IN à esquerda / OUT à direita</source>
+      <translation>Stereo: IN links / OUT rechts</translation>
+    </message>
+    <message>
+      <source>Experimental: suaviza o logaritmo do ganho entre três bins vizinhos, apenas em zonas pouco suprimidas. Zero desativa. Não é a suavização temporal Attack/Release.</source>
+      <translation>Experimental: smooths the log gain across three neighbouring bins, only in lightly suppressed areas. Zero turns it off. Not the Attack/Release time smoothing.</translation>
     </message>
     <message>
       <source>External model</source>
@@ -475,6 +865,10 @@
       <translation>FFT</translation>
     </message>
     <message>
+      <source>FFT e Panadapter AF — espectro</source>
+      <translation>FFT und AF-Panadapter — Spektrum</translation>
+    </message>
+    <message>
       <source>FFT size. Larger values improve frequency-bin spacing but span more time; this does not add DSP audio latency.</source>
       <translation>FFT size. Larger values improve frequency-bin spacing but span more time; this does not add DSP audio latency.</translation>
     </message>
@@ -487,12 +881,36 @@
       <translation>FFT window, with coherent-gain amplitude calibration. Hann is the default.</translation>
     </message>
     <message>
+      <source>FLAC — comprimido sem perdas</source>
+      <translation>FLAC — verlustfrei komprimiert</translation>
+    </message>
+    <message>
+      <source>FLAC: qualidade sem perdas; tamanho variável conforme o áudio. O ruído pode reduzir a compressão.</source>
+      <translation>FLAC: lossless quality; size depends on the audio. Noise can reduce the compression.</translation>
+    </message>
+    <message>
       <source>Factor (%)</source>
       <translation>Factor (%)</translation>
     </message>
     <message>
+      <source>Fechar sem guardar perfil</source>
+      <translation>Schließen ohne Profil zu speichern</translation>
+    </message>
+    <message>
+      <source>Ficheiros de áudio</source>
+      <translation>Audiodateien</translation>
+    </message>
+    <message>
+      <source>Filtros NR e AUTO</source>
+      <translation>NR-Filter und AUTO</translation>
+    </message>
+    <message>
       <source>Final output gain after NR and RX Leveler. Excessive positive gain can clip the device output.</source>
       <translation>Final output gain after NR and RX Leveler. Excessive positive gain can clip the device output.</translation>
+    </message>
+    <message>
+      <source>Finalizar os ficheiros WAV; não para a receção.</source>
+      <translation>Dateien abschließen; der Empfang läuft weiter.</translation>
     </message>
     <message>
       <source>Fixed input gain (dB)</source>
@@ -503,12 +921,40 @@
       <translation>Fixed threshold</translation>
     </message>
     <message>
+      <source>Formato</source>
+      <translation>Format</translation>
+    </message>
+    <message>
       <source>Fourth-order AF low-pass cutoff. A live change uses a short crossfade. This does not change the DSP sample rate.</source>
       <translation>Fourth-order AF low-pass cutoff. A live change uses a short crossfade. This does not change the DSP sample rate.</translation>
     </message>
     <message>
       <source>Frequency bars</source>
       <translation>Frequenzbalken</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 1. 0 = desligado.</source>
+      <translation>Frequency of manual notch 1. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 2. 0 = desligado.</source>
+      <translation>Frequency of manual notch 2. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 3. 0 = desligado.</source>
+      <translation>Frequency of manual notch 3. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 4. 0 = desligado.</source>
+      <translation>Frequency of manual notch 4. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência onde começa a proteção adicional dos agudos; aumenta suavemente durante os 1200 Hz seguintes.</source>
+      <translation>Frequency where the extra treble protection starts; it rises smoothly over the next 1200 Hz.</translation>
+    </message>
+    <message>
+      <source>Fundos e bordas</source>
+      <translation>Hintergründe und Ränder</translation>
     </message>
     <message>
       <source>Gain Method</source>
@@ -535,6 +981,26 @@
       <translation>Gain ×10⁻⁶</translation>
     </message>
     <message>
+      <source>Ganho constante no modo Fixed. Não regula automaticamente o nível; valores elevados podem causar clipping e amplificar ruído.</source>
+      <translation>Constant gain in Fixed mode. Does not regulate the level automatically; high values can cause clipping and amplify noise.</translation>
+    </message>
+    <message>
+      <source>Ganho fixo (dB)</source>
+      <translation>Feste Verstärkung (dB)</translation>
+    </message>
+    <message>
+      <source>Ganho manual (dB). Roda: 1 dB; teclado ou arrastar.</source>
+      <translation>Manuelle Verstärkung (dB). Mausrad: 1 dB; Tastatur oder Ziehen.</translation>
+    </message>
+    <message>
+      <source>Ganho máximo (dB)</source>
+      <translation>Maximale Verstärkung (dB)</translation>
+    </message>
+    <message>
+      <source>Ganho máximo AGC real, em dB, nos modos Fast, Slow e Auto. Corresponde a max_gain=10^(dB/20) do WDSP. Valores altos amplificam também ruído; o modo Manual mantém o limite anterior.</source>
+      <translation>Real AGC maximum gain, in dB, in Fast, Slow and Auto modes. Corresponds to WDSP max_gain=10^(dB/20). High values also amplify noise; Manual mode keeps the previous limit.</translation>
+    </message>
+    <message>
       <source>Gap between strong-entry and weak-return thresholds. In Adaptive mode the effective gap is limited to 75 percent of the margin, keeping the return threshold above the estimated noise floor.</source>
       <translation>Gap between strong-entry and weak-return thresholds. In Adaptive mode the effective gap is limited to 75 percent of the margin, keeping the return threshold above the estimated noise floor.</translation>
     </message>
@@ -551,12 +1017,68 @@
       <translation>Gate threshold (dBFS)</translation>
     </message>
     <message>
+      <source>Gelo</source>
+      <translation>Eis</translation>
+    </message>
+    <message>
       <source>General</source>
       <translation>Allgemein</translation>
     </message>
     <message>
+      <source>Grande (moderno)</source>
+      <translation>Groß (modern)</translation>
+    </message>
+    <message>
+      <source>Granito negro</source>
+      <translation>Schwarzer Granit</translation>
+    </message>
+    <message>
       <source>Graphite</source>
       <translation>Graphit</translation>
+    </message>
+    <message>
+      <source>Gravar</source>
+      <translation>Aufnehmen</translation>
+    </message>
+    <message>
+      <source>Gravação</source>
+      <translation>Aufnahme</translation>
+    </message>
+    <message>
+      <source>Gravação cancelada.</source>
+      <translation>Aufnahme abgebrochen.</translation>
+    </message>
+    <message>
+      <source>Gravação finalizada no limite WAV de 4 GiB.</source>
+      <translation>Aufnahme an der WAV-Grenze von 4 GiB beendet.</translation>
+    </message>
+    <message>
+      <source>Gravação finalizada: duração máxima atingida.</source>
+      <translation>Aufnahme beendet: maximale Dauer erreicht.</translation>
+    </message>
+    <message>
+      <source>Gravação finalizada: reserva mínima de espaço em disco.</source>
+      <translation>Aufnahme beendet: minimale Speicherreserve erreicht.</translation>
+    </message>
+    <message>
+      <source>Gravação interrompida: fila cheia; o disco/codificador não acompanhou o áudio.</source>
+      <translation>Aufnahme unterbrochen: Warteschlange voll; Datenträger/Encoder kam nicht mit.</translation>
+    </message>
+    <message>
+      <source>Gravação não iniciada. </source>
+      <translation>Aufnahme nicht gestartet. </translation>
+    </message>
+    <message>
+      <source>Gravação preparada: começa ao carregar em Iniciar áudio.</source>
+      <translation>Aufnahme bereit: startet mit Audio starten.</translation>
+    </message>
+    <message>
+      <source>Graves (dB)</source>
+      <translation>Bässe (dB)</translation>
+    </message>
+    <message>
+      <source>Ham DSP Studio · %1 · compilado %2</source>
+      <translation>Ham DSP Studio · %1 · erstellt %2</translation>
     </message>
     <message>
       <source>Hamming</source>
@@ -583,8 +1105,36 @@
       <translation>Hysterese (dB)</translation>
     </message>
     <message>
+      <source>Hz a deslocar o áudio. Positivo sobe a voz (fica mais aguda), negativo desce. Usa quando a voz soa a pato (aguda demais) ou abafada (grave demais).</source>
+      <translation>Hz to shift the audio. Positive raises the voice (higher pitch), negative lowers it. Use it when the voice sounds like Donald Duck (too high) or muffled (too low).</translation>
+    </message>
+    <message>
+      <source>IN e OUT: dois ficheiros</source>
+      <translation>IN und OUT: zwei Dateien</translation>
+    </message>
+    <message>
+      <source>IN grava antes do ganho manual; OUT grava o áudio efetivamente enviado ao dispositivo, depois do processamento e ganho. Ambos usam o mesmo identificador de data/hora, sem alinhamento de round-trip.</source>
+      <translation>IN records before the manual gain; OUT records the audio actually sent to the device, after processing and gain. Both use the same date/time stamp, without round-trip alignment.</translation>
+    </message>
+    <message>
+      <source>Imagem de fundo inválida ou maior que 40 megapíxeis.</source>
+      <translation>Ungültiges Hintergrundbild oder größer als 40 Megapixel.</translation>
+    </message>
+    <message>
+      <source>Imagem personalizada</source>
+      <translation>Eigenes Bild</translation>
+    </message>
+    <message>
+      <source>Inclinação da curva de ganho, com a conversão usada no WCPAGC/Thetis. Zero faz compressão de nível mais firme; valores maiores deixam variar mais o nível.</source>
+      <translation>Slope of the gain curve, with the conversion used in WCPAGC/Thetis. Zero gives firmer level compression; larger values let the level vary more.</translation>
+    </message>
+    <message>
       <source>Independent device clocks may drift. Driver and DSP latency are reported separately; round-trip is not measured.</source>
       <translation>Unabhängige Takte können driften. Treiber- und DSP-Latenz getrennt; kein Roundtrip gemessen.</translation>
+    </message>
+    <message>
+      <source>Iniciar gravação WAV. Escolher IN, OUT ou ambos nas Definições → Gravação.</source>
+      <translation>Aufnahme starten. IN, OUT oder beides unter Einstellungen → Aufnahme wählen.</translation>
     </message>
     <message>
       <source>Initial queue</source>
@@ -615,6 +1165,10 @@
       <translation>Ungültiges Profil</translation>
     </message>
     <message>
+      <source>Janela do segundo NR2. 1024 limpa mais as pausas e acrescenta menos atraso; 4096 é mais suave na voz mas acrescenta 80 ms.</source>
+      <translation>Window of the second NR2. 1024 cleans the pauses more and adds less delay; 4096 is gentler on the voice but adds 80 ms.</translation>
+    </message>
+    <message>
       <source>Keep the highest observed FFT-bin levels until Peak Hold is reset.</source>
       <translation>Keep the highest observed FFT-bin levels until Peak Hold is reset.</translation>
     </message>
@@ -625,6 +1179,30 @@
     <message>
       <source>Language</source>
       <translation>Sprache</translation>
+    </message>
+    <message>
+      <source>Largura (Hz)</source>
+      <translation>Breite (Hz)</translation>
+    </message>
+    <message>
+      <source>Largura do corte (ms, 0 = automática)</source>
+      <translation>Schnittbreite (ms, 0 = automatisch)</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 1. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 1. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 2. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 2. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 3. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 3. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 4. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 4. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
     </message>
     <message>
       <source>Leak ×10⁻³</source>
@@ -655,8 +1233,40 @@
       <translation>Leveler input RMS</translation>
     </message>
     <message>
+      <source>Liga a correção de sintonia SSB com o método escolhido dentro do painel (Manual ou Automática).</source>
+      <translation>Turns on SSB tuning correction with the method chosen inside the panel (Manual or Automatic).</translation>
+    </message>
+    <message>
+      <source>Liga os notches manuais. Para pôr um, clica com o botão direito no espetro ou nas barras, na frequência do assobio.</source>
+      <translation>Turns on the manual notches. To place one, right-click the spectrum or the bars at the whistle frequency.</translation>
+    </message>
+    <message>
+      <source>Limiar Hang (%)</source>
+      <translation>Hang-Schwelle (%)</translation>
+    </message>
+    <message>
+      <source>Limiar de Hang do WCPAGC em percentagem, equivalente ao slider do Thetis. Atua quando o modo usa Hang.</source>
+      <translation>WCPAGC Hang threshold in percent, equivalent to the Thetis slider. Acts when the mode uses Hang.</translation>
+    </message>
+    <message>
+      <source>Limiar do aviso de latência estimada. Não altera o áudio.</source>
+      <translation>Schwelle der Warnung für geschätzte Latenz. Ändert das Audio nicht.</translation>
+    </message>
+    <message>
+      <source>Limiar do aviso vermelho. O valor mostrado tem média de um segundo e atualiza quatro vezes por segundo. O aviso usa o valor instantâneo para não ocultar aumentos.</source>
+      <translation>Threshold of the red warning. The value shown is a one-second average updated four times per second. The warning uses the instantaneous value so increases are not hidden.</translation>
+    </message>
+    <message>
       <source>Limit the maximum AGC gain using this input threshold. This is not a muting noise gate.</source>
       <translation>Limit the maximum AGC gain using this input threshold. This is not a muting noise gate.</translation>
+    </message>
+    <message>
+      <source>Limite personalizado de gravação, em minutos. Os presets de 10 min/30 min/1 h/2 h não usam este campo.</source>
+      <translation>Custom recording limit, in minutes. The 10 min/30 min/1 h/2 h presets do not use this field.</translation>
+    </message>
+    <message>
+      <source>Limpar notches</source>
+      <translation>Notches löschen</translation>
     </message>
     <message>
       <source>Lisas</source>
@@ -679,8 +1289,24 @@
       <translation>Lowest displayed spectral amplitude in dBFS per bin. It changes only the display.</translation>
     </message>
     <message>
+      <source>MP3 — tamanho reduzido</source>
+      <translation>MP3 — geringe Größe</translation>
+    </message>
+    <message>
       <source>Main background</source>
       <translation>Haupthintergrund</translation>
+    </message>
+    <message>
+      <source>Manter os máximos neste monitor. Desativar para reiniciar.</source>
+      <translation>Spitzen auf diesem Monitor halten. Ausschalten zum Zurücksetzen.</translation>
+    </message>
+    <message>
+      <source>Mantém os máximos do espectro da entrada, independentemente da saída. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras.</source>
+      <translation>Holds the input spectrum peaks, independently of the output. Turning it off resets the Peak. Available in FFT, AF Panadapter and bars.</translation>
+    </message>
+    <message>
+      <source>Mantém os máximos do espectro da saída, independentemente da entrada. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras.</source>
+      <translation>Holds the output spectrum peaks, independently of the input. Turning it off resets the Peak. Available in FFT, AF Panadapter and bars.</translation>
     </message>
     <message>
       <source>Manual</source>
@@ -691,12 +1317,20 @@
       <translation>Manual input gain applied before AF filtering, AGC and noise reduction. Positive values amplify the input.</translation>
     </message>
     <message>
+      <source>Manual mantém as afinações anteriores. Fast usa recuperação 50 ms; Slow 500 ms e hang original WDSP. Auto adapta a recuperação pelo nível acima do ruído, de 150 a 1500 ms; é uma extensão da aplicação.</source>
+      <translation>Manual keeps the previous settings. Fast uses 50 ms recovery; Slow 500 ms and the original WDSP hang. Auto adapts the recovery to the level above noise, from 150 to 1500 ms; this is an extension of this program.</translation>
+    </message>
+    <message>
       <source>Margin too high for the current noise floor</source>
       <translation>Margin too high for the current noise floor</translation>
     </message>
     <message>
       <source>Mask Floor (dB)</source>
       <translation>Mask Floor (dB)</translation>
+    </message>
+    <message>
+      <source>Material do fundo</source>
+      <translation>Hintergrundmaterial</translation>
     </message>
     <message>
       <source>Max Gain (dB)</source>
@@ -727,6 +1361,18 @@
       <translation>Maximum positive leveler gain. It does not change the noise-reduction algorithm.</translation>
     </message>
     <message>
+      <source>Medição com AUTO ligado e o áudio a correr</source>
+      <translation>Messung bei aktivem AUTO und laufendem Audio</translation>
+    </message>
+    <message>
+      <source>Memória (s)</source>
+      <translation>Gedächtnis (s)</translation>
+    </message>
+    <message>
+      <source>Metálico</source>
+      <translation>Metallisch</translation>
+    </message>
+    <message>
       <source>Midnight blue</source>
       <translation>Mitternachtsblau</translation>
     </message>
@@ -737,6 +1383,10 @@
     <message>
       <source>Missing device: a safe alternative was selected. Audio remains stopped.</source>
       <translation>Gerät fehlt: sichere Alternative gewählt. Audio bleibt gestoppt.</translation>
+    </message>
+    <message>
+      <source>Mistura entre o som filtrado (100%) e o original (0%), alinhados no tempo e por isso sem eco. Entre 80 e 95% costuma devolver naturalidade em sinais médios e fortes.</source>
+      <translation>Mix between the filtered sound (100%) and the original (0%), time-aligned so there is no echo. Between 80 and 95% usually brings back a natural sound on medium and strong signals.</translation>
     </message>
     <message>
       <source>Mix denoised RNNoise audio with its latency-aligned dry signal.</source>
@@ -751,8 +1401,24 @@
       <translation>Model</translation>
     </message>
     <message>
+      <source>Modo AGC</source>
+      <translation>AGC-Modus</translation>
+    </message>
+    <message>
+      <source>Monitores</source>
+      <translation>Monitore</translation>
+    </message>
+    <message>
+      <source>Monitores e dimensoes</source>
+      <translation>Monitore und Größe</translation>
+    </message>
+    <message>
       <source>Monitors</source>
       <translation>Monitors</translation>
+    </message>
+    <message>
+      <source>Mono (L+R)/2</source>
+      <translation>Mono (L+R)/2</translation>
     </message>
     <message>
       <source>Mono input</source>
@@ -761,6 +1427,34 @@
     <message>
       <source>Mono output</source>
       <translation>Mono-Ausgang</translation>
+    </message>
+    <message>
+      <source>Mostra os controlos do NR5+ que mudam pouco o som: Max Gain, Alpha, Knee, Tau, Smooth e Suavização espectral. Os valores continuam a ser usados mesmo escondidos.</source>
+      <translation>Shows the NR5+ controls that change the sound little: Max Gain, Alpha, Knee, Tau, Smooth and Spectral smoothing. Their values are still used when hidden.</translation>
+    </message>
+    <message>
+      <source>Mostrar controlos avançados (mudam pouco o som)</source>
+      <translation>Erweiterte Regler anzeigen (wenig Einfluss auf den Klang)</translation>
+    </message>
+    <message>
+      <source>Mármore rosa</source>
+      <translation>Rosa Marmor</translation>
+    </message>
+    <message>
+      <source>Máscara alinhada</source>
+      <translation>Ausgerichtete Maske</translation>
+    </message>
+    <message>
+      <source>Máxima limpeza para sinais ao nível do ruído.</source>
+      <translation>Maximale Reinigung für Signale auf Rauschniveau.</translation>
+    </message>
+    <message>
+      <source>NB adaptativo (impulsos repetitivos)</source>
+      <translation>Adaptiver NB (wiederkehrende Impulse)</translation>
+    </message>
+    <message>
+      <source>NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Cada fonte encontrada ou perdida aparece na lista.</source>
+      <translation>Noise blanker that learns the rhythm of repetitive clicks (electric fences, sparks, switching supplies), predicts the next one and cuts only that instant, filling it with the continuation of the sound. No delay. Every source found or lost appears in the list.</translation>
     </message>
     <message>
       <source>NPE Method</source>
@@ -775,12 +1469,36 @@
       <translation>NR-Position</translation>
     </message>
     <message>
+      <source>NR2+ · 2.ª passagem (%)</source>
+      <translation>NR2+ · 2. Durchgang (%)</translation>
+    </message>
+    <message>
+      <source>NR2+ · janela</source>
+      <translation>NR2+ · Fenster</translation>
+    </message>
+    <message>
+      <source>NR2+: passa o áudio por um segundo NR2 depois do primeiro. As pausas ficam muito mais silenciosas (−63 dBFS em vez de −47 na tua gravação). 0 = NR2 original. Valores altos podem tornar a voz mais "aguada" em sinais fracos; aí usa o NR5+ ou o AUTO.</source>
+      <translation>NR2+: runs the audio through a second NR2 after the first. Pauses become much quieter (−63 dBFS instead of −47 in a test recording). 0 = original NR2. High values can make the voice sound "watery" on weak signals; use NR5+ or AUTO there.</translation>
+    </message>
+    <message>
+      <source>NR3: clássico, pequeno/grande modernos e ficheiro externo disponíveis. Troca durante o áudio a 48 kHz.</source>
+      <translation>NR3: classic, small/large modern and external file available. Switches while audio runs at 48 kHz.</translation>
+    </message>
+    <message>
+      <source>Nas gravações individuais: preservar L/R em estéreo ou guardar a média mono. No ficheiro estéreo IN/OUT, o programa força dois canais: entrada mono no esquerdo e saída mono no direito.</source>
+      <translation>For single recordings: keep L/R in stereo or save the mono average. In the stereo IN/OUT file the program forces two channels: mono input on the left and mono output on the right.</translation>
+    </message>
+    <message>
       <source>Native libspecbleach noise-whitening percentage.</source>
       <translation>Native libspecbleach noise-whitening percentage.</translation>
     </message>
     <message>
       <source>Native libspecbleach suppression-mask smoothing percentage.</source>
       <translation>Native libspecbleach suppression-mask smoothing percentage.</translation>
+    </message>
+    <message>
+      <source>Natural</source>
+      <translation>Natürlich</translation>
     </message>
     <message>
       <source>No noise reduction</source>
@@ -839,8 +1557,32 @@
       <translation>Normal view stops at 10 kHz. Diagnostic Nyquist view shows the full sampled band to investigate images or harmonics.</translation>
     </message>
     <message>
+      <source>Normalização rápida (ms)</source>
+      <translation>Schnelle Normalisierung (ms)</translation>
+    </message>
+    <message>
+      <source>Nos dois ficheiros IN/OUT ou no estéreo IN/OUT: associa a saída à entrada pela identidade da amostra e compensa o atraso declarado pelos DSP. A espera nas filas fica compensada sem introduzir mais atraso na escuta. Não é uma medição física do rádio ou dos drivers; mudanças de NR e filtros de fase variável podem deixar diferenças transitórias.</source>
+      <translation>In the two IN/OUT files or the stereo IN/OUT file: matches output to input by sample identity and compensates the delay declared by the DSP. Queue waiting is compensated without adding listening delay. This is not a physical measurement of the radio or drivers; NR changes and variable-phase filters can leave short differences.</translation>
+    </message>
+    <message>
       <source>Not exposed by this library API</source>
       <translation>Von dieser API nicht angeboten</translation>
+    </message>
+    <message>
+      <source>Notch %1 em %2 Hz</source>
+      <translation>Notch %1 bei %2 Hz</translation>
+    </message>
+    <message>
+      <source>Notch automático (ANF)</source>
+      <translation>Automatischer Notch (ANF)</translation>
+    </message>
+    <message>
+      <source>Notch automático do WDSP (ANF), o mesmo do Thetis. Segue sozinho portadoras e assobios estáveis e tira-os antes dos filtros. Pode deixar a voz um pouco mais oca: liga só quando houver portadoras.</source>
+      <translation>WDSP automatic notch (ANF), the same as in Thetis. It follows steady carriers and whistles by itself and removes them before the filters. It can make the voice slightly hollow: turn it on only when there are carriers.</translation>
+    </message>
+    <message>
+      <source>Notches manuais</source>
+      <translation>Manuelle Notches</translation>
     </message>
     <message>
       <source>Number of adaptive notch filter taps. Used only when ANF is enabled.</source>
@@ -851,12 +1593,72 @@
       <translation>Nyquist · diagnostics</translation>
     </message>
     <message>
+      <source>Não foi possível criar o ficheiro em:
+%1</source>
+      <translation>Datei konnte nicht erstellt werden in:
+%1</translation>
+    </message>
+    <message>
+      <source>Não foi possível guardar as definições em </source>
+      <translation>Einstellungen konnten nicht gespeichert werden in </translation>
+    </message>
+    <message>
+      <source>Não foi possível guardar o fundo na pasta portable.</source>
+      <translation>Hintergrund konnte nicht im Programmordner gespeichert werden.</translation>
+    </message>
+    <message>
+      <source>Não há espaço livre suficiente para gravar.
+
+Livre: %1 MB · reserva pedida: %2 MB.
+Liberta espaço ou baixa a reserva em Definições → Gravação.</source>
+      <translation>Not enough free space to record.
+
+Free: %1 MB · requested reserve: %2 MB.
+Free some space or lower the reserve in Settings → Recording.</translation>
+    </message>
+    <message>
+      <source>Nível inferior da escala de cores do waterfall em modo manual. Deve ser menor que o limite superior.</source>
+      <translation>Lower level of the waterfall colour scale in manual mode. Must be lower than the upper limit.</translation>
+    </message>
+    <message>
+      <source>Nível superior da escala de cores do waterfall em modo manual. Os picos acima usam a cor mais intensa.</source>
+      <translation>Upper level of the waterfall colour scale in manual mode. Peaks above it use the strongest colour.</translation>
+    </message>
+    <message>
+      <source>O NR5+ é o NR5 do Thetis melhorado: a rede é a mesma, com mais controlos. Mais preservação, menos efeito ou mais equalização pode subir o ruído residual.</source>
+      <translation>NR5+ is the Thetis NR5 improved: the same network with more controls. More preservation, less effect or more equalisation can raise the residual noise.</translation>
+    </message>
+    <message>
+      <source>O Windows está a bloquear o microfone para as aplicações de ambiente de trabalho. Essa permissão também vale para cabos virtuais e entradas de linha.
+
+Ativa em Definições → Privacidade e segurança → Microfone → "Permitir que as aplicações de ambiente de trabalho acedam ao microfone".
+
+Detalhe: </source>
+      <translation>Windows is blocking the microphone for desktop apps. This permission also applies to virtual cables and line inputs.
+
+Turn it on in Settings → Privacy &amp; security → Microphone → "Let desktop apps access your microphone".
+
+Detail: </translation>
+    </message>
+    <message>
+      <source>O codificador (FLAC.dll ou NRMP3.dll) não arrancou. Experimenta o formato WAV.</source>
+      <translation>Der Encoder (FLAC.dll oder NRMP3.dll) startete nicht. WAV-Format versuchen.</translation>
+    </message>
+    <message>
+      <source>O áudio não arrancou.</source>
+      <translation>Audio ist nicht gestartet.</translation>
+    </message>
+    <message>
       <source>OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings.</source>
       <translation>OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings.</translation>
     </message>
     <message>
       <source>Ocultar</source>
       <translation>Ausblenden</translation>
+    </message>
+    <message>
+      <source>Off</source>
+      <translation>Aus</translation>
     </message>
     <message>
       <source>Open</source>
@@ -891,8 +1693,16 @@
       <translation>Original EMNR zeta threshold used by the Trained gain method. It is inactive with the other gain methods.</translation>
     </message>
     <message>
+      <source>Os perfis ficam na subpasta Perfis. Novas versões usam a mesma pasta.</source>
+      <translation>Profile liegen im Unterordner Perfis. Neue Versionen verwenden denselben Ordner.</translation>
+    </message>
+    <message>
       <source>Oscilloscope</source>
       <translation>Oszilloskop</translation>
+    </message>
+    <message>
+      <source>Osciloscópio e envelope</source>
+      <translation>Oszilloskop und Hüllkurve</translation>
     </message>
     <message>
       <source>Output</source>
@@ -911,16 +1721,80 @@
       <translation>Output · sent to device</translation>
     </message>
     <message>
+      <source>Paleta</source>
+      <translation>Palette</translation>
+    </message>
+    <message>
+      <source>Paleta do waterfall/histórico. Personalizada usa as cores de fundo e picos guardadas no perfil. As restantes paletas mantêm essas escolhas disponíveis para regressar a Personalizada.</source>
+      <translation>Waterfall/history palette. Custom uses the background and peak colours saved in the profile. The other palettes keep those choices available to return to Custom.</translation>
+    </message>
+    <message>
       <source>Panel background</source>
       <translation>Panelhintergrund</translation>
+    </message>
+    <message>
+      <source>Para sinais médios e fortes: deixa um pouco do som original.</source>
+      <translation>Für mittlere und starke Signale: lässt etwas Originalklang.</translation>
+    </message>
+    <message>
+      <source>Parar a gravação se o espaço livre do volume ficar abaixo desta percentagem. Consulta no início e a cada dois segundos, fora dos callbacks. A receção continua.</source>
+      <translation>Stop recording if the free space on the drive falls below this percentage. Checked at the start and every two seconds, outside the audio callbacks. Reception continues.</translation>
+    </message>
+    <message>
+      <source>Parar o áudio para procurar dispositivos novos.</source>
+      <translation>Audio stoppen, um neue Geräte zu suchen.</translation>
+    </message>
+    <message>
+      <source>Pasta dentro do programa</source>
+      <translation>Ordner im Programm</translation>
+    </message>
+    <message>
+      <source>Pasta relativa dentro da aplicação. As gravações recebem prefixos IN_ e OUT_ e data/hora partilhadas. A pausa continua nos mesmos ficheiros.</source>
+      <translation>Folder relative to the program. Recordings get IN_ and OUT_ prefixes and a shared date/time. Pause continues in the same files.</translation>
+    </message>
+    <message>
+      <source>Pasta relativa à aplicação; não usar caminhos absolutos nem '..'.</source>
+      <translation>Ordner relativ zum Programm; keine absoluten Pfade oder '..'.</translation>
+    </message>
+    <message>
+      <source>Pausa</source>
+      <translation>Pause</translation>
+    </message>
+    <message>
+      <source>Pausar ou continuar a gravação nos mesmos ficheiros.</source>
+      <translation>Aufnahme in denselben Dateien pausieren oder fortsetzen.</translation>
     </message>
     <message>
       <source>Peak Hold</source>
       <translation>Peak Hold</translation>
     </message>
     <message>
+      <source>Peak na entrada</source>
+      <translation>Spitze am Eingang</translation>
+    </message>
+    <message>
+      <source>Peak na saída</source>
+      <translation>Spitze am Ausgang</translation>
+    </message>
+    <message>
+      <source>Pequeno (moderno)</source>
+      <translation>Klein (modern)</translation>
+    </message>
+    <message>
+      <source>Personalizada</source>
+      <translation>Eigene</translation>
+    </message>
+    <message>
+      <source>Personalizado</source>
+      <translation>Eigene</translation>
+    </message>
+    <message>
       <source>Playback device, independent of the capture device. Changing it requires stopping audio.</source>
       <translation>Playback device, independent of the capture device. Changing it requires stopping audio.</translation>
+    </message>
+    <message>
+      <source>Pontos de partida</source>
+      <translation>Ausgangspunkte</translation>
     </message>
     <message>
       <source>PortAudio callback buffer in frames. Smaller values trade scheduling tolerance for latency; they do not improve noise reduction.</source>
@@ -937,6 +1811,38 @@
     <message>
       <source>Power averaging time of the AUTO input detector, before AGC, NR and Leveler. Longer times stabilize readings but can delay transitions. This is separate from meter display smoothing.</source>
       <translation>Power averaging time of the AUTO input detector, before AGC, NR and Leveler. Longer times stabilize readings but can delay transitions. This is separate from meter display smoothing.</translation>
+    </message>
+    <message>
+      <source>Precisão WAV/FLAC</source>
+      <translation>WAV/FLAC-Genauigkeit</translation>
+    </message>
+    <message>
+      <source>Precisão de WAV e FLAC. 24 bits usam mais espaço que 16 bits e preservam maior resolução de amplitude. Ambos os formatos são sem perdas relativamente às amostras quantizadas; não são WAV de vírgula flutuante.</source>
+      <translation>Precision of WAV and FLAC. 24 bits use more space than 16 bits and keep more amplitude resolution. Both formats are lossless relative to the quantised samples; they are not floating-point WAV.</translation>
+    </message>
+    <message>
+      <source>Preservar voz (%)</source>
+      <translation>Sprache erhalten (%)</translation>
+    </message>
+    <message>
+      <source>Preservação adicional nas zonas de agudos pouco atenuadas pela rede. Mantém a fase processada e não mistura o original. Pode aumentar ruído residual.</source>
+      <translation>Extra preservation in treble areas the network attenuates little. Keeps the processed phase and does not mix in the original. Can increase residual noise.</translation>
+    </message>
+    <message>
+      <source>Preto</source>
+      <translation>Schwarz</translation>
+    </message>
+    <message>
+      <source>Primeiro o driver; as listas de entrada e saída mostram só os dispositivos dele. WASAPI é o recomendado.</source>
+      <translation>Zuerst den Treiber; Eingangs- und Ausgangslisten zeigen nur seine Geräte. WASAPI wird empfohlen.</translation>
+    </message>
+    <message>
+      <source>Processamento áudio</source>
+      <translation>Audioverarbeitung</translation>
+    </message>
+    <message>
+      <source>Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som.</source>
+      <translation>Looks for clicks that repeat with a steady rhythm (electric fences, sparks, switching supplies: 0.7 to 66 per second), predicts the next one and cuts only that instant, filling the gap with the continuation of the sound.</translation>
     </message>
     <message>
       <source>Profile</source>
@@ -963,8 +1869,24 @@
       <translation>Profile</translation>
     </message>
     <message>
+      <source>Proteção agudos (%)</source>
+      <translation>Höhenschutz (%)</translation>
+    </message>
+    <message>
+      <source>Pôr notch em %1 Hz</source>
+      <translation>Notch bei %1 Hz setzen</translation>
+    </message>
+    <message>
       <source>Quadrados</source>
       <translation>Quadrate</translation>
+    </message>
+    <message>
+      <source>Qualidade MP3</source>
+      <translation>MP3-Qualität</translation>
+    </message>
+    <message>
+      <source>Quantos dB um estalido tem de estar acima do som normal para contar. Mais baixo apanha estalidos fracos, mas pode confundir-se com a voz.</source>
+      <translation>How many dB a click must be above the normal sound to count. Lower catches weak clicks but can be confused with the voice.</translation>
     </message>
     <message>
       <source>Queues</source>
@@ -1003,12 +1925,20 @@
       <translation>Rechteck</translation>
     </message>
     <message>
+      <source>Recuperação de atraso: foram descartadas amostras antigas. Se repetir com NR5 Premium, experimentar Voice Standard ou entrada mono.</source>
+      <translation>Verzögerungsausgleich: alte Samples wurden verworfen. Bei Wiederholung mit NR5 Premium Voice Standard oder Mono-Eingang versuchen.</translation>
+    </message>
+    <message>
       <source>Reduction (dB)</source>
       <translation>Reduction (dB)</translation>
     </message>
     <message>
       <source>Refresh devices</source>
       <translation>Geräte aktualisieren</translation>
+    </message>
+    <message>
+      <source>Relative path of the imported RNNoise model. Aceita modelos clássicos ou binários modernos com a arquitetura validada. O ficheiro é copiado para models dentro da pasta portable.</source>
+      <translation>Relative path of the imported RNNoise model. Accepts classic models or modern binaries with the validated architecture. The file is copied to the models folder inside the program folder.</translation>
     </message>
     <message>
       <source>Relative path of the imported RNNoise model. The original RNNoise model format is required.</source>
@@ -1035,8 +1965,24 @@
       <translation>Requested playback queue at startup. At least two callback buffers are used.</translation>
     </message>
     <message>
+      <source>Reserva mínima de disco (%)</source>
+      <translation>Minimale Speicherreserve (%)</translation>
+    </message>
+    <message>
+      <source>Reserva mínima de disco (MB)</source>
+      <translation>Minimale Speicherreserve (MB)</translation>
+    </message>
+    <message>
+      <source>Reserva mínima de espaço livre, em MB binários. A gravação pára se faltar esta reserva OU a reserva percentual. Falhas de escrita inesperadas também são detetadas.</source>
+      <translation>Minimum free space reserve, in binary MB. Recording stops if this reserve OR the percentage reserve is missing. Unexpected write failures are also detected.</translation>
+    </message>
+    <message>
       <source>Reshape neural suppression gains. One leaves the shaping exponent unchanged; higher values deepen gains below the knee.</source>
       <translation>Reshape neural suppression gains. One leaves the shaping exponent unchanged; higher values deepen gains below the knee.</translation>
+    </message>
+    <message>
+      <source>Resposta rápida do normalizador interno quando a energia sobe. Zero usa a média original Tau. Atua nas características da rede, não é ganho de saída nem compressor de áudio.</source>
+      <translation>Fast response of the internal normaliser when energy rises. Zero uses the original Tau average. Acts on the network features; it is not output gain or an audio compressor.</translation>
     </message>
     <message>
       <source>Restore all defaults</source>
@@ -1049,6 +1995,10 @@
     <message>
       <source>Restore original theme</source>
       <translation>Originaldesign wiederherstellen</translation>
+    </message>
+    <message>
+      <source>Retro 16:9; movimento amortecido. Arrastar o canto inferior direito para redimensionar.</source>
+      <translation>Retro 16:9; gedämpfte Bewegung. Rechte untere Ecke ziehen zum Ändern der Größe.</translation>
     </message>
     <message>
       <source>Return delay (ms)</source>
@@ -1069,6 +2019,10 @@
     <message>
       <source>Running</source>
       <translation>Aktiv</translation>
+    </message>
+    <message>
+      <source>Ruído</source>
+      <translation>Rauschen</translation>
     </message>
     <message>
       <source>SDR turquoise</source>
@@ -1119,6 +2073,18 @@
       <translation>Select two different available filters for AUTO.</translation>
     </message>
     <message>
+      <source>Selected frequency range applies in full to EACH monitor, from 1 to 10 kHz, limited by Nyquist. Diagnostic Nyquist shows the full sampled band.</source>
+      <translation>Selected frequency range applies in full to EACH monitor, from 1 to 10 kHz, limited by Nyquist. Diagnostic Nyquist shows the full sampled band.</translation>
+    </message>
+    <message>
+      <source>Sem limite</source>
+      <translation>Kein Limit</translation>
+    </message>
+    <message>
+      <source>Sensibilidade (dB acima do normal)</source>
+      <translation>Empfindlichkeit (dB über normal)</translation>
+    </message>
+    <message>
       <source>Settings</source>
       <translation>Einstellungen</translation>
     </message>
@@ -1157,6 +2123,22 @@
     <message>
       <source>Signal path</source>
       <translation>Signalweg</translation>
+    </message>
+    <message>
+      <source>Sinal forte acima de (dB)</source>
+      <translation>Starkes Signal über (dB)</translation>
+    </message>
+    <message>
+      <source>Sinal fraco</source>
+      <translation>Schwaches Signal</translation>
+    </message>
+    <message>
+      <source>Sinal/ruído</source>
+      <translation>Signal/Rauschen</translation>
+    </message>
+    <message>
+      <source>Sintonia SSB</source>
+      <translation>SSB-Abstimmung</translation>
     </message>
     <message>
       <source>Smooth Attack (ms)</source>
@@ -1219,6 +2201,10 @@
       <translation>Starkes Signal</translation>
     </message>
     <message>
+      <source>Suavização espectral (%)</source>
+      <translation>Spektrale Glättung (%)</translation>
+    </message>
+    <message>
       <source>Switch above (dBFS RMS)</source>
       <translation>Umschalten oberhalb (dBFS RMS)</translation>
     </message>
@@ -1227,12 +2213,28 @@
       <translation>Umschalt-Ansprechzeit (ms)</translation>
     </message>
     <message>
+      <source>Só IN: áudio antes do ganho. Só OUT: áudio enviado ao dispositivo. Dois ficheiros: IN e OUT separados, com data/hora emparelhada; podem usar compensação de atraso. Estéreo IN/OUT: entrada mono à esquerda e saída mono à direita, num só ficheiro.</source>
+      <translation>IN only: audio before the gain. OUT only: audio sent to the device. Two files: separate IN and OUT with matching date/time; can use delay compensation. Stereo IN/OUT: mono input on the left and mono output on the right, in a single file.</translation>
+    </message>
+    <message>
       <source>Só entrada</source>
       <translation>Nur Eingang</translation>
     </message>
     <message>
+      <source>Só entrada IN</source>
+      <translation>Nur Eingang (IN)</translation>
+    </message>
+    <message>
+      <source>Só preserva zonas que a rede atenua menos do que este valor. Abaixo desse ganho continua a redução original. Não é uma medição de SNR nem uma deteção garantida de voz.</source>
+      <translation>Only preserves areas the network attenuates less than this value. Below that gain the original reduction continues. It is not an SNR measurement nor a guaranteed voice detection.</translation>
+    </message>
+    <message>
       <source>Só saída</source>
       <translation>Nur Ausgang</translation>
+    </message>
+    <message>
+      <source>Só saída OUT</source>
+      <translation>Nur Ausgang (OUT)</translation>
     </message>
     <message>
       <source>T1</source>
@@ -1283,12 +2285,32 @@
       <translation>Zeit (s)</translation>
     </message>
     <message>
+      <source>Tempo de esquecimento da rede neural. Sem esquecimento (0, igual ao Thetis) o ruído residual vai subindo com o uso e só baixa ao trocar de filtro. Valores baixos limpam mais; 3 s é o ponto de partida.</source>
+      <translation>Forgetting time of the neural network. Without forgetting (0, as in Thetis) the residual noise creeps up with use and only drops when you switch filters. Low values clean more; 3 s is the starting point.</translation>
+    </message>
+    <message>
+      <source>Tempo de retenção antes da recuperação, ajustável em Manual/Custom. Long usa 2000 ms; Slow 1000 ms; Medium/Fast/Auto não usam Hang.</source>
+      <translation>Hold time before recovery, adjustable in Manual/Custom. Long uses 2000 ms; Slow 1000 ms; Medium/Fast/Auto do not use Hang.</translation>
+    </message>
+    <message>
+      <source>Tempo de retenção da atenuação antes de recuperar o volume. Não mantém ganho positivo sobre o ruído nas pausas. Zero preserva o comportamento anterior.</source>
+      <translation>Hold time of the attenuation before the volume recovers. Does not keep positive gain on the noise in pauses. Zero keeps the previous behaviour.</translation>
+    </message>
+    <message>
       <source>Text and labels</source>
       <translation>Text und Beschriftungen</translation>
     </message>
     <message>
       <source>Text contrast is corrected automatically when necessary.</source>
       <translation>Der Textkontrast wird bei Bedarf automatisch korrigiert.</translation>
+    </message>
+    <message>
+      <source>Texto e botões</source>
+      <translation>Text und Schaltflächen</translation>
+    </message>
+    <message>
+      <source>Textura apenas do fundo da interface; não altera os gráficos nem o áudio. Os materiais integrados são desenhados pelo programa.</source>
+      <translation>Texture of the interface background only; does not change the graphs or the audio. The built-in materials are drawn by the program.</translation>
     </message>
     <message>
       <source>The interface language changes immediately. Technical DSP names are preserved.</source>
@@ -1327,6 +2349,14 @@
       <translation>Time the upper-threshold condition must remain true before selecting the strong-signal NR.</translation>
     </message>
     <message>
+      <source>Tirar todos os notches</source>
+      <translation>Alle Notches entfernen</translation>
+    </message>
+    <message>
+      <source>Térmica</source>
+      <translation>Thermisch</translation>
+    </message>
+    <message>
       <source>Unavailable: this libspecbleach API exposes no equivalent SNR Threshold. This field does not control audio.</source>
       <translation>Unavailable: this libspecbleach API exposes no equivalent SNR Threshold. This field does not control audio.</translation>
     </message>
@@ -1335,16 +2365,40 @@
       <translation>Upper RMS audio threshold after input gain and AF filtering, before AGC, NR and Leveler. This is not RF signal strength.</translation>
     </message>
     <message>
+      <source>Usa o filtro de sinal forte quando a voz está este número de dB acima do ruído. Mede a relação sinal/ruído do áudio, por isso não depende do volume. Baixar se o NR5 distorcer antes da troca; subir para ficar mais tempo no NR5/NR5+.</source>
+      <translation>Uses the strong-signal filter when the voice is this many dB above the noise. It measures the signal-to-noise ratio of the audio, so it does not depend on the volume. Lower it if NR5 distorts before the switch; raise it to stay longer on NR5/NR5+.</translation>
+    </message>
+    <message>
       <source>VU analógico</source>
       <translation>Analoge VU</translation>
+    </message>
+    <message>
+      <source>VU analógico e digital</source>
+      <translation>Analoges und digitales VU</translation>
     </message>
     <message>
       <source>VU digital</source>
       <translation>Digitale VU</translation>
     </message>
     <message>
+      <source>Velocidade (linhas/s)</source>
+      <translation>Geschwindigkeit (Zeilen/s)</translation>
+    </message>
+    <message>
+      <source>Velocidade de adaptação do notch automático. Mais alto segue mais depressa portadoras que mudam de frequência.</source>
+      <translation>Adaptation speed of the automatic notch. Higher follows carriers that change frequency more quickly.</translation>
+    </message>
+    <message>
+      <source>Velocidade de deslocamento do waterfall e histórico do Panadapter, em linhas por segundo. Acima da frequência de atualização, linhas repetidas mantêm a escala temporal; não aumentam a resolução temporal da FFT nem alteram a latência do áudio.</source>
+      <translation>Scroll speed of the waterfall and Panadapter history, in lines per second. Above the refresh rate, repeated lines keep the time scale; they do not increase the FFT time resolution or change the audio latency.</translation>
+    </message>
+    <message>
       <source>View</source>
       <translation>Ansicht</translation>
+    </message>
+    <message>
+      <source>Visual amplitude magnification for oscilloscope and envelope only. Audio samples and spectral bandwidth are unchanged.</source>
+      <translation>Visual amplitude magnification for oscilloscope and envelope only. Audio samples and spectral bandwidth are unchanged.</translation>
     </message>
     <message>
       <source>Visualization of real audio samples. FFT and waterfall are audio spectra, not radio RF/IQ spectra.</source>
@@ -1359,6 +2413,38 @@
       <translation>Visualisierungen</translation>
     </message>
     <message>
+      <source>Voz e tom</source>
+      <translation>Stimme und Klang</translation>
+    </message>
+    <message>
+      <source>WASAPI exclusivo (opcional)</source>
+      <translation>WASAPI exklusiv (optional)</translation>
+    </message>
+    <message>
+      <source>WASAPI exclusivo opcional. Pode reduzir o buffering quando o dispositivo suporta o formato. Não elimina o atraso dos NR e pode impedir outros programas de abrir o dispositivo; alguns VAC não o suportam.</source>
+      <translation>Optional WASAPI exclusive. Can reduce buffering when the device supports the format. Does not remove the NR delay and can stop other programs from opening the device; some virtual cables do not support it.</translation>
+    </message>
+    <message>
+      <source>WASAPI exclusivo: pode reduzir a latência se o dispositivo suportar o formato. Pode impedir outras aplicações de usar o mesmo dispositivo; VAC pode não suportar.</source>
+      <translation>WASAPI exclusive: can reduce latency if the device supports the format. Can stop other programs from using the same device; virtual cables may not support it.</translation>
+    </message>
+    <message>
+      <source>WAV PCM 16 ou 24 bits sem compressão. Usa a taxa do motor. Não requer codecs externos. O limite RIFF é 4 GiB por ficheiro.</source>
+      <translation>Uncompressed 16 or 24-bit WAV PCM. Uses the engine sample rate. Needs no external codecs. The RIFF limit is 4 GiB per file.</translation>
+    </message>
+    <message>
+      <source>WAV PCM e FLAC preservam as amostras quantizadas, sem perdas. MP3 reduz muito o tamanho com perda de informação e alguns leitores expõem um pequeno atraso/enchimento próprio do codec; ambos os canais do estéreo partilham esse atraso. pode esconder ou criar pequenos artefactos, por isso use WAV/FLAC para avaliar os NR. WAV e MP3 têm compatibilidade ampla; FLAC é suportado por leitores atuais, mas pode faltar em leitores antigos.</source>
+      <translation>WAV PCM and FLAC keep the quantised samples without loss. MP3 greatly reduces size with loss of information, and some players show a small codec delay/padding; both stereo channels share that delay. MP3 can hide or create small artefacts, so use WAV/FLAC to evaluate the NR. WAV and MP3 are widely compatible; FLAC is supported by current players but may be missing from old ones.</translation>
+    </message>
+    <message>
+      <source>WAV PCM — sem perdas</source>
+      <translation>WAV PCM — verlustfrei</translation>
+    </message>
+    <message>
+      <source>WAV e FLAC preservam as amostras quantizadas. MP3 grava comprimido a 48 kHz; o bitrate é o total por ficheiro, partilhado pelos canais. Dois ficheiros duplicam aproximadamente o espaço. No estéreo IN/OUT, cada tap é convertido para mono. A compensação usa identidades de amostras e atraso declarado pelos DSP: não mede o rádio ou o hardware por loopback e pode deixar diferenças transitórias nas mudanças de NR. Pausa retoma os mesmos ficheiros. Disco verificado a cada 2 s; WAV limitado a 4 GiB por ficheiro.</source>
+      <translation>WAV and FLAC keep the quantised samples. MP3 records compressed at 48 kHz; the bitrate is the total per file, shared by the channels. Two files roughly double the space. In stereo IN/OUT each tap is converted to mono. Compensation uses sample identities and the delay declared by the DSP: it does not measure the radio or hardware by loopback and can leave short differences when NR changes. Pause resumes the same files. Disk checked every 2 s; WAV limited to 4 GiB per file.</translation>
+    </message>
+    <message>
       <source>WDSP EMNR</source>
       <translation>WDSP EMNR</translation>
     </message>
@@ -1369,6 +2455,10 @@
     <message>
       <source>Waterfall automático</source>
       <translation>Automatischer Wasserfall</translation>
+    </message>
+    <message>
+      <source>Waterfall e histórico do Panadapter AF</source>
+      <translation>Wasserfall und AF-Panadapter-Verlauf</translation>
     </message>
     <message>
       <source>Waterfall máximo (dBFS)</source>
@@ -1407,12 +2497,56 @@
       <translation>Fenster</translation>
     </message>
     <message>
+      <source>Zona de voz (dB)</source>
+      <translation>Sprachbereich (dB)</translation>
+    </message>
+    <message>
       <source>Zoom</source>
       <translation>Zoom</translation>
     </message>
     <message>
+      <source>a cortar: </source>
+      <translation>schneidet: </translation>
+    </message>
+    <message>
+      <source>a medir…</source>
+      <translation>misst…</translation>
+    </message>
+    <message>
+      <source>automática: desvio %1 Hz · a corrigir %2 Hz</source>
+      <translation>automatisch: Abweichung %1 Hz · korrigiert %2 Hz</translation>
+    </message>
+    <message>
+      <source>automática: à espera de áudio</source>
+      <translation>automatisch: wartet auf Audio</translation>
+    </message>
+    <message>
+      <source>automática: à procura de voz (correção atual %1 Hz)</source>
+      <translation>automatisch: sucht Sprache (aktuelle Korrektur %1 Hz)</translation>
+    </message>
+    <message>
+      <source>correção %1 ppm</source>
+      <translation>Korrektur %1 ppm</translation>
+    </message>
+    <message>
+      <source>dBFS</source>
+      <translation>dBFS</translation>
+    </message>
+    <message>
       <source>dBFS / bin</source>
       <translation>dBFS / bin</translation>
+    </message>
+    <message>
+      <source>desligada</source>
+      <translation>aus</translation>
+    </message>
+    <message>
+      <source>desligado</source>
+      <translation>aus</translation>
+    </message>
+    <message>
+      <source>fonte terminou:</source>
+      <translation>Quelle beendet:</translation>
     </message>
     <message>
       <source>libspecbleach 0.4.1 · adapted API</source>
@@ -1421,13 +2555,131 @@
     <message>
       <source>libspecbleach algorithm</source>
       <translation>libspecbleach algorithm</translation>
+    </message>
+    <message>
+      <source>manual: %1 Hz</source>
+      <translation>manuell: %1 Hz</translation>
+    </message>
+    <message>
+      <source>nova fonte:</source>
+      <translation>neue Quelle:</translation>
+    </message>
+    <message>
+      <source>à procura de ritmos</source>
+      <translation>sucht Rhythmen</translation>
     </message>
   </context>
   <context>
     <name>ScopeWidget</name>
     <message>
+      <source>
+
+O que já foi gravado ficou guardado.</source>
+      <translation>
+
+Das bereits Aufgenommene wurde gespeichert.</translation>
+    </message>
+    <message>
+      <source>
+Relógios entrada/saída: %1</source>
+      <translation>
+Takt Eingang/Ausgang: %1</translation>
+    </message>
+    <message>
+      <source> · Recuperação: %1 ms · Máximo: %2 dB</source>
+      <translation> · Erholung: %1 ms · Maximum: %2 dB</translation>
+    </message>
+    <message>
+      <source> · automático ligado</source>
+      <translation> · automatisch an</translation>
+    </message>
+    <message>
+      <source>%1 Hz (corte %2 ms)</source>
+      <translation>%1 Hz (Schnitt %2 ms)</translation>
+    </message>
+    <message>
+      <source>%1 dB acima do ruído · troca aos %2 dB</source>
+      <translation>%1 dB über Rauschen · Wechsel bei %2 dB</translation>
+    </message>
+    <message>
+      <source>%1 manuais%2</source>
+      <translation>%1 manuell%2</translation>
+    </message>
+    <message>
       <source>(test version)</source>
       <translation>(Testversion)</translation>
+    </message>
+    <message>
+      <source>1 hora</source>
+      <translation>1 Stunde</translation>
+    </message>
+    <message>
+      <source>10 minutos</source>
+      <translation>10 Minuten</translation>
+    </message>
+    <message>
+      <source>128 kbit/s — normal</source>
+      <translation>128 kbit/s — normal</translation>
+    </message>
+    <message>
+      <source>16-bit</source>
+      <translation>16 Bit</translation>
+    </message>
+    <message>
+      <source>16000 Hz · AF ≤ 6 kHz</source>
+      <translation>16000 Hz · AF ≤ 6 kHz</translation>
+    </message>
+    <message>
+      <source>192 kbit/s — alta qualidade</source>
+      <translation>192 kbit/s — hohe Qualität</translation>
+    </message>
+    <message>
+      <source>2 horas</source>
+      <translation>2 Stunden</translation>
+    </message>
+    <message>
+      <source>24-bit</source>
+      <translation>24 Bit</translation>
+    </message>
+    <message>
+      <source>30 minutos</source>
+      <translation>30 Minuten</translation>
+    </message>
+    <message>
+      <source>320 kbit/s — máxima qualidade MP3</source>
+      <translation>320 kbit/s — beste MP3-Qualität</translation>
+    </message>
+    <message>
+      <source>32000 Hz · AF ≤ 10 kHz</source>
+      <translation>32000 Hz · AF ≤ 10 kHz</translation>
+    </message>
+    <message>
+      <source>64 kbit/s — compacto</source>
+      <translation>64 kbit/s — kompakt</translation>
+    </message>
+    <message>
+      <source>96 kbit/s — voz</source>
+      <translation>96 kbit/s — Sprache</translation>
+    </message>
+    <message>
+      <source>A gravação não começou.
+
+</source>
+      <translation>Die Aufnahme ist nicht gestartet.
+
+</translation>
+    </message>
+    <message>
+      <source>A gravação parou antes do tempo.
+
+</source>
+      <translation>Die Aufnahme wurde vorzeitig beendet.
+
+</translation>
+    </message>
+    <message>
+      <source>A imagem importada é reduzida para 1920×1080 e copiada para backgrounds dentro da pasta portable. Copiar essa pasta com o programa para preservar a imagem.</source>
+      <translation>The imported image is reduced to 1920×1080 and copied to the backgrounds folder inside the program folder. Copy that folder with the program to keep the image.</translation>
     </message>
     <message>
       <source>AE Filter</source>
@@ -1550,8 +2802,28 @@
       <translation>AUTO runs both filters continuously and aligns their delays. CPU use increases. Level is measured before AGC/NR/Leveler; tabs display parameters.</translation>
     </message>
     <message>
+      <source>AUTO · sinal/ruído %1 dB · %2 → %3 acima de %4 dB · agora %5%6</source>
+      <translation>AUTO · Signal/Rauschen %1 dB · %2 → %3 über %4 dB · jetzt %5%6</translation>
+    </message>
+    <message>
       <source>AUTO: first click opens its settings; click again while selected to disable. When disabled, click to enable.</source>
       <translation>AUTO: first click opens its settings; click again while selected to disable. When disabled, click to enable.</translation>
+    </message>
+    <message>
+      <source>Abrir Definições desta função…</source>
+      <translation>Einstellungen dieser Funktion öffnen…</translation>
+    </message>
+    <message>
+      <source>Abrir definições</source>
+      <translation>Einstellungen öffnen</translation>
+    </message>
+    <message>
+      <source>Abrir pasta das definições</source>
+      <translation>Einstellungsordner öffnen</translation>
+    </message>
+    <message>
+      <source>Abrir pasta das gravações</source>
+      <translation>Aufnahmeordner öffnen</translation>
     </message>
     <message>
       <source>Accent / active controls</source>
@@ -1614,6 +2886,34 @@
       <translation>Erweitert / Diagnose</translation>
     </message>
     <message>
+      <source>Agudos (dB)</source>
+      <translation>Höhen (dB)</translation>
+    </message>
+    <message>
+      <source>Agudos desde (Hz)</source>
+      <translation>Höhen ab (Hz)</translation>
+    </message>
+    <message>
+      <source>Ajusta apenas as cores pelo fundo e máximo observados, separadamente em IN e OUT. O eixo continua em dBFS absolutos; vermelho significa topo relativo quando Auto está ativo, não clipping.</source>
+      <translation>Adjusts only the colours to the observed floor and maximum, separately for IN and OUT. The axis stays in absolute dBFS; red means relative top when Auto is on, not clipping.</translation>
+    </message>
+    <message>
+      <source>Ajusta o ganho das zonas espectrais já pouco atenuadas pela rede. Não mistura o áudio original e mantém a fase processada. Zero desativa esta correção; valores altos podem deixar passar mais ruído.</source>
+      <translation>Adjusts the gain of spectral areas the network already attenuates little. Does not mix in the original audio and keeps the processed phase. Zero turns this correction off; high values can let more noise through.</translation>
+    </message>
+    <message>
+      <source>Ajusta suavemente o contraste visual pelo nível dos bins na banda selecionada. Não altera o áudio. Desativar usa os limites manuais nas Definições.</source>
+      <translation>Gently adjusts the visual contrast to the level of the bins in the selected band. Does not change the audio. When off, the manual limits in Settings are used.</translation>
+    </message>
+    <message>
+      <source>Ajuste dos agudos do espectro processado, com transição de 1500 a 4000 Hz. Zero mantém o equilíbrio original. Pode aumentar ruído residual e clipping.</source>
+      <translation>Treble adjustment of the processed spectrum, with a transition from 1500 to 4000 Hz. Zero keeps the original balance. Can increase residual noise and clipping.</translation>
+    </message>
+    <message>
+      <source>Ajuste dos graves do espectro já processado. Transição até 600 Hz. Aumentar também pode levantar ruído residual e picos.</source>
+      <translation>Bass adjustment of the processed spectrum. Transition up to 600 Hz. Raising it can also lift residual noise and peaks.</translation>
+    </message>
+    <message>
       <source>Algorithms 1–3 are Temporal / NLM / NLM+DFTT in this API. Rescale adjusts noise-profile power; SNR Threshold is not exposed.</source>
       <translation>In dieser API: 1–3 = Temporal / NLM / NLM+DFTT. Rescale ändert die Profilleistung; SNR Threshold fehlt.</translation>
     </message>
@@ -1624,6 +2924,18 @@
     <message>
       <source>Alpha Knee (dB)</source>
       <translation>Alpha Knee (dB)</translation>
+    </message>
+    <message>
+      <source>Altura das visualizações. Nos VU, arrastar o canto inferior direito ajusta a altura; o separador central ajusta a largura relativa.</source>
+      <translation>Height of the displays. On the VU meters, drag the bottom-right corner to change the height; the centre divider changes the relative width.</translation>
+    </message>
+    <message>
+      <source>Altura dos monitores (px)</source>
+      <translation>Monitorhöhe (px)</translation>
+    </message>
+    <message>
+      <source>Alumínio escovado</source>
+      <translation>Gebürstetes Aluminium</translation>
     </message>
     <message>
       <source>Amplitude</source>
@@ -1656,6 +2968,26 @@
     <message>
       <source>Apply original WDSP AGC. Prepared dry and AGC paths allow live enable and disable with a short ramp.</source>
       <translation>Apply original WDSP AGC. Prepared dry and AGC paths allow live enable and disable with a short ramp.</translation>
+    </message>
+    <message>
+      <source>Arrastar para redimensionar a janela.</source>
+      <translation>Ziehen, um die Fenstergröße zu ändern.</translation>
+    </message>
+    <message>
+      <source>Arrastar para redimensionar a visualização. O VU mantém a proporção 16:9.</source>
+      <translation>Drag to resize the display. The VU keeps a 16:9 ratio.</translation>
+    </message>
+    <message>
+      <source>As alterações ainda não foram guardadas num perfil.</source>
+      <translation>Die Änderungen wurden noch nicht in einem Profil gespeichert.</translation>
+    </message>
+    <message>
+      <source>As definições (entrada, saída e todas as opções) são guardadas sozinhas ao fechar, em:</source>
+      <translation>Die Einstellungen (Eingang, Ausgang und alle Optionen) werden beim Schließen automatisch gespeichert in:</translation>
+    </message>
+    <message>
+      <source>Atraso do notch automático. Valores maiores protegem mais a voz (a voz muda depressa, a portadora não).</source>
+      <translation>Delay of the automatic notch. Larger values protect the voice more (the voice changes quickly, a carrier does not).</translation>
     </message>
     <message>
       <source>Attack (ms)</source>
@@ -1694,12 +3026,24 @@
       <translation>Audio-Wasserfall — neueste Zeile oben</translation>
     </message>
     <message>
+      <source>Auto: cores relativas ao fundo e máximo, por monitor. O eixo e os níveis continuam em dBFS absolutos.</source>
+      <translation>Auto: colours relative to the floor and maximum of each monitor. The axis and levels stay in absolute dBFS.</translation>
+    </message>
+    <message>
       <source>Automatic text contrast</source>
       <translation>Automatischer Textkontrast</translation>
     </message>
     <message>
       <source>Automatically choose readable rendered text when selected colors have poor contrast.</source>
       <translation>Automatically choose readable rendered text when selected colors have poor contrast.</translation>
+    </message>
+    <message>
+      <source>Automática</source>
+      <translation>Automatisch</translation>
+    </message>
+    <message>
+      <source>Avançado</source>
+      <translation>Erweitert</translation>
     </message>
     <message>
       <source>Average left and right before DSP. WDSP then computes one mono channel and duplicates it, reducing CPU.</source>
@@ -1710,12 +3054,24 @@
       <translation>Average the processed channels at the final device output.</translation>
     </message>
     <message>
+      <source>Aviso de latência (ms)</source>
+      <translation>Latenzwarnung (ms)</translation>
+    </message>
+    <message>
       <source>Background-noise tracking time. Longer values make the baseline rise more slowly; quieter levels are followed faster. Initial speech may bias the baseline.</source>
       <translation>Background-noise tracking time. Longer values make the baseline rise more slowly; quieter levels are followed faster. Initial speech may bias the baseline.</translation>
     </message>
     <message>
       <source>Barras</source>
       <translation>Balken</translation>
+    </message>
+    <message>
+      <source>Barras contínuas, quadrados ou segmentos horizontais. Altera apenas o desenho.</source>
+      <translation>Solid bars, squares or horizontal segments. Only changes the drawing.</translation>
+    </message>
+    <message>
+      <source>Barras de frequência</source>
+      <translation>Frequenzbalken</translation>
     </message>
     <message>
       <source>Base visual zoom. Mouse-wheel zoom is additional; dragging pans and double-click resets mouse zoom.</source>
@@ -1726,8 +3082,16 @@
       <translation>Below this fast RMS threshold, positive leveler gain returns toward unity. It does not mute the input.</translation>
     </message>
     <message>
+      <source>Bitrate MP3 TOTAL de cada ficheiro, partilhado pelos canais: 64 kbit/s compacto; 96 voz; 128 normal; 192/320 maior qualidade. Uma hora a 96 kbit/s ocupa cerca de 43,2 MB por ficheiro; dois ficheiros cerca de 86,4 MB. MP3 grava a 48 kHz, reamostrando apenas a gravação quando necessário.</source>
+      <translation>TOTAL MP3 bitrate of each file, shared by the channels: 64 kbit/s compact; 96 voice; 128 normal; 192/320 higher quality. One hour at 96 kbit/s takes about 43.2 MB per file; two files about 86.4 MB. MP3 records at 48 kHz, resampling only the recording when needed.</translation>
+    </message>
+    <message>
       <source>Blackman</source>
       <translation>Blackman</translation>
+    </message>
+    <message>
+      <source>Bom compromisso entre limpeza e naturalidade.</source>
+      <translation>Guter Kompromiss zwischen Reinigung und Natürlichkeit.</translation>
     </message>
     <message>
       <source>Boost threshold (dBFS)</source>
@@ -1738,16 +3102,48 @@
       <translation>Rahmen</translation>
     </message>
     <message>
+      <source>Botão direito no espetro ou nas barras para pôr um notch nessa frequência. 0 Hz = notch desligado.</source>
+      <translation>Rechtsklick auf Spektrum oder Balken setzt einen Notch auf diese Frequenz. 0 Hz = Notch aus.</translation>
+    </message>
+    <message>
       <source>Buffer</source>
       <translation>Puffer</translation>
+    </message>
+    <message>
+      <source>Básico</source>
+      <translation>Grundlegend</translation>
     </message>
     <message>
       <source>Callback CPU</source>
       <translation>Callback-CPU</translation>
     </message>
     <message>
+      <source>Canais</source>
+      <translation>Kanäle</translation>
+    </message>
+    <message>
+      <source>Canal</source>
+      <translation>Kanal</translation>
+    </message>
+    <message>
       <source>Capture device. Changing it requires stopping the audio streams.</source>
       <translation>Capture device. Changing it requires stopping the audio streams.</translation>
+    </message>
+    <message>
+      <source>Carbono cinzento</source>
+      <translation>Graues Carbon</translation>
+    </message>
+    <message>
+      <source>Carga do DSP agora: %1% (média de %2 s). Gráfico dos últimos 5 minutos; em cima, a média de cada filtro.</source>
+      <translation>DSP-Last jetzt: %1 % (Mittel über %2 s). Diagramm der letzten 5 Minuten; oben der Mittelwert jedes Filters.</translation>
+    </message>
+    <message>
+      <source>Carga do DSP: começa a ser registada quando o áudio está a correr.</source>
+      <translation>DSP-Last: wird aufgezeichnet, sobald Audio läuft.</translation>
+    </message>
+    <message>
+      <source>Carregar imagem de fundo…</source>
+      <translation>Hintergrundbild laden…</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1762,6 +3158,10 @@
       <translation>Choose a fixed input RMS threshold or a threshold relative to the estimated background noise. This does not classify RF signal strength.</translation>
     </message>
     <message>
+      <source>Choose color.</source>
+      <translation>Farbe wählen.</translation>
+    </message>
+    <message>
       <source>Choose color…</source>
       <translation>Farbe auswählen…</translation>
     </message>
@@ -1774,12 +3174,72 @@
       <translation>Choose the built-in standard RNNoise model or a compatible external model. External model replacement requires stopping audio.</translation>
     </message>
     <message>
+      <source>Clica ou arrasta para mudar o ponto de troca para o filtro de sinal forte.</source>
+      <translation>Click or drag to change the switch point to the strong-signal filter.</translation>
+    </message>
+    <message>
       <source>Close</source>
       <translation>Schließen</translation>
     </message>
     <message>
+      <source>Clássica SDR</source>
+      <translation>Klassisch SDR</translation>
+    </message>
+    <message>
+      <source>Compara a máscara com o instante certo do sinal de entrada. Ligado: ataques e finais de palavra mais completos e Max Gain, Alpha e Mask Floor atuam onde devem. Desligado: comportamento antigo (até à V25).</source>
+      <translation>Compares the mask with the right moment of the input signal. On: fuller word starts and endings, and Max Gain, Alpha and Mask Floor act where they should. Off: old behaviour (up to V25).</translation>
+    </message>
+    <message>
+      <source>Compensar atraso entre IN e OUT</source>
+      <translation>Verzögerung zwischen IN und OUT ausgleichen</translation>
+    </message>
+    <message>
+      <source>Comprimento do filtro adaptativo do notch automático. Mais taps separam melhor tons próximos, mas reagem mais devagar.</source>
+      <translation>Length of the adaptive filter of the automatic notch. More taps separate close tones better but react more slowly.</translation>
+    </message>
+    <message>
+      <source>Continuar</source>
+      <translation>Fortsetzen</translation>
+    </message>
+    <message>
+      <source>Cor do tema</source>
+      <translation>Designfarbe</translation>
+    </message>
+    <message>
+      <source>Cores automáticas</source>
+      <translation>Automatische Farben</translation>
+    </message>
+    <message>
       <source>Cores por nível</source>
       <translation>Pegelfarben</translation>
+    </message>
+    <message>
+      <source>Cores verde/amarelo/laranja/vermelho por amplitude. Com Cores automáticas, a escala é relativa ao fundo e pico de cada monitor; sem Auto segue a escala visual fixa. Vermelho relativo não significa clipping.</source>
+      <translation>Green/yellow/orange/red colours by amplitude. With Automatic colours the scale is relative to the floor and peak of each monitor; without Auto it follows the fixed visual scale. Relative red does not mean clipping.</translation>
+    </message>
+    <message>
+      <source>Correção</source>
+      <translation>Korrektur</translation>
+    </message>
+    <message>
+      <source>Corrige uma estação SSB mal sintonizada só pelo áudio, com qualquer rádio. Manual: escolhes os Hz. Automática: o programa mede o desvio pelos harmónicos da voz (precisa de 5 a 10 s de fala) e corrige devagar, até ±300 Hz. Acrescenta 2,6 ms de atraso.</source>
+      <translation>Corrects a mistuned SSB station from the audio alone, with any radio. Manual: you choose the Hz. Automatic: the program measures the offset from the voice harmonics (needs 5 to 10 s of speech) and corrects it slowly, up to ±300 Hz. Adds 2.6 ms of delay.</translation>
+    </message>
+    <message>
+      <source>Corte inferior (Hz)</source>
+      <translation>Untere Grenze (Hz)</translation>
+    </message>
+    <message>
+      <source>Corte inferior após o filtro neural, com transição suave de 100 Hz. Zero desativa o corte inferior. Não recupera frequências removidas pela rede.</source>
+      <translation>Low cut after the neural filter, with a smooth 100 Hz transition. Zero turns the low cut off. Does not bring back frequencies removed by the network.</translation>
+    </message>
+    <message>
+      <source>Corte superior (Hz)</source>
+      <translation>Obere Grenze (Hz)</translation>
+    </message>
+    <message>
+      <source>Corte superior após o filtro neural, com transição de 100 Hz. Abrir a banda permite passar mais conteúdo já existente; não alarga o treino da rede. Amostragem interna 16 kHz.</source>
+      <translation>High cut after the neural filter, with a 100 Hz transition. Opening the band lets more existing content through; it does not widen the network training. Internal sampling 16 kHz.</translation>
     </message>
     <message>
       <source>Crossfade (ms)</source>
@@ -1802,12 +3262,20 @@
       <translation>Standardwerte</translation>
     </message>
     <message>
+      <source>Definições desta visualização…</source>
+      <translation>Einstellungen dieser Anzeige…</translation>
+    </message>
+    <message>
       <source>Delay</source>
       <translation>Delay</translation>
     </message>
     <message>
       <source>Delay, in samples, between the adaptive filter reference and current input.</source>
       <translation>Delay, in samples, between the adaptive filter reference and current input.</translation>
+    </message>
+    <message>
+      <source>Deslocamento manual (Hz)</source>
+      <translation>Manuelle Verschiebung (Hz)</translation>
     </message>
     <message>
       <source>Detection method</source>
@@ -1832,6 +3300,26 @@
     <message>
       <source>Driver + queues + declared DSP delay. No round-trip measurement.</source>
       <translation>Treiber + Warteschlangen + deklarierte DSP-Verzögerung. Keine Roundtrip-Messung.</translation>
+    </message>
+    <message>
+      <source>Duração de cada corte. 0 = medida automaticamente em cada estalido (o filtro do rádio estica-os para 1 a 8 ms).</source>
+      <translation>Length of each cut. 0 = measured automatically on each click (the radio filter stretches them to 1 to 8 ms).</translation>
+    </message>
+    <message>
+      <source>Duração máxima</source>
+      <translation>Maximale Dauer</translation>
+    </message>
+    <message>
+      <source>Duração máxima de áudio efetivamente gravado. A pausa não conta. Ao atingir o limite, os ficheiros são finalizados e a receção continua.</source>
+      <translation>Maximum length of audio actually recorded. Pauses do not count. When the limit is reached, the files are finished and reception continues.</translation>
+    </message>
+    <message>
+      <source>Duração personalizada (min)</source>
+      <translation>Eigene Dauer (min)</translation>
+    </message>
+    <message>
+      <source>Efeito (%)</source>
+      <translation>Wirkung (%)</translation>
     </message>
     <message>
       <source>Effect (%)</source>
@@ -1874,8 +3362,44 @@
       <translation>Eingang und Ausgang</translation>
     </message>
     <message>
+      <source>Equilibrado</source>
+      <translation>Ausgewogen</translation>
+    </message>
+    <message>
+      <source>Erro ao codificar ou escrever a gravação.</source>
+      <translation>Fehler beim Kodieren oder Schreiben der Aufnahme.</translation>
+    </message>
+    <message>
+      <source>Escala de cinzentos</source>
+      <translation>Graustufen</translation>
+    </message>
+    <message>
+      <source>Escolher estéreo real ou a média mono (L+R)/2. A escolha não altera o processamento recebido.</source>
+      <translation>Choose true stereo or the mono average (L+R)/2. The choice does not change the processing.</translation>
+    </message>
+    <message>
+      <source>Escolher o clássico integrado, o pequeno ou grande modernos incluídos, ou um ficheiro externo compatível. Todos usam 30 ms declarados para manter a troca alinhada. O carregamento é preparado em segundo plano; a troca usa transição sem reabrir os dispositivos. O modelo anterior mantém-se se o ficheiro não for compatível.</source>
+      <translation>Choose the built-in classic model, the small or large modern models, or a compatible external file. All declare 30 ms to keep switching aligned. Loading is prepared in the background; switching uses a crossfade without reopening the devices. The previous model stays if the file is not compatible.</translation>
+    </message>
+    <message>
       <source>Esconder visualizações</source>
       <translation>Visualisierungen ausblenden</translation>
+    </message>
+    <message>
+      <source>Espaço aproximado por hora: %1 MB no total (%2 ficheiro(s)).</source>
+      <translation>Ungefährer Platz pro Stunde: %1 MB insgesamt (%2 Datei(en)).</translation>
+    </message>
+    <message>
+      <source>Espaço livre no disco abaixo da reserva configurada.</source>
+      <translation>Freier Speicher unter der eingestellten Reserve.</translation>
+    </message>
+    <message>
+      <source>Esquecimento do notch automático. Mais alto larga mais depressa uma portadora que desapareceu.</source>
+      <translation>Forgetting rate of the automatic notch. Higher lets go of a carrier that has disappeared more quickly.</translation>
+    </message>
+    <message>
+      <source>Este é o NR2+: o NR2 do Thetis com duas passagens. A segunda limpa o ruído que a primeira deixa nas pausas. Em "NR2+ · 2.ª passagem" escolhes a intensidade; 0 % desliga-a e fica o NR2 original.</source>
+      <translation>This is NR2+: the Thetis NR2 with two passes. The second pass cleans the noise the first leaves in the pauses. Set its strength in "NR2+ · 2nd pass"; 0 % turns it off and leaves the original NR2.</translation>
     </message>
     <message>
       <source>Estimated latency</source>
@@ -1884,6 +3408,18 @@
     <message>
       <source>Estimated reference - Relearn during a pause if needed</source>
       <translation>Estimated reference - Relearn during a pause if needed</translation>
+    </message>
+    <message>
+      <source>Estéreo</source>
+      <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Estéreo: IN à esquerda / OUT à direita</source>
+      <translation>Stereo: IN links / OUT rechts</translation>
+    </message>
+    <message>
+      <source>Experimental: suaviza o logaritmo do ganho entre três bins vizinhos, apenas em zonas pouco suprimidas. Zero desativa. Não é a suavização temporal Attack/Release.</source>
+      <translation>Experimental: smooths the log gain across three neighbouring bins, only in lightly suppressed areas. Zero turns it off. Not the Attack/Release time smoothing.</translation>
     </message>
     <message>
       <source>External model</source>
@@ -1898,6 +3434,10 @@
       <translation>FFT</translation>
     </message>
     <message>
+      <source>FFT e Panadapter AF — espectro</source>
+      <translation>FFT und AF-Panadapter — Spektrum</translation>
+    </message>
+    <message>
       <source>FFT size. Larger values improve frequency-bin spacing but span more time; this does not add DSP audio latency.</source>
       <translation>FFT size. Larger values improve frequency-bin spacing but span more time; this does not add DSP audio latency.</translation>
     </message>
@@ -1910,12 +3450,36 @@
       <translation>FFT window, with coherent-gain amplitude calibration. Hann is the default.</translation>
     </message>
     <message>
+      <source>FLAC — comprimido sem perdas</source>
+      <translation>FLAC — verlustfrei komprimiert</translation>
+    </message>
+    <message>
+      <source>FLAC: qualidade sem perdas; tamanho variável conforme o áudio. O ruído pode reduzir a compressão.</source>
+      <translation>FLAC: lossless quality; size depends on the audio. Noise can reduce the compression.</translation>
+    </message>
+    <message>
       <source>Factor (%)</source>
       <translation>Factor (%)</translation>
     </message>
     <message>
+      <source>Fechar sem guardar perfil</source>
+      <translation>Schließen ohne Profil zu speichern</translation>
+    </message>
+    <message>
+      <source>Ficheiros de áudio</source>
+      <translation>Audiodateien</translation>
+    </message>
+    <message>
+      <source>Filtros NR e AUTO</source>
+      <translation>NR-Filter und AUTO</translation>
+    </message>
+    <message>
       <source>Final output gain after NR and RX Leveler. Excessive positive gain can clip the device output.</source>
       <translation>Final output gain after NR and RX Leveler. Excessive positive gain can clip the device output.</translation>
+    </message>
+    <message>
+      <source>Finalizar os ficheiros WAV; não para a receção.</source>
+      <translation>Dateien abschließen; der Empfang läuft weiter.</translation>
     </message>
     <message>
       <source>Fixed input gain (dB)</source>
@@ -1926,12 +3490,40 @@
       <translation>Fixed threshold</translation>
     </message>
     <message>
+      <source>Formato</source>
+      <translation>Format</translation>
+    </message>
+    <message>
       <source>Fourth-order AF low-pass cutoff. A live change uses a short crossfade. This does not change the DSP sample rate.</source>
       <translation>Fourth-order AF low-pass cutoff. A live change uses a short crossfade. This does not change the DSP sample rate.</translation>
     </message>
     <message>
       <source>Frequency bars</source>
       <translation>Frequenzbalken</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 1. 0 = desligado.</source>
+      <translation>Frequency of manual notch 1. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 2. 0 = desligado.</source>
+      <translation>Frequency of manual notch 2. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 3. 0 = desligado.</source>
+      <translation>Frequency of manual notch 3. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência do notch manual 4. 0 = desligado.</source>
+      <translation>Frequency of manual notch 4. 0 = off.</translation>
+    </message>
+    <message>
+      <source>Frequência onde começa a proteção adicional dos agudos; aumenta suavemente durante os 1200 Hz seguintes.</source>
+      <translation>Frequency where the extra treble protection starts; it rises smoothly over the next 1200 Hz.</translation>
+    </message>
+    <message>
+      <source>Fundos e bordas</source>
+      <translation>Hintergründe und Ränder</translation>
     </message>
     <message>
       <source>Gain Method</source>
@@ -1958,6 +3550,26 @@
       <translation>Gain ×10⁻⁶</translation>
     </message>
     <message>
+      <source>Ganho constante no modo Fixed. Não regula automaticamente o nível; valores elevados podem causar clipping e amplificar ruído.</source>
+      <translation>Constant gain in Fixed mode. Does not regulate the level automatically; high values can cause clipping and amplify noise.</translation>
+    </message>
+    <message>
+      <source>Ganho fixo (dB)</source>
+      <translation>Feste Verstärkung (dB)</translation>
+    </message>
+    <message>
+      <source>Ganho manual (dB). Roda: 1 dB; teclado ou arrastar.</source>
+      <translation>Manuelle Verstärkung (dB). Mausrad: 1 dB; Tastatur oder Ziehen.</translation>
+    </message>
+    <message>
+      <source>Ganho máximo (dB)</source>
+      <translation>Maximale Verstärkung (dB)</translation>
+    </message>
+    <message>
+      <source>Ganho máximo AGC real, em dB, nos modos Fast, Slow e Auto. Corresponde a max_gain=10^(dB/20) do WDSP. Valores altos amplificam também ruído; o modo Manual mantém o limite anterior.</source>
+      <translation>Real AGC maximum gain, in dB, in Fast, Slow and Auto modes. Corresponds to WDSP max_gain=10^(dB/20). High values also amplify noise; Manual mode keeps the previous limit.</translation>
+    </message>
+    <message>
       <source>Gap between strong-entry and weak-return thresholds. In Adaptive mode the effective gap is limited to 75 percent of the margin, keeping the return threshold above the estimated noise floor.</source>
       <translation>Gap between strong-entry and weak-return thresholds. In Adaptive mode the effective gap is limited to 75 percent of the margin, keeping the return threshold above the estimated noise floor.</translation>
     </message>
@@ -1974,12 +3586,68 @@
       <translation>Gate threshold (dBFS)</translation>
     </message>
     <message>
+      <source>Gelo</source>
+      <translation>Eis</translation>
+    </message>
+    <message>
       <source>General</source>
       <translation>Allgemein</translation>
     </message>
     <message>
+      <source>Grande (moderno)</source>
+      <translation>Groß (modern)</translation>
+    </message>
+    <message>
+      <source>Granito negro</source>
+      <translation>Schwarzer Granit</translation>
+    </message>
+    <message>
       <source>Graphite</source>
       <translation>Graphit</translation>
+    </message>
+    <message>
+      <source>Gravar</source>
+      <translation>Aufnehmen</translation>
+    </message>
+    <message>
+      <source>Gravação</source>
+      <translation>Aufnahme</translation>
+    </message>
+    <message>
+      <source>Gravação cancelada.</source>
+      <translation>Aufnahme abgebrochen.</translation>
+    </message>
+    <message>
+      <source>Gravação finalizada no limite WAV de 4 GiB.</source>
+      <translation>Aufnahme an der WAV-Grenze von 4 GiB beendet.</translation>
+    </message>
+    <message>
+      <source>Gravação finalizada: duração máxima atingida.</source>
+      <translation>Aufnahme beendet: maximale Dauer erreicht.</translation>
+    </message>
+    <message>
+      <source>Gravação finalizada: reserva mínima de espaço em disco.</source>
+      <translation>Aufnahme beendet: minimale Speicherreserve erreicht.</translation>
+    </message>
+    <message>
+      <source>Gravação interrompida: fila cheia; o disco/codificador não acompanhou o áudio.</source>
+      <translation>Aufnahme unterbrochen: Warteschlange voll; Datenträger/Encoder kam nicht mit.</translation>
+    </message>
+    <message>
+      <source>Gravação não iniciada. </source>
+      <translation>Aufnahme nicht gestartet. </translation>
+    </message>
+    <message>
+      <source>Gravação preparada: começa ao carregar em Iniciar áudio.</source>
+      <translation>Aufnahme bereit: startet mit Audio starten.</translation>
+    </message>
+    <message>
+      <source>Graves (dB)</source>
+      <translation>Bässe (dB)</translation>
+    </message>
+    <message>
+      <source>Ham DSP Studio · %1 · compilado %2</source>
+      <translation>Ham DSP Studio · %1 · erstellt %2</translation>
     </message>
     <message>
       <source>Hamming</source>
@@ -2006,8 +3674,36 @@
       <translation>Hysterese (dB)</translation>
     </message>
     <message>
+      <source>Hz a deslocar o áudio. Positivo sobe a voz (fica mais aguda), negativo desce. Usa quando a voz soa a pato (aguda demais) ou abafada (grave demais).</source>
+      <translation>Hz to shift the audio. Positive raises the voice (higher pitch), negative lowers it. Use it when the voice sounds like Donald Duck (too high) or muffled (too low).</translation>
+    </message>
+    <message>
+      <source>IN e OUT: dois ficheiros</source>
+      <translation>IN und OUT: zwei Dateien</translation>
+    </message>
+    <message>
+      <source>IN grava antes do ganho manual; OUT grava o áudio efetivamente enviado ao dispositivo, depois do processamento e ganho. Ambos usam o mesmo identificador de data/hora, sem alinhamento de round-trip.</source>
+      <translation>IN records before the manual gain; OUT records the audio actually sent to the device, after processing and gain. Both use the same date/time stamp, without round-trip alignment.</translation>
+    </message>
+    <message>
+      <source>Imagem de fundo inválida ou maior que 40 megapíxeis.</source>
+      <translation>Ungültiges Hintergrundbild oder größer als 40 Megapixel.</translation>
+    </message>
+    <message>
+      <source>Imagem personalizada</source>
+      <translation>Eigenes Bild</translation>
+    </message>
+    <message>
+      <source>Inclinação da curva de ganho, com a conversão usada no WCPAGC/Thetis. Zero faz compressão de nível mais firme; valores maiores deixam variar mais o nível.</source>
+      <translation>Slope of the gain curve, with the conversion used in WCPAGC/Thetis. Zero gives firmer level compression; larger values let the level vary more.</translation>
+    </message>
+    <message>
       <source>Independent device clocks may drift. Driver and DSP latency are reported separately; round-trip is not measured.</source>
       <translation>Unabhängige Takte können driften. Treiber- und DSP-Latenz getrennt; kein Roundtrip gemessen.</translation>
+    </message>
+    <message>
+      <source>Iniciar gravação WAV. Escolher IN, OUT ou ambos nas Definições → Gravação.</source>
+      <translation>Aufnahme starten. IN, OUT oder beides unter Einstellungen → Aufnahme wählen.</translation>
     </message>
     <message>
       <source>Initial queue</source>
@@ -2038,6 +3734,10 @@
       <translation>Ungültiges Profil</translation>
     </message>
     <message>
+      <source>Janela do segundo NR2. 1024 limpa mais as pausas e acrescenta menos atraso; 4096 é mais suave na voz mas acrescenta 80 ms.</source>
+      <translation>Window of the second NR2. 1024 cleans the pauses more and adds less delay; 4096 is gentler on the voice but adds 80 ms.</translation>
+    </message>
+    <message>
       <source>Keep the highest observed FFT-bin levels until Peak Hold is reset.</source>
       <translation>Keep the highest observed FFT-bin levels until Peak Hold is reset.</translation>
     </message>
@@ -2048,6 +3748,30 @@
     <message>
       <source>Language</source>
       <translation>Sprache</translation>
+    </message>
+    <message>
+      <source>Largura (Hz)</source>
+      <translation>Breite (Hz)</translation>
+    </message>
+    <message>
+      <source>Largura do corte (ms, 0 = automática)</source>
+      <translation>Schnittbreite (ms, 0 = automatisch)</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 1. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 1. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 2. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 2. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 3. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 3. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
+    </message>
+    <message>
+      <source>Largura do notch manual 4. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.</source>
+      <translation>Width of manual notch 4. Narrow (20–60 Hz) for carriers; wide for drifting hums.</translation>
     </message>
     <message>
       <source>Leak ×10⁻³</source>
@@ -2078,8 +3802,40 @@
       <translation>Leveler input RMS</translation>
     </message>
     <message>
+      <source>Liga a correção de sintonia SSB com o método escolhido dentro do painel (Manual ou Automática).</source>
+      <translation>Turns on SSB tuning correction with the method chosen inside the panel (Manual or Automatic).</translation>
+    </message>
+    <message>
+      <source>Liga os notches manuais. Para pôr um, clica com o botão direito no espetro ou nas barras, na frequência do assobio.</source>
+      <translation>Turns on the manual notches. To place one, right-click the spectrum or the bars at the whistle frequency.</translation>
+    </message>
+    <message>
+      <source>Limiar Hang (%)</source>
+      <translation>Hang-Schwelle (%)</translation>
+    </message>
+    <message>
+      <source>Limiar de Hang do WCPAGC em percentagem, equivalente ao slider do Thetis. Atua quando o modo usa Hang.</source>
+      <translation>WCPAGC Hang threshold in percent, equivalent to the Thetis slider. Acts when the mode uses Hang.</translation>
+    </message>
+    <message>
+      <source>Limiar do aviso de latência estimada. Não altera o áudio.</source>
+      <translation>Schwelle der Warnung für geschätzte Latenz. Ändert das Audio nicht.</translation>
+    </message>
+    <message>
+      <source>Limiar do aviso vermelho. O valor mostrado tem média de um segundo e atualiza quatro vezes por segundo. O aviso usa o valor instantâneo para não ocultar aumentos.</source>
+      <translation>Threshold of the red warning. The value shown is a one-second average updated four times per second. The warning uses the instantaneous value so increases are not hidden.</translation>
+    </message>
+    <message>
       <source>Limit the maximum AGC gain using this input threshold. This is not a muting noise gate.</source>
       <translation>Limit the maximum AGC gain using this input threshold. This is not a muting noise gate.</translation>
+    </message>
+    <message>
+      <source>Limite personalizado de gravação, em minutos. Os presets de 10 min/30 min/1 h/2 h não usam este campo.</source>
+      <translation>Custom recording limit, in minutes. The 10 min/30 min/1 h/2 h presets do not use this field.</translation>
+    </message>
+    <message>
+      <source>Limpar notches</source>
+      <translation>Notches löschen</translation>
     </message>
     <message>
       <source>Lisas</source>
@@ -2102,8 +3858,24 @@
       <translation>Lowest displayed spectral amplitude in dBFS per bin. It changes only the display.</translation>
     </message>
     <message>
+      <source>MP3 — tamanho reduzido</source>
+      <translation>MP3 — geringe Größe</translation>
+    </message>
+    <message>
       <source>Main background</source>
       <translation>Haupthintergrund</translation>
+    </message>
+    <message>
+      <source>Manter os máximos neste monitor. Desativar para reiniciar.</source>
+      <translation>Spitzen auf diesem Monitor halten. Ausschalten zum Zurücksetzen.</translation>
+    </message>
+    <message>
+      <source>Mantém os máximos do espectro da entrada, independentemente da saída. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras.</source>
+      <translation>Holds the input spectrum peaks, independently of the output. Turning it off resets the Peak. Available in FFT, AF Panadapter and bars.</translation>
+    </message>
+    <message>
+      <source>Mantém os máximos do espectro da saída, independentemente da entrada. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras.</source>
+      <translation>Holds the output spectrum peaks, independently of the input. Turning it off resets the Peak. Available in FFT, AF Panadapter and bars.</translation>
     </message>
     <message>
       <source>Manual</source>
@@ -2114,12 +3886,20 @@
       <translation>Manual input gain applied before AF filtering, AGC and noise reduction. Positive values amplify the input.</translation>
     </message>
     <message>
+      <source>Manual mantém as afinações anteriores. Fast usa recuperação 50 ms; Slow 500 ms e hang original WDSP. Auto adapta a recuperação pelo nível acima do ruído, de 150 a 1500 ms; é uma extensão da aplicação.</source>
+      <translation>Manual keeps the previous settings. Fast uses 50 ms recovery; Slow 500 ms and the original WDSP hang. Auto adapts the recovery to the level above noise, from 150 to 1500 ms; this is an extension of this program.</translation>
+    </message>
+    <message>
       <source>Margin too high for the current noise floor</source>
       <translation>Margin too high for the current noise floor</translation>
     </message>
     <message>
       <source>Mask Floor (dB)</source>
       <translation>Mask Floor (dB)</translation>
+    </message>
+    <message>
+      <source>Material do fundo</source>
+      <translation>Hintergrundmaterial</translation>
     </message>
     <message>
       <source>Max Gain (dB)</source>
@@ -2150,6 +3930,18 @@
       <translation>Maximum positive leveler gain. It does not change the noise-reduction algorithm.</translation>
     </message>
     <message>
+      <source>Medição com AUTO ligado e o áudio a correr</source>
+      <translation>Messung bei aktivem AUTO und laufendem Audio</translation>
+    </message>
+    <message>
+      <source>Memória (s)</source>
+      <translation>Gedächtnis (s)</translation>
+    </message>
+    <message>
+      <source>Metálico</source>
+      <translation>Metallisch</translation>
+    </message>
+    <message>
       <source>Midnight blue</source>
       <translation>Mitternachtsblau</translation>
     </message>
@@ -2160,6 +3952,10 @@
     <message>
       <source>Missing device: a safe alternative was selected. Audio remains stopped.</source>
       <translation>Gerät fehlt: sichere Alternative gewählt. Audio bleibt gestoppt.</translation>
+    </message>
+    <message>
+      <source>Mistura entre o som filtrado (100%) e o original (0%), alinhados no tempo e por isso sem eco. Entre 80 e 95% costuma devolver naturalidade em sinais médios e fortes.</source>
+      <translation>Mix between the filtered sound (100%) and the original (0%), time-aligned so there is no echo. Between 80 and 95% usually brings back a natural sound on medium and strong signals.</translation>
     </message>
     <message>
       <source>Mix denoised RNNoise audio with its latency-aligned dry signal.</source>
@@ -2174,8 +3970,24 @@
       <translation>Model</translation>
     </message>
     <message>
+      <source>Modo AGC</source>
+      <translation>AGC-Modus</translation>
+    </message>
+    <message>
+      <source>Monitores</source>
+      <translation>Monitore</translation>
+    </message>
+    <message>
+      <source>Monitores e dimensoes</source>
+      <translation>Monitore und Größe</translation>
+    </message>
+    <message>
       <source>Monitors</source>
       <translation>Monitors</translation>
+    </message>
+    <message>
+      <source>Mono (L+R)/2</source>
+      <translation>Mono (L+R)/2</translation>
     </message>
     <message>
       <source>Mono input</source>
@@ -2184,6 +3996,34 @@
     <message>
       <source>Mono output</source>
       <translation>Mono-Ausgang</translation>
+    </message>
+    <message>
+      <source>Mostra os controlos do NR5+ que mudam pouco o som: Max Gain, Alpha, Knee, Tau, Smooth e Suavização espectral. Os valores continuam a ser usados mesmo escondidos.</source>
+      <translation>Shows the NR5+ controls that change the sound little: Max Gain, Alpha, Knee, Tau, Smooth and Spectral smoothing. Their values are still used when hidden.</translation>
+    </message>
+    <message>
+      <source>Mostrar controlos avançados (mudam pouco o som)</source>
+      <translation>Erweiterte Regler anzeigen (wenig Einfluss auf den Klang)</translation>
+    </message>
+    <message>
+      <source>Mármore rosa</source>
+      <translation>Rosa Marmor</translation>
+    </message>
+    <message>
+      <source>Máscara alinhada</source>
+      <translation>Ausgerichtete Maske</translation>
+    </message>
+    <message>
+      <source>Máxima limpeza para sinais ao nível do ruído.</source>
+      <translation>Maximale Reinigung für Signale auf Rauschniveau.</translation>
+    </message>
+    <message>
+      <source>NB adaptativo (impulsos repetitivos)</source>
+      <translation>Adaptiver NB (wiederkehrende Impulse)</translation>
+    </message>
+    <message>
+      <source>NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Cada fonte encontrada ou perdida aparece na lista.</source>
+      <translation>Noise blanker that learns the rhythm of repetitive clicks (electric fences, sparks, switching supplies), predicts the next one and cuts only that instant, filling it with the continuation of the sound. No delay. Every source found or lost appears in the list.</translation>
     </message>
     <message>
       <source>NPE Method</source>
@@ -2198,12 +4038,36 @@
       <translation>NR-Position</translation>
     </message>
     <message>
+      <source>NR2+ · 2.ª passagem (%)</source>
+      <translation>NR2+ · 2. Durchgang (%)</translation>
+    </message>
+    <message>
+      <source>NR2+ · janela</source>
+      <translation>NR2+ · Fenster</translation>
+    </message>
+    <message>
+      <source>NR2+: passa o áudio por um segundo NR2 depois do primeiro. As pausas ficam muito mais silenciosas (−63 dBFS em vez de −47 na tua gravação). 0 = NR2 original. Valores altos podem tornar a voz mais "aguada" em sinais fracos; aí usa o NR5+ ou o AUTO.</source>
+      <translation>NR2+: runs the audio through a second NR2 after the first. Pauses become much quieter (−63 dBFS instead of −47 in a test recording). 0 = original NR2. High values can make the voice sound "watery" on weak signals; use NR5+ or AUTO there.</translation>
+    </message>
+    <message>
+      <source>NR3: clássico, pequeno/grande modernos e ficheiro externo disponíveis. Troca durante o áudio a 48 kHz.</source>
+      <translation>NR3: classic, small/large modern and external file available. Switches while audio runs at 48 kHz.</translation>
+    </message>
+    <message>
+      <source>Nas gravações individuais: preservar L/R em estéreo ou guardar a média mono. No ficheiro estéreo IN/OUT, o programa força dois canais: entrada mono no esquerdo e saída mono no direito.</source>
+      <translation>For single recordings: keep L/R in stereo or save the mono average. In the stereo IN/OUT file the program forces two channels: mono input on the left and mono output on the right.</translation>
+    </message>
+    <message>
       <source>Native libspecbleach noise-whitening percentage.</source>
       <translation>Native libspecbleach noise-whitening percentage.</translation>
     </message>
     <message>
       <source>Native libspecbleach suppression-mask smoothing percentage.</source>
       <translation>Native libspecbleach suppression-mask smoothing percentage.</translation>
+    </message>
+    <message>
+      <source>Natural</source>
+      <translation>Natürlich</translation>
     </message>
     <message>
       <source>No noise reduction</source>
@@ -2262,8 +4126,32 @@
       <translation>Normal view stops at 10 kHz. Diagnostic Nyquist view shows the full sampled band to investigate images or harmonics.</translation>
     </message>
     <message>
+      <source>Normalização rápida (ms)</source>
+      <translation>Schnelle Normalisierung (ms)</translation>
+    </message>
+    <message>
+      <source>Nos dois ficheiros IN/OUT ou no estéreo IN/OUT: associa a saída à entrada pela identidade da amostra e compensa o atraso declarado pelos DSP. A espera nas filas fica compensada sem introduzir mais atraso na escuta. Não é uma medição física do rádio ou dos drivers; mudanças de NR e filtros de fase variável podem deixar diferenças transitórias.</source>
+      <translation>In the two IN/OUT files or the stereo IN/OUT file: matches output to input by sample identity and compensates the delay declared by the DSP. Queue waiting is compensated without adding listening delay. This is not a physical measurement of the radio or drivers; NR changes and variable-phase filters can leave short differences.</translation>
+    </message>
+    <message>
       <source>Not exposed by this library API</source>
       <translation>Von dieser API nicht angeboten</translation>
+    </message>
+    <message>
+      <source>Notch %1 em %2 Hz</source>
+      <translation>Notch %1 bei %2 Hz</translation>
+    </message>
+    <message>
+      <source>Notch automático (ANF)</source>
+      <translation>Automatischer Notch (ANF)</translation>
+    </message>
+    <message>
+      <source>Notch automático do WDSP (ANF), o mesmo do Thetis. Segue sozinho portadoras e assobios estáveis e tira-os antes dos filtros. Pode deixar a voz um pouco mais oca: liga só quando houver portadoras.</source>
+      <translation>WDSP automatic notch (ANF), the same as in Thetis. It follows steady carriers and whistles by itself and removes them before the filters. It can make the voice slightly hollow: turn it on only when there are carriers.</translation>
+    </message>
+    <message>
+      <source>Notches manuais</source>
+      <translation>Manuelle Notches</translation>
     </message>
     <message>
       <source>Number of adaptive notch filter taps. Used only when ANF is enabled.</source>
@@ -2274,12 +4162,72 @@
       <translation>Nyquist · diagnostics</translation>
     </message>
     <message>
+      <source>Não foi possível criar o ficheiro em:
+%1</source>
+      <translation>Datei konnte nicht erstellt werden in:
+%1</translation>
+    </message>
+    <message>
+      <source>Não foi possível guardar as definições em </source>
+      <translation>Einstellungen konnten nicht gespeichert werden in </translation>
+    </message>
+    <message>
+      <source>Não foi possível guardar o fundo na pasta portable.</source>
+      <translation>Hintergrund konnte nicht im Programmordner gespeichert werden.</translation>
+    </message>
+    <message>
+      <source>Não há espaço livre suficiente para gravar.
+
+Livre: %1 MB · reserva pedida: %2 MB.
+Liberta espaço ou baixa a reserva em Definições → Gravação.</source>
+      <translation>Not enough free space to record.
+
+Free: %1 MB · requested reserve: %2 MB.
+Free some space or lower the reserve in Settings → Recording.</translation>
+    </message>
+    <message>
+      <source>Nível inferior da escala de cores do waterfall em modo manual. Deve ser menor que o limite superior.</source>
+      <translation>Lower level of the waterfall colour scale in manual mode. Must be lower than the upper limit.</translation>
+    </message>
+    <message>
+      <source>Nível superior da escala de cores do waterfall em modo manual. Os picos acima usam a cor mais intensa.</source>
+      <translation>Upper level of the waterfall colour scale in manual mode. Peaks above it use the strongest colour.</translation>
+    </message>
+    <message>
+      <source>O NR5+ é o NR5 do Thetis melhorado: a rede é a mesma, com mais controlos. Mais preservação, menos efeito ou mais equalização pode subir o ruído residual.</source>
+      <translation>NR5+ is the Thetis NR5 improved: the same network with more controls. More preservation, less effect or more equalisation can raise the residual noise.</translation>
+    </message>
+    <message>
+      <source>O Windows está a bloquear o microfone para as aplicações de ambiente de trabalho. Essa permissão também vale para cabos virtuais e entradas de linha.
+
+Ativa em Definições → Privacidade e segurança → Microfone → "Permitir que as aplicações de ambiente de trabalho acedam ao microfone".
+
+Detalhe: </source>
+      <translation>Windows is blocking the microphone for desktop apps. This permission also applies to virtual cables and line inputs.
+
+Turn it on in Settings → Privacy &amp; security → Microphone → "Let desktop apps access your microphone".
+
+Detail: </translation>
+    </message>
+    <message>
+      <source>O codificador (FLAC.dll ou NRMP3.dll) não arrancou. Experimenta o formato WAV.</source>
+      <translation>Der Encoder (FLAC.dll oder NRMP3.dll) startete nicht. WAV-Format versuchen.</translation>
+    </message>
+    <message>
+      <source>O áudio não arrancou.</source>
+      <translation>Audio ist nicht gestartet.</translation>
+    </message>
+    <message>
       <source>OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings.</source>
       <translation>OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings.</translation>
     </message>
     <message>
       <source>Ocultar</source>
       <translation>Ausblenden</translation>
+    </message>
+    <message>
+      <source>Off</source>
+      <translation>Aus</translation>
     </message>
     <message>
       <source>Open</source>
@@ -2314,8 +4262,16 @@
       <translation>Original EMNR zeta threshold used by the Trained gain method. It is inactive with the other gain methods.</translation>
     </message>
     <message>
+      <source>Os perfis ficam na subpasta Perfis. Novas versões usam a mesma pasta.</source>
+      <translation>Profile liegen im Unterordner Perfis. Neue Versionen verwenden denselben Ordner.</translation>
+    </message>
+    <message>
       <source>Oscilloscope</source>
       <translation>Oszilloskop</translation>
+    </message>
+    <message>
+      <source>Osciloscópio e envelope</source>
+      <translation>Oszilloskop und Hüllkurve</translation>
     </message>
     <message>
       <source>Output</source>
@@ -2334,16 +4290,80 @@
       <translation>Output · sent to device</translation>
     </message>
     <message>
+      <source>Paleta</source>
+      <translation>Palette</translation>
+    </message>
+    <message>
+      <source>Paleta do waterfall/histórico. Personalizada usa as cores de fundo e picos guardadas no perfil. As restantes paletas mantêm essas escolhas disponíveis para regressar a Personalizada.</source>
+      <translation>Waterfall/history palette. Custom uses the background and peak colours saved in the profile. The other palettes keep those choices available to return to Custom.</translation>
+    </message>
+    <message>
       <source>Panel background</source>
       <translation>Panelhintergrund</translation>
+    </message>
+    <message>
+      <source>Para sinais médios e fortes: deixa um pouco do som original.</source>
+      <translation>Für mittlere und starke Signale: lässt etwas Originalklang.</translation>
+    </message>
+    <message>
+      <source>Parar a gravação se o espaço livre do volume ficar abaixo desta percentagem. Consulta no início e a cada dois segundos, fora dos callbacks. A receção continua.</source>
+      <translation>Stop recording if the free space on the drive falls below this percentage. Checked at the start and every two seconds, outside the audio callbacks. Reception continues.</translation>
+    </message>
+    <message>
+      <source>Parar o áudio para procurar dispositivos novos.</source>
+      <translation>Audio stoppen, um neue Geräte zu suchen.</translation>
+    </message>
+    <message>
+      <source>Pasta dentro do programa</source>
+      <translation>Ordner im Programm</translation>
+    </message>
+    <message>
+      <source>Pasta relativa dentro da aplicação. As gravações recebem prefixos IN_ e OUT_ e data/hora partilhadas. A pausa continua nos mesmos ficheiros.</source>
+      <translation>Folder relative to the program. Recordings get IN_ and OUT_ prefixes and a shared date/time. Pause continues in the same files.</translation>
+    </message>
+    <message>
+      <source>Pasta relativa à aplicação; não usar caminhos absolutos nem '..'.</source>
+      <translation>Ordner relativ zum Programm; keine absoluten Pfade oder '..'.</translation>
+    </message>
+    <message>
+      <source>Pausa</source>
+      <translation>Pause</translation>
+    </message>
+    <message>
+      <source>Pausar ou continuar a gravação nos mesmos ficheiros.</source>
+      <translation>Aufnahme in denselben Dateien pausieren oder fortsetzen.</translation>
     </message>
     <message>
       <source>Peak Hold</source>
       <translation>Peak Hold</translation>
     </message>
     <message>
+      <source>Peak na entrada</source>
+      <translation>Spitze am Eingang</translation>
+    </message>
+    <message>
+      <source>Peak na saída</source>
+      <translation>Spitze am Ausgang</translation>
+    </message>
+    <message>
+      <source>Pequeno (moderno)</source>
+      <translation>Klein (modern)</translation>
+    </message>
+    <message>
+      <source>Personalizada</source>
+      <translation>Eigene</translation>
+    </message>
+    <message>
+      <source>Personalizado</source>
+      <translation>Eigene</translation>
+    </message>
+    <message>
       <source>Playback device, independent of the capture device. Changing it requires stopping audio.</source>
       <translation>Playback device, independent of the capture device. Changing it requires stopping audio.</translation>
+    </message>
+    <message>
+      <source>Pontos de partida</source>
+      <translation>Ausgangspunkte</translation>
     </message>
     <message>
       <source>PortAudio callback buffer in frames. Smaller values trade scheduling tolerance for latency; they do not improve noise reduction.</source>
@@ -2360,6 +4380,38 @@
     <message>
       <source>Power averaging time of the AUTO input detector, before AGC, NR and Leveler. Longer times stabilize readings but can delay transitions. This is separate from meter display smoothing.</source>
       <translation>Power averaging time of the AUTO input detector, before AGC, NR and Leveler. Longer times stabilize readings but can delay transitions. This is separate from meter display smoothing.</translation>
+    </message>
+    <message>
+      <source>Precisão WAV/FLAC</source>
+      <translation>WAV/FLAC-Genauigkeit</translation>
+    </message>
+    <message>
+      <source>Precisão de WAV e FLAC. 24 bits usam mais espaço que 16 bits e preservam maior resolução de amplitude. Ambos os formatos são sem perdas relativamente às amostras quantizadas; não são WAV de vírgula flutuante.</source>
+      <translation>Precision of WAV and FLAC. 24 bits use more space than 16 bits and keep more amplitude resolution. Both formats are lossless relative to the quantised samples; they are not floating-point WAV.</translation>
+    </message>
+    <message>
+      <source>Preservar voz (%)</source>
+      <translation>Sprache erhalten (%)</translation>
+    </message>
+    <message>
+      <source>Preservação adicional nas zonas de agudos pouco atenuadas pela rede. Mantém a fase processada e não mistura o original. Pode aumentar ruído residual.</source>
+      <translation>Extra preservation in treble areas the network attenuates little. Keeps the processed phase and does not mix in the original. Can increase residual noise.</translation>
+    </message>
+    <message>
+      <source>Preto</source>
+      <translation>Schwarz</translation>
+    </message>
+    <message>
+      <source>Primeiro o driver; as listas de entrada e saída mostram só os dispositivos dele. WASAPI é o recomendado.</source>
+      <translation>Zuerst den Treiber; Eingangs- und Ausgangslisten zeigen nur seine Geräte. WASAPI wird empfohlen.</translation>
+    </message>
+    <message>
+      <source>Processamento áudio</source>
+      <translation>Audioverarbeitung</translation>
+    </message>
+    <message>
+      <source>Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som.</source>
+      <translation>Looks for clicks that repeat with a steady rhythm (electric fences, sparks, switching supplies: 0.7 to 66 per second), predicts the next one and cuts only that instant, filling the gap with the continuation of the sound.</translation>
     </message>
     <message>
       <source>Profile</source>
@@ -2386,8 +4438,24 @@
       <translation>Profile</translation>
     </message>
     <message>
+      <source>Proteção agudos (%)</source>
+      <translation>Höhenschutz (%)</translation>
+    </message>
+    <message>
+      <source>Pôr notch em %1 Hz</source>
+      <translation>Notch bei %1 Hz setzen</translation>
+    </message>
+    <message>
       <source>Quadrados</source>
       <translation>Quadrate</translation>
+    </message>
+    <message>
+      <source>Qualidade MP3</source>
+      <translation>MP3-Qualität</translation>
+    </message>
+    <message>
+      <source>Quantos dB um estalido tem de estar acima do som normal para contar. Mais baixo apanha estalidos fracos, mas pode confundir-se com a voz.</source>
+      <translation>How many dB a click must be above the normal sound to count. Lower catches weak clicks but can be confused with the voice.</translation>
     </message>
     <message>
       <source>Queues</source>
@@ -2426,12 +4494,20 @@
       <translation>Rechteck</translation>
     </message>
     <message>
+      <source>Recuperação de atraso: foram descartadas amostras antigas. Se repetir com NR5 Premium, experimentar Voice Standard ou entrada mono.</source>
+      <translation>Verzögerungsausgleich: alte Samples wurden verworfen. Bei Wiederholung mit NR5 Premium Voice Standard oder Mono-Eingang versuchen.</translation>
+    </message>
+    <message>
       <source>Reduction (dB)</source>
       <translation>Reduction (dB)</translation>
     </message>
     <message>
       <source>Refresh devices</source>
       <translation>Geräte aktualisieren</translation>
+    </message>
+    <message>
+      <source>Relative path of the imported RNNoise model. Aceita modelos clássicos ou binários modernos com a arquitetura validada. O ficheiro é copiado para models dentro da pasta portable.</source>
+      <translation>Relative path of the imported RNNoise model. Accepts classic models or modern binaries with the validated architecture. The file is copied to the models folder inside the program folder.</translation>
     </message>
     <message>
       <source>Relative path of the imported RNNoise model. The original RNNoise model format is required.</source>
@@ -2458,8 +4534,24 @@
       <translation>Requested playback queue at startup. At least two callback buffers are used.</translation>
     </message>
     <message>
+      <source>Reserva mínima de disco (%)</source>
+      <translation>Minimale Speicherreserve (%)</translation>
+    </message>
+    <message>
+      <source>Reserva mínima de disco (MB)</source>
+      <translation>Minimale Speicherreserve (MB)</translation>
+    </message>
+    <message>
+      <source>Reserva mínima de espaço livre, em MB binários. A gravação pára se faltar esta reserva OU a reserva percentual. Falhas de escrita inesperadas também são detetadas.</source>
+      <translation>Minimum free space reserve, in binary MB. Recording stops if this reserve OR the percentage reserve is missing. Unexpected write failures are also detected.</translation>
+    </message>
+    <message>
       <source>Reshape neural suppression gains. One leaves the shaping exponent unchanged; higher values deepen gains below the knee.</source>
       <translation>Reshape neural suppression gains. One leaves the shaping exponent unchanged; higher values deepen gains below the knee.</translation>
+    </message>
+    <message>
+      <source>Resposta rápida do normalizador interno quando a energia sobe. Zero usa a média original Tau. Atua nas características da rede, não é ganho de saída nem compressor de áudio.</source>
+      <translation>Fast response of the internal normaliser when energy rises. Zero uses the original Tau average. Acts on the network features; it is not output gain or an audio compressor.</translation>
     </message>
     <message>
       <source>Restore all defaults</source>
@@ -2472,6 +4564,10 @@
     <message>
       <source>Restore original theme</source>
       <translation>Originaldesign wiederherstellen</translation>
+    </message>
+    <message>
+      <source>Retro 16:9; movimento amortecido. Arrastar o canto inferior direito para redimensionar.</source>
+      <translation>Retro 16:9; gedämpfte Bewegung. Rechte untere Ecke ziehen zum Ändern der Größe.</translation>
     </message>
     <message>
       <source>Return delay (ms)</source>
@@ -2492,6 +4588,10 @@
     <message>
       <source>Running</source>
       <translation>Aktiv</translation>
+    </message>
+    <message>
+      <source>Ruído</source>
+      <translation>Rauschen</translation>
     </message>
     <message>
       <source>SDR turquoise</source>
@@ -2542,6 +4642,18 @@
       <translation>Select two different available filters for AUTO.</translation>
     </message>
     <message>
+      <source>Selected frequency range applies in full to EACH monitor, from 1 to 10 kHz, limited by Nyquist. Diagnostic Nyquist shows the full sampled band.</source>
+      <translation>Selected frequency range applies in full to EACH monitor, from 1 to 10 kHz, limited by Nyquist. Diagnostic Nyquist shows the full sampled band.</translation>
+    </message>
+    <message>
+      <source>Sem limite</source>
+      <translation>Kein Limit</translation>
+    </message>
+    <message>
+      <source>Sensibilidade (dB acima do normal)</source>
+      <translation>Empfindlichkeit (dB über normal)</translation>
+    </message>
+    <message>
       <source>Settings</source>
       <translation>Einstellungen</translation>
     </message>
@@ -2580,6 +4692,22 @@
     <message>
       <source>Signal path</source>
       <translation>Signalweg</translation>
+    </message>
+    <message>
+      <source>Sinal forte acima de (dB)</source>
+      <translation>Starkes Signal über (dB)</translation>
+    </message>
+    <message>
+      <source>Sinal fraco</source>
+      <translation>Schwaches Signal</translation>
+    </message>
+    <message>
+      <source>Sinal/ruído</source>
+      <translation>Signal/Rauschen</translation>
+    </message>
+    <message>
+      <source>Sintonia SSB</source>
+      <translation>SSB-Abstimmung</translation>
     </message>
     <message>
       <source>Smooth Attack (ms)</source>
@@ -2642,6 +4770,10 @@
       <translation>Starkes Signal</translation>
     </message>
     <message>
+      <source>Suavização espectral (%)</source>
+      <translation>Spektrale Glättung (%)</translation>
+    </message>
+    <message>
       <source>Switch above (dBFS RMS)</source>
       <translation>Umschalten oberhalb (dBFS RMS)</translation>
     </message>
@@ -2650,12 +4782,28 @@
       <translation>Umschalt-Ansprechzeit (ms)</translation>
     </message>
     <message>
+      <source>Só IN: áudio antes do ganho. Só OUT: áudio enviado ao dispositivo. Dois ficheiros: IN e OUT separados, com data/hora emparelhada; podem usar compensação de atraso. Estéreo IN/OUT: entrada mono à esquerda e saída mono à direita, num só ficheiro.</source>
+      <translation>IN only: audio before the gain. OUT only: audio sent to the device. Two files: separate IN and OUT with matching date/time; can use delay compensation. Stereo IN/OUT: mono input on the left and mono output on the right, in a single file.</translation>
+    </message>
+    <message>
       <source>Só entrada</source>
       <translation>Nur Eingang</translation>
     </message>
     <message>
+      <source>Só entrada IN</source>
+      <translation>Nur Eingang (IN)</translation>
+    </message>
+    <message>
+      <source>Só preserva zonas que a rede atenua menos do que este valor. Abaixo desse ganho continua a redução original. Não é uma medição de SNR nem uma deteção garantida de voz.</source>
+      <translation>Only preserves areas the network attenuates less than this value. Below that gain the original reduction continues. It is not an SNR measurement nor a guaranteed voice detection.</translation>
+    </message>
+    <message>
       <source>Só saída</source>
       <translation>Nur Ausgang</translation>
+    </message>
+    <message>
+      <source>Só saída OUT</source>
+      <translation>Nur Ausgang (OUT)</translation>
     </message>
     <message>
       <source>T1</source>
@@ -2706,12 +4854,32 @@
       <translation>Zeit (s)</translation>
     </message>
     <message>
+      <source>Tempo de esquecimento da rede neural. Sem esquecimento (0, igual ao Thetis) o ruído residual vai subindo com o uso e só baixa ao trocar de filtro. Valores baixos limpam mais; 3 s é o ponto de partida.</source>
+      <translation>Forgetting time of the neural network. Without forgetting (0, as in Thetis) the residual noise creeps up with use and only drops when you switch filters. Low values clean more; 3 s is the starting point.</translation>
+    </message>
+    <message>
+      <source>Tempo de retenção antes da recuperação, ajustável em Manual/Custom. Long usa 2000 ms; Slow 1000 ms; Medium/Fast/Auto não usam Hang.</source>
+      <translation>Hold time before recovery, adjustable in Manual/Custom. Long uses 2000 ms; Slow 1000 ms; Medium/Fast/Auto do not use Hang.</translation>
+    </message>
+    <message>
+      <source>Tempo de retenção da atenuação antes de recuperar o volume. Não mantém ganho positivo sobre o ruído nas pausas. Zero preserva o comportamento anterior.</source>
+      <translation>Hold time of the attenuation before the volume recovers. Does not keep positive gain on the noise in pauses. Zero keeps the previous behaviour.</translation>
+    </message>
+    <message>
       <source>Text and labels</source>
       <translation>Text und Beschriftungen</translation>
     </message>
     <message>
       <source>Text contrast is corrected automatically when necessary.</source>
       <translation>Der Textkontrast wird bei Bedarf automatisch korrigiert.</translation>
+    </message>
+    <message>
+      <source>Texto e botões</source>
+      <translation>Text und Schaltflächen</translation>
+    </message>
+    <message>
+      <source>Textura apenas do fundo da interface; não altera os gráficos nem o áudio. Os materiais integrados são desenhados pelo programa.</source>
+      <translation>Texture of the interface background only; does not change the graphs or the audio. The built-in materials are drawn by the program.</translation>
     </message>
     <message>
       <source>The interface language changes immediately. Technical DSP names are preserved.</source>
@@ -2750,6 +4918,14 @@
       <translation>Time the upper-threshold condition must remain true before selecting the strong-signal NR.</translation>
     </message>
     <message>
+      <source>Tirar todos os notches</source>
+      <translation>Alle Notches entfernen</translation>
+    </message>
+    <message>
+      <source>Térmica</source>
+      <translation>Thermisch</translation>
+    </message>
+    <message>
       <source>Unavailable: this libspecbleach API exposes no equivalent SNR Threshold. This field does not control audio.</source>
       <translation>Unavailable: this libspecbleach API exposes no equivalent SNR Threshold. This field does not control audio.</translation>
     </message>
@@ -2758,16 +4934,40 @@
       <translation>Upper RMS audio threshold after input gain and AF filtering, before AGC, NR and Leveler. This is not RF signal strength.</translation>
     </message>
     <message>
+      <source>Usa o filtro de sinal forte quando a voz está este número de dB acima do ruído. Mede a relação sinal/ruído do áudio, por isso não depende do volume. Baixar se o NR5 distorcer antes da troca; subir para ficar mais tempo no NR5/NR5+.</source>
+      <translation>Uses the strong-signal filter when the voice is this many dB above the noise. It measures the signal-to-noise ratio of the audio, so it does not depend on the volume. Lower it if NR5 distorts before the switch; raise it to stay longer on NR5/NR5+.</translation>
+    </message>
+    <message>
       <source>VU analógico</source>
       <translation>Analoge VU</translation>
+    </message>
+    <message>
+      <source>VU analógico e digital</source>
+      <translation>Analoges und digitales VU</translation>
     </message>
     <message>
       <source>VU digital</source>
       <translation>Digitale VU</translation>
     </message>
     <message>
+      <source>Velocidade (linhas/s)</source>
+      <translation>Geschwindigkeit (Zeilen/s)</translation>
+    </message>
+    <message>
+      <source>Velocidade de adaptação do notch automático. Mais alto segue mais depressa portadoras que mudam de frequência.</source>
+      <translation>Adaptation speed of the automatic notch. Higher follows carriers that change frequency more quickly.</translation>
+    </message>
+    <message>
+      <source>Velocidade de deslocamento do waterfall e histórico do Panadapter, em linhas por segundo. Acima da frequência de atualização, linhas repetidas mantêm a escala temporal; não aumentam a resolução temporal da FFT nem alteram a latência do áudio.</source>
+      <translation>Scroll speed of the waterfall and Panadapter history, in lines per second. Above the refresh rate, repeated lines keep the time scale; they do not increase the FFT time resolution or change the audio latency.</translation>
+    </message>
+    <message>
       <source>View</source>
       <translation>Ansicht</translation>
+    </message>
+    <message>
+      <source>Visual amplitude magnification for oscilloscope and envelope only. Audio samples and spectral bandwidth are unchanged.</source>
+      <translation>Visual amplitude magnification for oscilloscope and envelope only. Audio samples and spectral bandwidth are unchanged.</translation>
     </message>
     <message>
       <source>Visualization of real audio samples. FFT and waterfall are audio spectra, not radio RF/IQ spectra.</source>
@@ -2782,6 +4982,38 @@
       <translation>Visualisierungen</translation>
     </message>
     <message>
+      <source>Voz e tom</source>
+      <translation>Stimme und Klang</translation>
+    </message>
+    <message>
+      <source>WASAPI exclusivo (opcional)</source>
+      <translation>WASAPI exklusiv (optional)</translation>
+    </message>
+    <message>
+      <source>WASAPI exclusivo opcional. Pode reduzir o buffering quando o dispositivo suporta o formato. Não elimina o atraso dos NR e pode impedir outros programas de abrir o dispositivo; alguns VAC não o suportam.</source>
+      <translation>Optional WASAPI exclusive. Can reduce buffering when the device supports the format. Does not remove the NR delay and can stop other programs from opening the device; some virtual cables do not support it.</translation>
+    </message>
+    <message>
+      <source>WASAPI exclusivo: pode reduzir a latência se o dispositivo suportar o formato. Pode impedir outras aplicações de usar o mesmo dispositivo; VAC pode não suportar.</source>
+      <translation>WASAPI exclusive: can reduce latency if the device supports the format. Can stop other programs from using the same device; virtual cables may not support it.</translation>
+    </message>
+    <message>
+      <source>WAV PCM 16 ou 24 bits sem compressão. Usa a taxa do motor. Não requer codecs externos. O limite RIFF é 4 GiB por ficheiro.</source>
+      <translation>Uncompressed 16 or 24-bit WAV PCM. Uses the engine sample rate. Needs no external codecs. The RIFF limit is 4 GiB per file.</translation>
+    </message>
+    <message>
+      <source>WAV PCM e FLAC preservam as amostras quantizadas, sem perdas. MP3 reduz muito o tamanho com perda de informação e alguns leitores expõem um pequeno atraso/enchimento próprio do codec; ambos os canais do estéreo partilham esse atraso. pode esconder ou criar pequenos artefactos, por isso use WAV/FLAC para avaliar os NR. WAV e MP3 têm compatibilidade ampla; FLAC é suportado por leitores atuais, mas pode faltar em leitores antigos.</source>
+      <translation>WAV PCM and FLAC keep the quantised samples without loss. MP3 greatly reduces size with loss of information, and some players show a small codec delay/padding; both stereo channels share that delay. MP3 can hide or create small artefacts, so use WAV/FLAC to evaluate the NR. WAV and MP3 are widely compatible; FLAC is supported by current players but may be missing from old ones.</translation>
+    </message>
+    <message>
+      <source>WAV PCM — sem perdas</source>
+      <translation>WAV PCM — verlustfrei</translation>
+    </message>
+    <message>
+      <source>WAV e FLAC preservam as amostras quantizadas. MP3 grava comprimido a 48 kHz; o bitrate é o total por ficheiro, partilhado pelos canais. Dois ficheiros duplicam aproximadamente o espaço. No estéreo IN/OUT, cada tap é convertido para mono. A compensação usa identidades de amostras e atraso declarado pelos DSP: não mede o rádio ou o hardware por loopback e pode deixar diferenças transitórias nas mudanças de NR. Pausa retoma os mesmos ficheiros. Disco verificado a cada 2 s; WAV limitado a 4 GiB por ficheiro.</source>
+      <translation>WAV and FLAC keep the quantised samples. MP3 records compressed at 48 kHz; the bitrate is the total per file, shared by the channels. Two files roughly double the space. In stereo IN/OUT each tap is converted to mono. Compensation uses sample identities and the delay declared by the DSP: it does not measure the radio or hardware by loopback and can leave short differences when NR changes. Pause resumes the same files. Disk checked every 2 s; WAV limited to 4 GiB per file.</translation>
+    </message>
+    <message>
       <source>WDSP EMNR</source>
       <translation>WDSP EMNR</translation>
     </message>
@@ -2792,6 +5024,10 @@
     <message>
       <source>Waterfall automático</source>
       <translation>Automatischer Wasserfall</translation>
+    </message>
+    <message>
+      <source>Waterfall e histórico do Panadapter AF</source>
+      <translation>Wasserfall und AF-Panadapter-Verlauf</translation>
     </message>
     <message>
       <source>Waterfall máximo (dBFS)</source>
@@ -2830,12 +5066,56 @@
       <translation>Fenster</translation>
     </message>
     <message>
+      <source>Zona de voz (dB)</source>
+      <translation>Sprachbereich (dB)</translation>
+    </message>
+    <message>
       <source>Zoom</source>
       <translation>Zoom</translation>
     </message>
     <message>
+      <source>a cortar: </source>
+      <translation>schneidet: </translation>
+    </message>
+    <message>
+      <source>a medir…</source>
+      <translation>misst…</translation>
+    </message>
+    <message>
+      <source>automática: desvio %1 Hz · a corrigir %2 Hz</source>
+      <translation>automatisch: Abweichung %1 Hz · korrigiert %2 Hz</translation>
+    </message>
+    <message>
+      <source>automática: à espera de áudio</source>
+      <translation>automatisch: wartet auf Audio</translation>
+    </message>
+    <message>
+      <source>automática: à procura de voz (correção atual %1 Hz)</source>
+      <translation>automatisch: sucht Sprache (aktuelle Korrektur %1 Hz)</translation>
+    </message>
+    <message>
+      <source>correção %1 ppm</source>
+      <translation>Korrektur %1 ppm</translation>
+    </message>
+    <message>
+      <source>dBFS</source>
+      <translation>dBFS</translation>
+    </message>
+    <message>
       <source>dBFS / bin</source>
       <translation>dBFS / bin</translation>
+    </message>
+    <message>
+      <source>desligada</source>
+      <translation>aus</translation>
+    </message>
+    <message>
+      <source>desligado</source>
+      <translation>aus</translation>
+    </message>
+    <message>
+      <source>fonte terminou:</source>
+      <translation>Quelle beendet:</translation>
     </message>
     <message>
       <source>libspecbleach 0.4.1 · adapted API</source>
@@ -2844,6 +5124,18 @@
     <message>
       <source>libspecbleach algorithm</source>
       <translation>libspecbleach algorithm</translation>
+    </message>
+    <message>
+      <source>manual: %1 Hz</source>
+      <translation>manuell: %1 Hz</translation>
+    </message>
+    <message>
+      <source>nova fonte:</source>
+      <translation>neue Quelle:</translation>
+    </message>
+    <message>
+      <source>à procura de ritmos</source>
+      <translation>sucht Rhythmen</translation>
     </message>
   </context>
 </TS>

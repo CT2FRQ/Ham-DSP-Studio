@@ -74,6 +74,9 @@ if errorlevel 1 (
 echo.
 echo PRONTO. O programa esta em:
 echo   %SAIDA%\HamDSPStudio.exe
+echo.
+echo [ZIP] Criar o ZIP para as Releases...
+call "%~dp0FAZER_ZIP.cmd" --sem-pausa
 if /i not "%~1"=="--sem-pausa" pause
 exit /b 0
 :falhou

@@ -1,9 +1,15 @@
 # Alterações
 
-## V27.12 (20/12/2026)
+## V2.7.13 (20/12/2026)
+
+- **Traduções:** com o idioma em inglês, todos os textos passam a aparecer em inglês: painéis Notch, NB e Sintonia SSB, NR2+, NR5+, AUTO, gravação, definições, avisos e estados. Os textos curtos ficam também em francês, espanhol, alemão, italiano, neerlandês e polaco; as ajudas longas aparecem em inglês nessas línguas.
+- `Traducoes/gerar_traducoes.py` gera os ficheiros de tradução a partir de `catalog.json`.
+
+## V2.7.12 (20/12/2026)
 
 - Arranque por omissão com barras de frequência em segmentos, cores por nível, e largura de 4 kHz. Os perfis incluídos passam a usar a mesma vista.
-- `FAZER_ZIP.cmd`: a pasta dentro do ZIP leva a versão (ex.: `Ham-DSP-Studio-2.7.12`).
+- O `COMPILAR.cmd` faz o ZIP no fim, só se compilar e os testes passarem. A versão vem de `src/buildstamp.cpp` e vai para o nome do ZIP e da pasta lá dentro (ex.: `Ham-DSP-Studio-V2.7.12`). O `FAZER_ZIP.cmd` continua a funcionar sozinho.
+- Versões passam a escrever-se V2.7.12, V2.7.13…
 
 ## V27.11 (20/12/2026)
 

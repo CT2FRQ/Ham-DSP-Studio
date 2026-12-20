@@ -2458,5 +2458,2261 @@
     "it_IT": "Tempo (s)",
     "nl_NL": "Tijd (s)",
     "pl_PL": "Czas (s)"
+  },
+  "\n\nO que já foi gravado ficou guardado.": {
+    "en_GB": "\n\nWhat was already recorded has been saved.",
+    "fr_FR": "\n\nCe qui a déjà été enregistré est conservé.",
+    "es_ES": "\n\nLo que ya se grabó se ha guardado.",
+    "de_DE": "\n\nDas bereits Aufgenommene wurde gespeichert.",
+    "it_IT": "\n\nCiò che era già registrato è stato salvato.",
+    "nl_NL": "\n\nWat al was opgenomen, is bewaard.",
+    "pl_PL": "\n\nTo, co już nagrano, zostało zapisane.",
+    "pt_PT": "\n\nO que já foi gravado ficou guardado."
+  },
+  "\nRelógios entrada/saída: %1": {
+    "en_GB": "\nInput/output clocks: %1",
+    "fr_FR": "\nHorloges entrée/sortie : %1",
+    "es_ES": "\nRelojes entrada/salida: %1",
+    "de_DE": "\nTakt Eingang/Ausgang: %1",
+    "it_IT": "\nClock ingresso/uscita: %1",
+    "nl_NL": "\nKlokken ingang/uitgang: %1",
+    "pl_PL": "\nZegary wejścia/wyjścia: %1",
+    "pt_PT": "\nRelógios entrada/saída: %1"
+  },
+  " · Recuperação: %1 ms · Máximo: %2 dB": {
+    "en_GB": " · Recovery: %1 ms · Maximum: %2 dB",
+    "fr_FR": " · Récupération : %1 ms · Maximum : %2 dB",
+    "es_ES": " · Recuperación: %1 ms · Máximo: %2 dB",
+    "de_DE": " · Erholung: %1 ms · Maximum: %2 dB",
+    "it_IT": " · Recupero: %1 ms · Massimo: %2 dB",
+    "nl_NL": " · Herstel: %1 ms · Maximum: %2 dB",
+    "pl_PL": " · Powrót: %1 ms · Maksimum: %2 dB",
+    "pt_PT": " · Recuperação: %1 ms · Máximo: %2 dB"
+  },
+  " · automático ligado": {
+    "en_GB": " · automatic on",
+    "fr_FR": " · automatique actif",
+    "es_ES": " · automático activado",
+    "de_DE": " · automatisch an",
+    "it_IT": " · automatico attivo",
+    "nl_NL": " · automatisch aan",
+    "pl_PL": " · automatyczny wł.",
+    "pt_PT": " · automático ligado"
+  },
+  "%1 manuais%2": {
+    "en_GB": "%1 manual%2",
+    "fr_FR": "%1 manuels%2",
+    "es_ES": "%1 manuales%2",
+    "de_DE": "%1 manuell%2",
+    "it_IT": "%1 manuali%2",
+    "nl_NL": "%1 handmatig%2",
+    "pl_PL": "%1 ręcznych%2",
+    "pt_PT": "%1 manuais%2"
+  },
+  "%1 dB acima do ruído · troca aos %2 dB": {
+    "en_GB": "%1 dB above noise · switches at %2 dB",
+    "fr_FR": "%1 dB au-dessus du bruit · bascule à %2 dB",
+    "es_ES": "%1 dB sobre el ruido · cambia a %2 dB",
+    "de_DE": "%1 dB über Rauschen · Wechsel bei %2 dB",
+    "it_IT": "%1 dB sopra il rumore · cambio a %2 dB",
+    "nl_NL": "%1 dB boven ruis · wissel bij %2 dB",
+    "pl_PL": "%1 dB ponad szumem · przełączenie przy %2 dB",
+    "pt_PT": "%1 dB acima do ruído · troca aos %2 dB"
+  },
+  "%1 Hz (corte %2 ms)": {
+    "en_GB": "%1 Hz (cut %2 ms)",
+    "fr_FR": "%1 Hz (coupure %2 ms)",
+    "es_ES": "%1 Hz (corte %2 ms)",
+    "de_DE": "%1 Hz (Schnitt %2 ms)",
+    "it_IT": "%1 Hz (taglio %2 ms)",
+    "nl_NL": "%1 Hz (snede %2 ms)",
+    "pl_PL": "%1 Hz (cięcie %2 ms)",
+    "pt_PT": "%1 Hz (corte %2 ms)"
+  },
+  "1 hora": {
+    "en_GB": "1 hour",
+    "fr_FR": "1 heure",
+    "es_ES": "1 hora",
+    "de_DE": "1 Stunde",
+    "it_IT": "1 ora",
+    "nl_NL": "1 uur",
+    "pl_PL": "1 godzina",
+    "pt_PT": "1 hora"
+  },
+  "2 horas": {
+    "en_GB": "2 hours",
+    "fr_FR": "2 heures",
+    "es_ES": "2 horas",
+    "de_DE": "2 Stunden",
+    "it_IT": "2 ore",
+    "nl_NL": "2 uur",
+    "pl_PL": "2 godziny",
+    "pt_PT": "2 horas"
+  },
+  "10 minutos": {
+    "en_GB": "10 minutes",
+    "fr_FR": "10 minutes",
+    "es_ES": "10 minutos",
+    "de_DE": "10 Minuten",
+    "it_IT": "10 minuti",
+    "nl_NL": "10 minuten",
+    "pl_PL": "10 minut",
+    "pt_PT": "10 minutos"
+  },
+  "30 minutos": {
+    "en_GB": "30 minutes",
+    "fr_FR": "30 minutes",
+    "es_ES": "30 minutos",
+    "de_DE": "30 Minuten",
+    "it_IT": "30 minuti",
+    "nl_NL": "30 minuten",
+    "pl_PL": "30 minut",
+    "pt_PT": "30 minutos"
+  },
+  "64 kbit/s — compacto": {
+    "en_GB": "64 kbit/s — compact",
+    "fr_FR": "64 kbit/s — compact",
+    "es_ES": "64 kbit/s — compacto",
+    "de_DE": "64 kbit/s — kompakt",
+    "it_IT": "64 kbit/s — compatto",
+    "nl_NL": "64 kbit/s — compact",
+    "pl_PL": "64 kbit/s — kompaktowy",
+    "pt_PT": "64 kbit/s — compacto"
+  },
+  "96 kbit/s — voz": {
+    "en_GB": "96 kbit/s — voice",
+    "fr_FR": "96 kbit/s — voix",
+    "es_ES": "96 kbit/s — voz",
+    "de_DE": "96 kbit/s — Sprache",
+    "it_IT": "96 kbit/s — voce",
+    "nl_NL": "96 kbit/s — spraak",
+    "pl_PL": "96 kbit/s — mowa",
+    "pt_PT": "96 kbit/s — voz"
+  },
+  "128 kbit/s — normal": {
+    "en_GB": "128 kbit/s — normal",
+    "fr_FR": "128 kbit/s — normal",
+    "es_ES": "128 kbit/s — normal",
+    "de_DE": "128 kbit/s — normal",
+    "it_IT": "128 kbit/s — normale",
+    "nl_NL": "128 kbit/s — normaal",
+    "pl_PL": "128 kbit/s — normalny",
+    "pt_PT": "128 kbit/s — normal"
+  },
+  "192 kbit/s — alta qualidade": {
+    "en_GB": "192 kbit/s — high quality",
+    "fr_FR": "192 kbit/s — haute qualité",
+    "es_ES": "192 kbit/s — alta calidad",
+    "de_DE": "192 kbit/s — hohe Qualität",
+    "it_IT": "192 kbit/s — alta qualità",
+    "nl_NL": "192 kbit/s — hoge kwaliteit",
+    "pl_PL": "192 kbit/s — wysoka jakość",
+    "pt_PT": "192 kbit/s — alta qualidade"
+  },
+  "320 kbit/s — máxima qualidade MP3": {
+    "en_GB": "320 kbit/s — best MP3 quality",
+    "fr_FR": "320 kbit/s — qualité MP3 maximale",
+    "es_ES": "320 kbit/s — máxima calidad MP3",
+    "de_DE": "320 kbit/s — beste MP3-Qualität",
+    "it_IT": "320 kbit/s — massima qualità MP3",
+    "nl_NL": "320 kbit/s — beste MP3-kwaliteit",
+    "pl_PL": "320 kbit/s — najlepsza jakość MP3",
+    "pt_PT": "320 kbit/s — máxima qualidade MP3"
+  },
+  "A gravação não começou.\n\n": {
+    "en_GB": "The recording did not start.\n\n",
+    "fr_FR": "L'enregistrement n'a pas démarré.\n\n",
+    "es_ES": "La grabación no empezó.\n\n",
+    "de_DE": "Die Aufnahme ist nicht gestartet.\n\n",
+    "it_IT": "La registrazione non è partita.\n\n",
+    "nl_NL": "De opname is niet gestart.\n\n",
+    "pl_PL": "Nagrywanie nie rozpoczęło się.\n\n",
+    "pt_PT": "A gravação não começou.\n\n"
+  },
+  "A gravação parou antes do tempo.\n\n": {
+    "en_GB": "The recording stopped early.\n\n",
+    "fr_FR": "L'enregistrement s'est arrêté trop tôt.\n\n",
+    "es_ES": "La grabación se detuvo antes de tiempo.\n\n",
+    "de_DE": "Die Aufnahme wurde vorzeitig beendet.\n\n",
+    "it_IT": "La registrazione si è fermata prima del tempo.\n\n",
+    "nl_NL": "De opname is te vroeg gestopt.\n\n",
+    "pl_PL": "Nagrywanie zatrzymało się przedwcześnie.\n\n",
+    "pt_PT": "A gravação parou antes do tempo.\n\n"
+  },
+  "AUTO · sinal/ruído %1 dB · %2 → %3 acima de %4 dB · agora %5%6": {
+    "en_GB": "AUTO · signal/noise %1 dB · %2 → %3 above %4 dB · now %5%6",
+    "fr_FR": "AUTO · signal/bruit %1 dB · %2 → %3 au-dessus de %4 dB · maintenant %5%6",
+    "es_ES": "AUTO · señal/ruido %1 dB · %2 → %3 por encima de %4 dB · ahora %5%6",
+    "de_DE": "AUTO · Signal/Rauschen %1 dB · %2 → %3 über %4 dB · jetzt %5%6",
+    "it_IT": "AUTO · segnale/rumore %1 dB · %2 → %3 sopra %4 dB · ora %5%6",
+    "nl_NL": "AUTO · signaal/ruis %1 dB · %2 → %3 boven %4 dB · nu %5%6",
+    "pl_PL": "AUTO · sygnał/szum %1 dB · %2 → %3 powyżej %4 dB · teraz %5%6",
+    "pt_PT": "AUTO · sinal/ruído %1 dB · %2 → %3 acima de %4 dB · agora %5%6"
+  },
+  "Abrir Definições desta função…": {
+    "en_GB": "Open settings for this function…",
+    "fr_FR": "Ouvrir les paramètres de cette fonction…",
+    "es_ES": "Abrir ajustes de esta función…",
+    "de_DE": "Einstellungen dieser Funktion öffnen…",
+    "it_IT": "Apri impostazioni di questa funzione…",
+    "nl_NL": "Instellingen van deze functie openen…",
+    "pl_PL": "Otwórz ustawienia tej funkcji…",
+    "pt_PT": "Abrir Definições desta função…"
+  },
+  "Abrir definições": {
+    "en_GB": "Open settings",
+    "fr_FR": "Ouvrir les paramètres",
+    "es_ES": "Abrir ajustes",
+    "de_DE": "Einstellungen öffnen",
+    "it_IT": "Apri impostazioni",
+    "nl_NL": "Instellingen openen",
+    "pl_PL": "Otwórz ustawienia",
+    "pt_PT": "Abrir definições"
+  },
+  "Abrir pasta das definições": {
+    "en_GB": "Open settings folder",
+    "fr_FR": "Ouvrir le dossier des paramètres",
+    "es_ES": "Abrir carpeta de ajustes",
+    "de_DE": "Einstellungsordner öffnen",
+    "it_IT": "Apri cartella impostazioni",
+    "nl_NL": "Map met instellingen openen",
+    "pl_PL": "Otwórz folder ustawień",
+    "pt_PT": "Abrir pasta das definições"
+  },
+  "Abrir pasta das gravações": {
+    "en_GB": "Open recordings folder",
+    "fr_FR": "Ouvrir le dossier des enregistrements",
+    "es_ES": "Abrir carpeta de grabaciones",
+    "de_DE": "Aufnahmeordner öffnen",
+    "it_IT": "Apri cartella registrazioni",
+    "nl_NL": "Map met opnames openen",
+    "pl_PL": "Otwórz folder nagrań",
+    "pt_PT": "Abrir pasta das gravações"
+  },
+  "Agudos (dB)": {
+    "en_GB": "Treble (dB)",
+    "fr_FR": "Aigus (dB)",
+    "es_ES": "Agudos (dB)",
+    "de_DE": "Höhen (dB)",
+    "it_IT": "Acuti (dB)",
+    "nl_NL": "Hoog (dB)",
+    "pl_PL": "Soprany (dB)",
+    "pt_PT": "Agudos (dB)"
+  },
+  "Agudos desde (Hz)": {
+    "en_GB": "Treble from (Hz)",
+    "fr_FR": "Aigus à partir de (Hz)",
+    "es_ES": "Agudos desde (Hz)",
+    "de_DE": "Höhen ab (Hz)",
+    "it_IT": "Acuti da (Hz)",
+    "nl_NL": "Hoog vanaf (Hz)",
+    "pl_PL": "Soprany od (Hz)",
+    "pt_PT": "Agudos desde (Hz)"
+  },
+  "Altura dos monitores (px)": {
+    "en_GB": "Monitor height (px)",
+    "fr_FR": "Hauteur des moniteurs (px)",
+    "es_ES": "Altura de los monitores (px)",
+    "de_DE": "Monitorhöhe (px)",
+    "it_IT": "Altezza monitor (px)",
+    "nl_NL": "Hoogte monitoren (px)",
+    "pl_PL": "Wysokość monitorów (px)",
+    "pt_PT": "Altura dos monitores (px)"
+  },
+  "Alumínio escovado": {
+    "en_GB": "Brushed aluminium",
+    "fr_FR": "Aluminium brossé",
+    "es_ES": "Aluminio cepillado",
+    "de_DE": "Gebürstetes Aluminium",
+    "it_IT": "Alluminio spazzolato",
+    "nl_NL": "Geborsteld aluminium",
+    "pl_PL": "Szczotkowane aluminium",
+    "pt_PT": "Alumínio escovado"
+  },
+  "Arrastar para redimensionar a janela.": {
+    "en_GB": "Drag to resize the window.",
+    "fr_FR": "Faire glisser pour redimensionner la fenêtre.",
+    "es_ES": "Arrastrar para cambiar el tamaño de la ventana.",
+    "de_DE": "Ziehen, um die Fenstergröße zu ändern.",
+    "it_IT": "Trascina per ridimensionare la finestra.",
+    "nl_NL": "Sleep om het venster te vergroten of verkleinen.",
+    "pl_PL": "Przeciągnij, aby zmienić rozmiar okna.",
+    "pt_PT": "Arrastar para redimensionar a janela."
+  },
+  "As alterações ainda não foram guardadas num perfil.": {
+    "en_GB": "The changes have not been saved to a profile yet.",
+    "fr_FR": "Les modifications n'ont pas encore été enregistrées dans un profil.",
+    "es_ES": "Los cambios aún no se han guardado en un perfil.",
+    "de_DE": "Die Änderungen wurden noch nicht in einem Profil gespeichert.",
+    "it_IT": "Le modifiche non sono ancora state salvate in un profilo.",
+    "nl_NL": "De wijzigingen zijn nog niet in een profiel opgeslagen.",
+    "pl_PL": "Zmiany nie zostały jeszcze zapisane w profilu.",
+    "pt_PT": "As alterações ainda não foram guardadas num perfil."
+  },
+  "As definições (entrada, saída e todas as opções) são guardadas sozinhas ao fechar, em:": {
+    "en_GB": "Settings (input, output and all options) are saved automatically on exit, in:",
+    "fr_FR": "Les paramètres (entrée, sortie et toutes les options) sont enregistrés automatiquement à la fermeture, dans :",
+    "es_ES": "Los ajustes (entrada, salida y todas las opciones) se guardan solos al cerrar, en:",
+    "de_DE": "Die Einstellungen (Eingang, Ausgang und alle Optionen) werden beim Schließen automatisch gespeichert in:",
+    "it_IT": "Le impostazioni (ingresso, uscita e tutte le opzioni) vengono salvate da sole alla chiusura, in:",
+    "nl_NL": "Instellingen (ingang, uitgang en alle opties) worden bij het sluiten automatisch opgeslagen in:",
+    "pl_PL": "Ustawienia (wejście, wyjście i wszystkie opcje) zapisują się same przy zamknięciu, w:",
+    "pt_PT": "As definições (entrada, saída e todas as opções) são guardadas sozinhas ao fechar, em:"
+  },
+  "Os perfis ficam na subpasta Perfis. Novas versões usam a mesma pasta.": {
+    "en_GB": "Profiles are kept in the Perfis subfolder. New versions use the same folder.",
+    "fr_FR": "Les profils sont dans le sous-dossier Perfis. Les nouvelles versions utilisent le même dossier.",
+    "es_ES": "Los perfiles están en la subcarpeta Perfis. Las versiones nuevas usan la misma carpeta.",
+    "de_DE": "Profile liegen im Unterordner Perfis. Neue Versionen verwenden denselben Ordner.",
+    "it_IT": "I profili sono nella sottocartella Perfis. Le nuove versioni usano la stessa cartella.",
+    "nl_NL": "Profielen staan in de submap Perfis. Nieuwe versies gebruiken dezelfde map.",
+    "pl_PL": "Profile są w podfolderze Perfis. Nowe wersje używają tego samego folderu.",
+    "pt_PT": "Os perfis ficam na subpasta Perfis. Novas versões usam a mesma pasta."
+  },
+  "Automática": {
+    "en_GB": "Automatic",
+    "fr_FR": "Automatique",
+    "es_ES": "Automática",
+    "de_DE": "Automatisch",
+    "it_IT": "Automatica",
+    "nl_NL": "Automatisch",
+    "pl_PL": "Automatyczna",
+    "pt_PT": "Automática"
+  },
+  "Avançado": {
+    "en_GB": "Advanced",
+    "fr_FR": "Avancé",
+    "es_ES": "Avanzado",
+    "de_DE": "Erweitert",
+    "it_IT": "Avanzate",
+    "nl_NL": "Geavanceerd",
+    "pl_PL": "Zaawansowane",
+    "pt_PT": "Avançado"
+  },
+  "Aviso de latência (ms)": {
+    "en_GB": "Latency warning (ms)",
+    "fr_FR": "Alerte de latence (ms)",
+    "es_ES": "Aviso de latencia (ms)",
+    "de_DE": "Latenzwarnung (ms)",
+    "it_IT": "Avviso di latenza (ms)",
+    "nl_NL": "Latentiewaarschuwing (ms)",
+    "pl_PL": "Ostrzeżenie o opóźnieniu (ms)",
+    "pt_PT": "Aviso de latência (ms)"
+  },
+  "Barras de frequência": {
+    "en_GB": "Frequency bars",
+    "fr_FR": "Barres de fréquence",
+    "es_ES": "Barras de frecuencia",
+    "de_DE": "Frequenzbalken",
+    "it_IT": "Barre di frequenza",
+    "nl_NL": "Frequentiebalken",
+    "pl_PL": "Paski częstotliwości",
+    "pt_PT": "Barras de frequência"
+  },
+  "Bom compromisso entre limpeza e naturalidade.": {
+    "en_GB": "Good balance between cleaning and natural sound.",
+    "fr_FR": "Bon compromis entre nettoyage et naturel.",
+    "es_ES": "Buen equilibrio entre limpieza y naturalidad.",
+    "de_DE": "Guter Kompromiss zwischen Reinigung und Natürlichkeit.",
+    "it_IT": "Buon compromesso tra pulizia e naturalezza.",
+    "nl_NL": "Goed evenwicht tussen opschonen en natuurlijkheid.",
+    "pl_PL": "Dobry kompromis między czyszczeniem a naturalnością.",
+    "pt_PT": "Bom compromisso entre limpeza e naturalidade."
+  },
+  "Botão direito no espetro ou nas barras para pôr um notch nessa frequência. 0 Hz = notch desligado.": {
+    "en_GB": "Right-click the spectrum or the bars to place a notch at that frequency. 0 Hz = notch off.",
+    "fr_FR": "Clic droit sur le spectre ou les barres pour placer un notch à cette fréquence. 0 Hz = notch désactivé.",
+    "es_ES": "Clic derecho en el espectro o en las barras para poner un notch en esa frecuencia. 0 Hz = notch desactivado.",
+    "de_DE": "Rechtsklick auf Spektrum oder Balken setzt einen Notch auf diese Frequenz. 0 Hz = Notch aus.",
+    "it_IT": "Clic destro sullo spettro o sulle barre per mettere un notch a quella frequenza. 0 Hz = notch spento.",
+    "nl_NL": "Rechtsklik op het spectrum of de balken om daar een notch te plaatsen. 0 Hz = notch uit.",
+    "pl_PL": "Kliknij prawym na widmie lub paskach, aby ustawić notch na tej częstotliwości. 0 Hz = notch wyłączony.",
+    "pt_PT": "Botão direito no espetro ou nas barras para pôr um notch nessa frequência. 0 Hz = notch desligado."
+  },
+  "Básico": {
+    "en_GB": "Basic",
+    "fr_FR": "Base",
+    "es_ES": "Básico",
+    "de_DE": "Grundlegend",
+    "it_IT": "Base",
+    "nl_NL": "Basis",
+    "pl_PL": "Podstawowe",
+    "pt_PT": "Básico"
+  },
+  "Canais": {
+    "en_GB": "Channels",
+    "fr_FR": "Canaux",
+    "es_ES": "Canales",
+    "de_DE": "Kanäle",
+    "it_IT": "Canali",
+    "nl_NL": "Kanalen",
+    "pl_PL": "Kanały",
+    "pt_PT": "Canais"
+  },
+  "Canal": {
+    "en_GB": "Channel",
+    "fr_FR": "Canal",
+    "es_ES": "Canal",
+    "de_DE": "Kanal",
+    "it_IT": "Canale",
+    "nl_NL": "Kanaal",
+    "pl_PL": "Kanał",
+    "pt_PT": "Canal"
+  },
+  "Carbono cinzento": {
+    "en_GB": "Grey carbon",
+    "fr_FR": "Carbone gris",
+    "es_ES": "Carbono gris",
+    "de_DE": "Graues Carbon",
+    "it_IT": "Carbonio grigio",
+    "nl_NL": "Grijs carbon",
+    "pl_PL": "Szary karbon",
+    "pt_PT": "Carbono cinzento"
+  },
+  "Carga do DSP agora: %1% (média de %2 s). Gráfico dos últimos 5 minutos; em cima, a média de cada filtro.": {
+    "en_GB": "DSP load now: %1% (average over %2 s). Graph of the last 5 minutes; the average of each filter is shown above.",
+    "fr_FR": "Charge DSP actuelle : %1 % (moyenne sur %2 s). Graphique des 5 dernières minutes ; la moyenne de chaque filtre est en haut.",
+    "es_ES": "Carga del DSP ahora: %1% (media de %2 s). Gráfico de los últimos 5 minutos; arriba, la media de cada filtro.",
+    "de_DE": "DSP-Last jetzt: %1 % (Mittel über %2 s). Diagramm der letzten 5 Minuten; oben der Mittelwert jedes Filters.",
+    "it_IT": "Carico DSP ora: %1% (media di %2 s). Grafico degli ultimi 5 minuti; in alto la media di ogni filtro.",
+    "nl_NL": "DSP-belasting nu: %1% (gemiddelde over %2 s). Grafiek van de laatste 5 minuten; bovenaan het gemiddelde per filter.",
+    "pl_PL": "Obciążenie DSP teraz: %1% (średnia z %2 s). Wykres z ostatnich 5 minut; u góry średnia każdego filtra.",
+    "pt_PT": "Carga do DSP agora: %1% (média de %2 s). Gráfico dos últimos 5 minutos; em cima, a média de cada filtro."
+  },
+  "Carga do DSP: começa a ser registada quando o áudio está a correr.": {
+    "en_GB": "DSP load: recording starts when audio is running.",
+    "fr_FR": "Charge DSP : l'enregistrement commence quand l'audio tourne.",
+    "es_ES": "Carga del DSP: empieza a registrarse cuando el audio está en marcha.",
+    "de_DE": "DSP-Last: wird aufgezeichnet, sobald Audio läuft.",
+    "it_IT": "Carico DSP: viene registrato quando l'audio è in funzione.",
+    "nl_NL": "DSP-belasting: wordt bijgehouden zodra de audio loopt.",
+    "pl_PL": "Obciążenie DSP: zapisywane, gdy działa dźwięk.",
+    "pt_PT": "Carga do DSP: começa a ser registada quando o áudio está a correr."
+  },
+  "Carregar imagem de fundo…": {
+    "en_GB": "Load background image…",
+    "fr_FR": "Charger une image de fond…",
+    "es_ES": "Cargar imagen de fondo…",
+    "de_DE": "Hintergrundbild laden…",
+    "it_IT": "Carica immagine di sfondo…",
+    "nl_NL": "Achtergrondafbeelding laden…",
+    "pl_PL": "Wczytaj obraz tła…",
+    "pt_PT": "Carregar imagem de fundo…"
+  },
+  "Clássica SDR": {
+    "en_GB": "Classic SDR",
+    "fr_FR": "SDR classique",
+    "es_ES": "SDR clásica",
+    "de_DE": "Klassisch SDR",
+    "it_IT": "SDR classica",
+    "nl_NL": "Klassiek SDR",
+    "pl_PL": "Klasyczna SDR",
+    "pt_PT": "Clássica SDR"
+  },
+  "Compensar atraso entre IN e OUT": {
+    "en_GB": "Compensate delay between IN and OUT",
+    "fr_FR": "Compenser le retard entre IN et OUT",
+    "es_ES": "Compensar retardo entre IN y OUT",
+    "de_DE": "Verzögerung zwischen IN und OUT ausgleichen",
+    "it_IT": "Compensa ritardo tra IN e OUT",
+    "nl_NL": "Vertraging tussen IN en OUT compenseren",
+    "pl_PL": "Kompensuj opóźnienie między IN i OUT",
+    "pt_PT": "Compensar atraso entre IN e OUT"
+  },
+  "Cor do tema": {
+    "en_GB": "Theme colour",
+    "fr_FR": "Couleur du thème",
+    "es_ES": "Color del tema",
+    "de_DE": "Designfarbe",
+    "it_IT": "Colore del tema",
+    "nl_NL": "Themakleur",
+    "pl_PL": "Kolor motywu",
+    "pt_PT": "Cor do tema"
+  },
+  "Cores automáticas": {
+    "en_GB": "Automatic colours",
+    "fr_FR": "Couleurs automatiques",
+    "es_ES": "Colores automáticos",
+    "de_DE": "Automatische Farben",
+    "it_IT": "Colori automatici",
+    "nl_NL": "Automatische kleuren",
+    "pl_PL": "Kolory automatyczne",
+    "pt_PT": "Cores automáticas"
+  },
+  "Correção": {
+    "en_GB": "Correction",
+    "fr_FR": "Correction",
+    "es_ES": "Corrección",
+    "de_DE": "Korrektur",
+    "it_IT": "Correzione",
+    "nl_NL": "Correctie",
+    "pl_PL": "Korekcja",
+    "pt_PT": "Correção"
+  },
+  "Corte inferior (Hz)": {
+    "en_GB": "Low cut (Hz)",
+    "fr_FR": "Coupure basse (Hz)",
+    "es_ES": "Corte inferior (Hz)",
+    "de_DE": "Untere Grenze (Hz)",
+    "it_IT": "Taglio basso (Hz)",
+    "nl_NL": "Laag afsnijden (Hz)",
+    "pl_PL": "Odcięcie dolne (Hz)",
+    "pt_PT": "Corte inferior (Hz)"
+  },
+  "Corte superior (Hz)": {
+    "en_GB": "High cut (Hz)",
+    "fr_FR": "Coupure haute (Hz)",
+    "es_ES": "Corte superior (Hz)",
+    "de_DE": "Obere Grenze (Hz)",
+    "it_IT": "Taglio alto (Hz)",
+    "nl_NL": "Hoog afsnijden (Hz)",
+    "pl_PL": "Odcięcie górne (Hz)",
+    "pt_PT": "Corte superior (Hz)"
+  },
+  "Definições desta visualização…": {
+    "en_GB": "Settings for this display…",
+    "fr_FR": "Paramètres de cet affichage…",
+    "es_ES": "Ajustes de esta visualización…",
+    "de_DE": "Einstellungen dieser Anzeige…",
+    "it_IT": "Impostazioni di questa visualizzazione…",
+    "nl_NL": "Instellingen van deze weergave…",
+    "pl_PL": "Ustawienia tego widoku…",
+    "pt_PT": "Definições desta visualização…"
+  },
+  "Deslocamento manual (Hz)": {
+    "en_GB": "Manual shift (Hz)",
+    "fr_FR": "Décalage manuel (Hz)",
+    "es_ES": "Desplazamiento manual (Hz)",
+    "de_DE": "Manuelle Verschiebung (Hz)",
+    "it_IT": "Spostamento manuale (Hz)",
+    "nl_NL": "Handmatige verschuiving (Hz)",
+    "pl_PL": "Przesunięcie ręczne (Hz)",
+    "pt_PT": "Deslocamento manual (Hz)"
+  },
+  "Duração máxima": {
+    "en_GB": "Maximum duration",
+    "fr_FR": "Durée maximale",
+    "es_ES": "Duración máxima",
+    "de_DE": "Maximale Dauer",
+    "it_IT": "Durata massima",
+    "nl_NL": "Maximale duur",
+    "pl_PL": "Maksymalny czas",
+    "pt_PT": "Duração máxima"
+  },
+  "Duração personalizada (min)": {
+    "en_GB": "Custom duration (min)",
+    "fr_FR": "Durée personnalisée (min)",
+    "es_ES": "Duración personalizada (min)",
+    "de_DE": "Eigene Dauer (min)",
+    "it_IT": "Durata personalizzata (min)",
+    "nl_NL": "Eigen duur (min)",
+    "pl_PL": "Własny czas (min)",
+    "pt_PT": "Duração personalizada (min)"
+  },
+  "Efeito (%)": {
+    "en_GB": "Effect (%)",
+    "fr_FR": "Effet (%)",
+    "es_ES": "Efecto (%)",
+    "de_DE": "Wirkung (%)",
+    "it_IT": "Effetto (%)",
+    "nl_NL": "Effect (%)",
+    "pl_PL": "Efekt (%)",
+    "pt_PT": "Efeito (%)"
+  },
+  "Equilibrado": {
+    "en_GB": "Balanced",
+    "fr_FR": "Équilibré",
+    "es_ES": "Equilibrado",
+    "de_DE": "Ausgewogen",
+    "it_IT": "Equilibrato",
+    "nl_NL": "Gebalanceerd",
+    "pl_PL": "Zrównoważony",
+    "pt_PT": "Equilibrado"
+  },
+  "Erro ao codificar ou escrever a gravação.": {
+    "en_GB": "Error encoding or writing the recording.",
+    "fr_FR": "Erreur d'encodage ou d'écriture de l'enregistrement.",
+    "es_ES": "Error al codificar o escribir la grabación.",
+    "de_DE": "Fehler beim Kodieren oder Schreiben der Aufnahme.",
+    "it_IT": "Errore di codifica o scrittura della registrazione.",
+    "nl_NL": "Fout bij coderen of wegschrijven van de opname.",
+    "pl_PL": "Błąd kodowania lub zapisu nagrania.",
+    "pt_PT": "Erro ao codificar ou escrever a gravação."
+  },
+  "Escala de cinzentos": {
+    "en_GB": "Greyscale",
+    "fr_FR": "Niveaux de gris",
+    "es_ES": "Escala de grises",
+    "de_DE": "Graustufen",
+    "it_IT": "Scala di grigi",
+    "nl_NL": "Grijswaarden",
+    "pl_PL": "Skala szarości",
+    "pt_PT": "Escala de cinzentos"
+  },
+  "Espaço aproximado por hora: %1 MB no total (%2 ficheiro(s)).": {
+    "en_GB": "Approximate space per hour: %1 MB in total (%2 file(s)).",
+    "fr_FR": "Espace approximatif par heure : %1 Mo au total (%2 fichier(s)).",
+    "es_ES": "Espacio aproximado por hora: %1 MB en total (%2 archivo(s)).",
+    "de_DE": "Ungefährer Platz pro Stunde: %1 MB insgesamt (%2 Datei(en)).",
+    "it_IT": "Spazio approssimativo per ora: %1 MB in totale (%2 file).",
+    "nl_NL": "Geschatte ruimte per uur: %1 MB totaal (%2 bestand(en)).",
+    "pl_PL": "Przybliżone miejsce na godzinę: %1 MB łącznie (%2 plik(i)).",
+    "pt_PT": "Espaço aproximado por hora: %1 MB no total (%2 ficheiro(s))."
+  },
+  "Espaço livre no disco abaixo da reserva configurada.": {
+    "en_GB": "Free disk space is below the configured reserve.",
+    "fr_FR": "Espace disque libre inférieur à la réserve configurée.",
+    "es_ES": "Espacio libre en disco por debajo de la reserva configurada.",
+    "de_DE": "Freier Speicher unter der eingestellten Reserve.",
+    "it_IT": "Spazio libero su disco sotto la riserva impostata.",
+    "nl_NL": "Vrije schijfruimte onder de ingestelde reserve.",
+    "pl_PL": "Wolne miejsce na dysku poniżej ustawionej rezerwy.",
+    "pt_PT": "Espaço livre no disco abaixo da reserva configurada."
+  },
+  "Estéreo": {
+    "en_GB": "Stereo",
+    "fr_FR": "Stéréo",
+    "es_ES": "Estéreo",
+    "de_DE": "Stereo",
+    "it_IT": "Stereo",
+    "nl_NL": "Stereo",
+    "pl_PL": "Stereo",
+    "pt_PT": "Estéreo"
+  },
+  "Estéreo: IN à esquerda / OUT à direita": {
+    "en_GB": "Stereo: IN left / OUT right",
+    "fr_FR": "Stéréo : IN à gauche / OUT à droite",
+    "es_ES": "Estéreo: IN a la izquierda / OUT a la derecha",
+    "de_DE": "Stereo: IN links / OUT rechts",
+    "it_IT": "Stereo: IN a sinistra / OUT a destra",
+    "nl_NL": "Stereo: IN links / OUT rechts",
+    "pl_PL": "Stereo: IN lewy / OUT prawy",
+    "pt_PT": "Estéreo: IN à esquerda / OUT à direita"
+  },
+  "FFT e Panadapter AF — espectro": {
+    "en_GB": "FFT and AF Panadapter — spectrum",
+    "fr_FR": "FFT et panadapter AF — spectre",
+    "es_ES": "FFT y panadapter AF — espectro",
+    "de_DE": "FFT und AF-Panadapter — Spektrum",
+    "it_IT": "FFT e panadapter AF — spettro",
+    "nl_NL": "FFT en AF-panadapter — spectrum",
+    "pl_PL": "FFT i panadapter AF — widmo",
+    "pt_PT": "FFT e Panadapter AF — espectro"
+  },
+  "FLAC — comprimido sem perdas": {
+    "en_GB": "FLAC — lossless compressed",
+    "fr_FR": "FLAC — compressé sans perte",
+    "es_ES": "FLAC — comprimido sin pérdidas",
+    "de_DE": "FLAC — verlustfrei komprimiert",
+    "it_IT": "FLAC — compresso senza perdite",
+    "nl_NL": "FLAC — verliesvrij gecomprimeerd",
+    "pl_PL": "FLAC — kompresja bezstratna",
+    "pt_PT": "FLAC — comprimido sem perdas"
+  },
+  "Fechar sem guardar perfil": {
+    "en_GB": "Close without saving profile",
+    "fr_FR": "Fermer sans enregistrer le profil",
+    "es_ES": "Cerrar sin guardar perfil",
+    "de_DE": "Schließen ohne Profil zu speichern",
+    "it_IT": "Chiudi senza salvare il profilo",
+    "nl_NL": "Sluiten zonder profiel op te slaan",
+    "pl_PL": "Zamknij bez zapisu profilu",
+    "pt_PT": "Fechar sem guardar perfil"
+  },
+  "Ficheiros de áudio": {
+    "en_GB": "Audio files",
+    "fr_FR": "Fichiers audio",
+    "es_ES": "Archivos de audio",
+    "de_DE": "Audiodateien",
+    "it_IT": "File audio",
+    "nl_NL": "Audiobestanden",
+    "pl_PL": "Pliki audio",
+    "pt_PT": "Ficheiros de áudio"
+  },
+  "Filtros NR e AUTO": {
+    "en_GB": "NR filters and AUTO",
+    "fr_FR": "Filtres NR et AUTO",
+    "es_ES": "Filtros NR y AUTO",
+    "de_DE": "NR-Filter und AUTO",
+    "it_IT": "Filtri NR e AUTO",
+    "nl_NL": "NR-filters en AUTO",
+    "pl_PL": "Filtry NR i AUTO",
+    "pt_PT": "Filtros NR e AUTO"
+  },
+  "Finalizar os ficheiros WAV; não para a receção.": {
+    "en_GB": "Finish the recording files; reception keeps running.",
+    "fr_FR": "Finaliser les fichiers ; la réception continue.",
+    "es_ES": "Finalizar los archivos; la recepción continúa.",
+    "de_DE": "Dateien abschließen; der Empfang läuft weiter.",
+    "it_IT": "Chiude i file; la ricezione continua.",
+    "nl_NL": "Bestanden afsluiten; de ontvangst loopt door.",
+    "pl_PL": "Zamknij pliki; odbiór trwa dalej.",
+    "pt_PT": "Finalizar os ficheiros WAV; não para a receção."
+  },
+  "Formato": {
+    "en_GB": "Format",
+    "fr_FR": "Format",
+    "es_ES": "Formato",
+    "de_DE": "Format",
+    "it_IT": "Formato",
+    "nl_NL": "Formaat",
+    "pl_PL": "Format",
+    "pt_PT": "Formato"
+  },
+  "Fundos e bordas": {
+    "en_GB": "Backgrounds and borders",
+    "fr_FR": "Fonds et bordures",
+    "es_ES": "Fondos y bordes",
+    "de_DE": "Hintergründe und Ränder",
+    "it_IT": "Sfondi e bordi",
+    "nl_NL": "Achtergronden en randen",
+    "pl_PL": "Tła i obramowania",
+    "pt_PT": "Fundos e bordas"
+  },
+  "Ganho fixo (dB)": {
+    "en_GB": "Fixed gain (dB)",
+    "fr_FR": "Gain fixe (dB)",
+    "es_ES": "Ganancia fija (dB)",
+    "de_DE": "Feste Verstärkung (dB)",
+    "it_IT": "Guadagno fisso (dB)",
+    "nl_NL": "Vaste versterking (dB)",
+    "pl_PL": "Stałe wzmocnienie (dB)",
+    "pt_PT": "Ganho fixo (dB)"
+  },
+  "Ganho manual (dB). Roda: 1 dB; teclado ou arrastar.": {
+    "en_GB": "Manual gain (dB). Wheel: 1 dB; keyboard or drag.",
+    "fr_FR": "Gain manuel (dB). Molette : 1 dB ; clavier ou glisser.",
+    "es_ES": "Ganancia manual (dB). Rueda: 1 dB; teclado o arrastrar.",
+    "de_DE": "Manuelle Verstärkung (dB). Mausrad: 1 dB; Tastatur oder Ziehen.",
+    "it_IT": "Guadagno manuale (dB). Rotella: 1 dB; tastiera o trascinamento.",
+    "nl_NL": "Handmatige versterking (dB). Wieltje: 1 dB; toetsenbord of slepen.",
+    "pl_PL": "Wzmocnienie ręczne (dB). Kółko: 1 dB; klawiatura lub przeciąganie.",
+    "pt_PT": "Ganho manual (dB). Roda: 1 dB; teclado ou arrastar."
+  },
+  "Ganho máximo (dB)": {
+    "en_GB": "Maximum gain (dB)",
+    "fr_FR": "Gain maximal (dB)",
+    "es_ES": "Ganancia máxima (dB)",
+    "de_DE": "Maximale Verstärkung (dB)",
+    "it_IT": "Guadagno massimo (dB)",
+    "nl_NL": "Maximale versterking (dB)",
+    "pl_PL": "Maksymalne wzmocnienie (dB)",
+    "pt_PT": "Ganho máximo (dB)"
+  },
+  "Gelo": {
+    "en_GB": "Ice",
+    "fr_FR": "Glace",
+    "es_ES": "Hielo",
+    "de_DE": "Eis",
+    "it_IT": "Ghiaccio",
+    "nl_NL": "IJs",
+    "pl_PL": "Lód",
+    "pt_PT": "Gelo"
+  },
+  "Grande (moderno)": {
+    "en_GB": "Large (modern)",
+    "fr_FR": "Grand (moderne)",
+    "es_ES": "Grande (moderno)",
+    "de_DE": "Groß (modern)",
+    "it_IT": "Grande (moderno)",
+    "nl_NL": "Groot (modern)",
+    "pl_PL": "Duży (nowoczesny)",
+    "pt_PT": "Grande (moderno)"
+  },
+  "Granito negro": {
+    "en_GB": "Black granite",
+    "fr_FR": "Granit noir",
+    "es_ES": "Granito negro",
+    "de_DE": "Schwarzer Granit",
+    "it_IT": "Granito nero",
+    "nl_NL": "Zwart graniet",
+    "pl_PL": "Czarny granit",
+    "pt_PT": "Granito negro"
+  },
+  "Gravar": {
+    "en_GB": "Record",
+    "fr_FR": "Enregistrer",
+    "es_ES": "Grabar",
+    "de_DE": "Aufnehmen",
+    "it_IT": "Registra",
+    "nl_NL": "Opnemen",
+    "pl_PL": "Nagrywaj",
+    "pt_PT": "Gravar"
+  },
+  "Gravação": {
+    "en_GB": "Recording",
+    "fr_FR": "Enregistrement",
+    "es_ES": "Grabación",
+    "de_DE": "Aufnahme",
+    "it_IT": "Registrazione",
+    "nl_NL": "Opname",
+    "pl_PL": "Nagrywanie",
+    "pt_PT": "Gravação"
+  },
+  "Gravação cancelada.": {
+    "en_GB": "Recording cancelled.",
+    "fr_FR": "Enregistrement annulé.",
+    "es_ES": "Grabación cancelada.",
+    "de_DE": "Aufnahme abgebrochen.",
+    "it_IT": "Registrazione annullata.",
+    "nl_NL": "Opname geannuleerd.",
+    "pl_PL": "Nagrywanie anulowane.",
+    "pt_PT": "Gravação cancelada."
+  },
+  "Gravação finalizada no limite WAV de 4 GiB.": {
+    "en_GB": "Recording finished at the 4 GiB WAV limit.",
+    "fr_FR": "Enregistrement terminé à la limite WAV de 4 Gio.",
+    "es_ES": "Grabación finalizada en el límite WAV de 4 GiB.",
+    "de_DE": "Aufnahme an der WAV-Grenze von 4 GiB beendet.",
+    "it_IT": "Registrazione terminata al limite WAV di 4 GiB.",
+    "nl_NL": "Opname beëindigd op de WAV-grens van 4 GiB.",
+    "pl_PL": "Nagrywanie zakończone na limicie WAV 4 GiB.",
+    "pt_PT": "Gravação finalizada no limite WAV de 4 GiB."
+  },
+  "Gravação finalizada: duração máxima atingida.": {
+    "en_GB": "Recording finished: maximum duration reached.",
+    "fr_FR": "Enregistrement terminé : durée maximale atteinte.",
+    "es_ES": "Grabación finalizada: duración máxima alcanzada.",
+    "de_DE": "Aufnahme beendet: maximale Dauer erreicht.",
+    "it_IT": "Registrazione terminata: durata massima raggiunta.",
+    "nl_NL": "Opname beëindigd: maximale duur bereikt.",
+    "pl_PL": "Nagrywanie zakończone: osiągnięto maksymalny czas.",
+    "pt_PT": "Gravação finalizada: duração máxima atingida."
+  },
+  "Gravação finalizada: reserva mínima de espaço em disco.": {
+    "en_GB": "Recording finished: minimum disk reserve reached.",
+    "fr_FR": "Enregistrement terminé : réserve disque minimale atteinte.",
+    "es_ES": "Grabación finalizada: reserva mínima de disco.",
+    "de_DE": "Aufnahme beendet: minimale Speicherreserve erreicht.",
+    "it_IT": "Registrazione terminata: riserva minima di disco.",
+    "nl_NL": "Opname beëindigd: minimale schijfreserve bereikt.",
+    "pl_PL": "Nagrywanie zakończone: minimalna rezerwa dysku.",
+    "pt_PT": "Gravação finalizada: reserva mínima de espaço em disco."
+  },
+  "Gravação interrompida: fila cheia; o disco/codificador não acompanhou o áudio.": {
+    "en_GB": "Recording interrupted: queue full; the disk/encoder could not keep up with the audio.",
+    "fr_FR": "Enregistrement interrompu : file pleine ; le disque/encodeur n'a pas suivi.",
+    "es_ES": "Grabación interrumpida: cola llena; el disco/codificador no siguió el audio.",
+    "de_DE": "Aufnahme unterbrochen: Warteschlange voll; Datenträger/Encoder kam nicht mit.",
+    "it_IT": "Registrazione interrotta: coda piena; disco/codificatore non ha tenuto il passo.",
+    "nl_NL": "Opname onderbroken: wachtrij vol; schijf/encoder kon het niet bijhouden.",
+    "pl_PL": "Nagrywanie przerwane: kolejka pełna; dysk/koder nie nadążył.",
+    "pt_PT": "Gravação interrompida: fila cheia; o disco/codificador não acompanhou o áudio."
+  },
+  "Gravação não iniciada. ": {
+    "en_GB": "Recording not started. ",
+    "fr_FR": "Enregistrement non démarré. ",
+    "es_ES": "Grabación no iniciada. ",
+    "de_DE": "Aufnahme nicht gestartet. ",
+    "it_IT": "Registrazione non avviata. ",
+    "nl_NL": "Opname niet gestart. ",
+    "pl_PL": "Nagrywanie nie rozpoczęte. ",
+    "pt_PT": "Gravação não iniciada. "
+  },
+  "Gravação preparada: começa ao carregar em Iniciar áudio.": {
+    "en_GB": "Recording armed: it starts when you click Start audio.",
+    "fr_FR": "Enregistrement armé : il démarre avec Démarrer l'audio.",
+    "es_ES": "Grabación preparada: empieza al pulsar Iniciar audio.",
+    "de_DE": "Aufnahme bereit: startet mit Audio starten.",
+    "it_IT": "Registrazione pronta: parte premendo Avvia audio.",
+    "nl_NL": "Opname klaar: start bij Audio starten.",
+    "pl_PL": "Nagrywanie przygotowane: zacznie się po Uruchom dźwięk.",
+    "pt_PT": "Gravação preparada: começa ao carregar em Iniciar áudio."
+  },
+  "Graves (dB)": {
+    "en_GB": "Bass (dB)",
+    "fr_FR": "Graves (dB)",
+    "es_ES": "Graves (dB)",
+    "de_DE": "Bässe (dB)",
+    "it_IT": "Bassi (dB)",
+    "nl_NL": "Laag (dB)",
+    "pl_PL": "Basy (dB)",
+    "pt_PT": "Graves (dB)"
+  },
+  "IN e OUT: dois ficheiros": {
+    "en_GB": "IN and OUT: two files",
+    "fr_FR": "IN et OUT : deux fichiers",
+    "es_ES": "IN y OUT: dos archivos",
+    "de_DE": "IN und OUT: zwei Dateien",
+    "it_IT": "IN e OUT: due file",
+    "nl_NL": "IN en OUT: twee bestanden",
+    "pl_PL": "IN i OUT: dwa pliki",
+    "pt_PT": "IN e OUT: dois ficheiros"
+  },
+  "Imagem de fundo inválida ou maior que 40 megapíxeis.": {
+    "en_GB": "Invalid background image or larger than 40 megapixels.",
+    "fr_FR": "Image de fond invalide ou supérieure à 40 mégapixels.",
+    "es_ES": "Imagen de fondo no válida o mayor de 40 megapíxeles.",
+    "de_DE": "Ungültiges Hintergrundbild oder größer als 40 Megapixel.",
+    "it_IT": "Immagine di sfondo non valida o oltre 40 megapixel.",
+    "nl_NL": "Ongeldige achtergrond of groter dan 40 megapixel.",
+    "pl_PL": "Nieprawidłowy obraz tła lub większy niż 40 megapikseli.",
+    "pt_PT": "Imagem de fundo inválida ou maior que 40 megapíxeis."
+  },
+  "Imagem personalizada": {
+    "en_GB": "Custom image",
+    "fr_FR": "Image personnalisée",
+    "es_ES": "Imagen personalizada",
+    "de_DE": "Eigenes Bild",
+    "it_IT": "Immagine personalizzata",
+    "nl_NL": "Eigen afbeelding",
+    "pl_PL": "Własny obraz",
+    "pt_PT": "Imagem personalizada"
+  },
+  "Iniciar gravação WAV. Escolher IN, OUT ou ambos nas Definições → Gravação.": {
+    "en_GB": "Start recording. Choose IN, OUT or both in Settings → Recording.",
+    "fr_FR": "Démarrer l'enregistrement. Choisir IN, OUT ou les deux dans Paramètres → Enregistrement.",
+    "es_ES": "Iniciar grabación. Elegir IN, OUT o ambos en Ajustes → Grabación.",
+    "de_DE": "Aufnahme starten. IN, OUT oder beides unter Einstellungen → Aufnahme wählen.",
+    "it_IT": "Avvia la registrazione. Scegli IN, OUT o entrambi in Impostazioni → Registrazione.",
+    "nl_NL": "Opname starten. Kies IN, OUT of beide in Instellingen → Opname.",
+    "pl_PL": "Rozpocznij nagrywanie. Wybierz IN, OUT lub oba w Ustawienia → Nagrywanie.",
+    "pt_PT": "Iniciar gravação WAV. Escolher IN, OUT ou ambos nas Definições → Gravação."
+  },
+  "Largura (Hz)": {
+    "en_GB": "Width (Hz)",
+    "fr_FR": "Largeur (Hz)",
+    "es_ES": "Ancho (Hz)",
+    "de_DE": "Breite (Hz)",
+    "it_IT": "Larghezza (Hz)",
+    "nl_NL": "Breedte (Hz)",
+    "pl_PL": "Szerokość (Hz)",
+    "pt_PT": "Largura (Hz)"
+  },
+  "Largura do corte (ms, 0 = automática)": {
+    "en_GB": "Cut width (ms, 0 = automatic)",
+    "fr_FR": "Largeur de coupure (ms, 0 = automatique)",
+    "es_ES": "Ancho del corte (ms, 0 = automático)",
+    "de_DE": "Schnittbreite (ms, 0 = automatisch)",
+    "it_IT": "Larghezza del taglio (ms, 0 = automatica)",
+    "nl_NL": "Snedebreedte (ms, 0 = automatisch)",
+    "pl_PL": "Szerokość cięcia (ms, 0 = automatyczna)",
+    "pt_PT": "Largura do corte (ms, 0 = automática)"
+  },
+  "Limiar Hang (%)": {
+    "en_GB": "Hang threshold (%)",
+    "fr_FR": "Seuil Hang (%)",
+    "es_ES": "Umbral Hang (%)",
+    "de_DE": "Hang-Schwelle (%)",
+    "it_IT": "Soglia Hang (%)",
+    "nl_NL": "Hang-drempel (%)",
+    "pl_PL": "Próg Hang (%)",
+    "pt_PT": "Limiar Hang (%)"
+  },
+  "Limiar do aviso de latência estimada. Não altera o áudio.": {
+    "en_GB": "Threshold for the estimated latency warning. Does not change the audio.",
+    "fr_FR": "Seuil de l'alerte de latence estimée. Ne modifie pas l'audio.",
+    "es_ES": "Umbral del aviso de latencia estimada. No cambia el audio.",
+    "de_DE": "Schwelle der Warnung für geschätzte Latenz. Ändert das Audio nicht.",
+    "it_IT": "Soglia dell'avviso di latenza stimata. Non cambia l'audio.",
+    "nl_NL": "Drempel voor de waarschuwing geschatte latentie. Verandert de audio niet.",
+    "pl_PL": "Próg ostrzeżenia o szacowanym opóźnieniu. Nie zmienia dźwięku.",
+    "pt_PT": "Limiar do aviso de latência estimada. Não altera o áudio."
+  },
+  "Limpar notches": {
+    "en_GB": "Clear notches",
+    "fr_FR": "Effacer les notches",
+    "es_ES": "Borrar notches",
+    "de_DE": "Notches löschen",
+    "it_IT": "Cancella notch",
+    "nl_NL": "Notches wissen",
+    "pl_PL": "Wyczyść notche",
+    "pt_PT": "Limpar notches"
+  },
+  "MP3 — tamanho reduzido": {
+    "en_GB": "MP3 — small size",
+    "fr_FR": "MP3 — taille réduite",
+    "es_ES": "MP3 — tamaño reducido",
+    "de_DE": "MP3 — geringe Größe",
+    "it_IT": "MP3 — dimensione ridotta",
+    "nl_NL": "MP3 — klein formaat",
+    "pl_PL": "MP3 — mały rozmiar",
+    "pt_PT": "MP3 — tamanho reduzido"
+  },
+  "Manter os máximos neste monitor. Desativar para reiniciar.": {
+    "en_GB": "Hold the peaks on this monitor. Turn off to reset.",
+    "fr_FR": "Conserver les crêtes sur ce moniteur. Désactiver pour réinitialiser.",
+    "es_ES": "Mantener los máximos en este monitor. Desactivar para reiniciar.",
+    "de_DE": "Spitzen auf diesem Monitor halten. Ausschalten zum Zurücksetzen.",
+    "it_IT": "Mantieni i picchi su questo monitor. Disattiva per azzerare.",
+    "nl_NL": "Pieken vasthouden op deze monitor. Uitzetten om te wissen.",
+    "pl_PL": "Trzymaj szczyty na tym monitorze. Wyłącz, aby wyzerować.",
+    "pt_PT": "Manter os máximos neste monitor. Desativar para reiniciar."
+  },
+  "Material do fundo": {
+    "en_GB": "Background material",
+    "fr_FR": "Matière du fond",
+    "es_ES": "Material del fondo",
+    "de_DE": "Hintergrundmaterial",
+    "it_IT": "Materiale dello sfondo",
+    "nl_NL": "Achtergrondmateriaal",
+    "pl_PL": "Materiał tła",
+    "pt_PT": "Material do fundo"
+  },
+  "Medição com AUTO ligado e o áudio a correr": {
+    "en_GB": "Measured while AUTO is on and audio is running",
+    "fr_FR": "Mesure avec AUTO actif et l'audio en marche",
+    "es_ES": "Medición con AUTO activado y el audio en marcha",
+    "de_DE": "Messung bei aktivem AUTO und laufendem Audio",
+    "it_IT": "Misura con AUTO attivo e audio in funzione",
+    "nl_NL": "Meting met AUTO aan en de audio actief",
+    "pl_PL": "Pomiar przy włączonym AUTO i działającym dźwięku",
+    "pt_PT": "Medição com AUTO ligado e o áudio a correr"
+  },
+  "Memória (s)": {
+    "en_GB": "Memory (s)",
+    "fr_FR": "Mémoire (s)",
+    "es_ES": "Memoria (s)",
+    "de_DE": "Gedächtnis (s)",
+    "it_IT": "Memoria (s)",
+    "nl_NL": "Geheugen (s)",
+    "pl_PL": "Pamięć (s)",
+    "pt_PT": "Memória (s)"
+  },
+  "Metálico": {
+    "en_GB": "Metallic",
+    "fr_FR": "Métallique",
+    "es_ES": "Metálico",
+    "de_DE": "Metallisch",
+    "it_IT": "Metallico",
+    "nl_NL": "Metallic",
+    "pl_PL": "Metaliczny",
+    "pt_PT": "Metálico"
+  },
+  "Modo AGC": {
+    "en_GB": "AGC mode",
+    "fr_FR": "Mode AGC",
+    "es_ES": "Modo AGC",
+    "de_DE": "AGC-Modus",
+    "it_IT": "Modalità AGC",
+    "nl_NL": "AGC-modus",
+    "pl_PL": "Tryb AGC",
+    "pt_PT": "Modo AGC"
+  },
+  "Monitores": {
+    "en_GB": "Monitors",
+    "fr_FR": "Moniteurs",
+    "es_ES": "Monitores",
+    "de_DE": "Monitore",
+    "it_IT": "Monitor",
+    "nl_NL": "Monitoren",
+    "pl_PL": "Monitory",
+    "pt_PT": "Monitores"
+  },
+  "Monitores e dimensoes": {
+    "en_GB": "Monitors and size",
+    "fr_FR": "Moniteurs et dimensions",
+    "es_ES": "Monitores y tamaño",
+    "de_DE": "Monitore und Größe",
+    "it_IT": "Monitor e dimensioni",
+    "nl_NL": "Monitoren en afmetingen",
+    "pl_PL": "Monitory i rozmiar",
+    "pt_PT": "Monitores e dimensoes"
+  },
+  "Mono (L+R)/2": {
+    "en_GB": "Mono (L+R)/2",
+    "fr_FR": "Mono (G+D)/2",
+    "es_ES": "Mono (I+D)/2",
+    "de_DE": "Mono (L+R)/2",
+    "it_IT": "Mono (S+D)/2",
+    "nl_NL": "Mono (L+R)/2",
+    "pl_PL": "Mono (L+P)/2",
+    "pt_PT": "Mono (L+R)/2"
+  },
+  "Mostrar controlos avançados (mudam pouco o som)": {
+    "en_GB": "Show advanced controls (small effect on the sound)",
+    "fr_FR": "Afficher les réglages avancés (peu d'effet sur le son)",
+    "es_ES": "Mostrar controles avanzados (cambian poco el sonido)",
+    "de_DE": "Erweiterte Regler anzeigen (wenig Einfluss auf den Klang)",
+    "it_IT": "Mostra i controlli avanzati (cambiano poco il suono)",
+    "nl_NL": "Geavanceerde regelaars tonen (weinig invloed op het geluid)",
+    "pl_PL": "Pokaż zaawansowane (mały wpływ na dźwięk)",
+    "pt_PT": "Mostrar controlos avançados (mudam pouco o som)"
+  },
+  "Mármore rosa": {
+    "en_GB": "Pink marble",
+    "fr_FR": "Marbre rose",
+    "es_ES": "Mármol rosa",
+    "de_DE": "Rosa Marmor",
+    "it_IT": "Marmo rosa",
+    "nl_NL": "Roze marmer",
+    "pl_PL": "Różowy marmur",
+    "pt_PT": "Mármore rosa"
+  },
+  "Máscara alinhada": {
+    "en_GB": "Aligned mask",
+    "fr_FR": "Masque aligné",
+    "es_ES": "Máscara alineada",
+    "de_DE": "Ausgerichtete Maske",
+    "it_IT": "Maschera allineata",
+    "nl_NL": "Uitgelijnd masker",
+    "pl_PL": "Wyrównana maska",
+    "pt_PT": "Máscara alinhada"
+  },
+  "Máxima limpeza para sinais ao nível do ruído.": {
+    "en_GB": "Maximum cleaning for signals at noise level.",
+    "fr_FR": "Nettoyage maximal pour les signaux au niveau du bruit.",
+    "es_ES": "Máxima limpieza para señales al nivel del ruido.",
+    "de_DE": "Maximale Reinigung für Signale auf Rauschniveau.",
+    "it_IT": "Massima pulizia per segnali al livello del rumore.",
+    "nl_NL": "Maximale opschoning voor signalen op ruisniveau.",
+    "pl_PL": "Maksymalne czyszczenie dla sygnałów na poziomie szumu.",
+    "pt_PT": "Máxima limpeza para sinais ao nível do ruído."
+  },
+  "NB adaptativo (impulsos repetitivos)": {
+    "en_GB": "Adaptive NB (repetitive clicks)",
+    "fr_FR": "NB adaptatif (impulsions répétitives)",
+    "es_ES": "NB adaptativo (impulsos repetitivos)",
+    "de_DE": "Adaptiver NB (wiederkehrende Impulse)",
+    "it_IT": "NB adattivo (impulsi ripetitivi)",
+    "nl_NL": "Adaptieve NB (herhalende tikken)",
+    "pl_PL": "Adaptacyjny NB (powtarzające się impulsy)",
+    "pt_PT": "NB adaptativo (impulsos repetitivos)"
+  },
+  "NR2+ · 2.ª passagem (%)": {
+    "en_GB": "NR2+ · 2nd pass (%)",
+    "fr_FR": "NR2+ · 2e passage (%)",
+    "es_ES": "NR2+ · 2.ª pasada (%)",
+    "de_DE": "NR2+ · 2. Durchgang (%)",
+    "it_IT": "NR2+ · 2° passaggio (%)",
+    "nl_NL": "NR2+ · 2e doorgang (%)",
+    "pl_PL": "NR2+ · 2. przejście (%)",
+    "pt_PT": "NR2+ · 2.ª passagem (%)"
+  },
+  "NR2+ · janela": {
+    "en_GB": "NR2+ · window",
+    "fr_FR": "NR2+ · fenêtre",
+    "es_ES": "NR2+ · ventana",
+    "de_DE": "NR2+ · Fenster",
+    "it_IT": "NR2+ · finestra",
+    "nl_NL": "NR2+ · venster",
+    "pl_PL": "NR2+ · okno",
+    "pt_PT": "NR2+ · janela"
+  },
+  "Natural": {
+    "en_GB": "Natural",
+    "fr_FR": "Naturel",
+    "es_ES": "Natural",
+    "de_DE": "Natürlich",
+    "it_IT": "Naturale",
+    "nl_NL": "Natuurlijk",
+    "pl_PL": "Naturalny",
+    "pt_PT": "Natural"
+  },
+  "Normalização rápida (ms)": {
+    "en_GB": "Fast normalisation (ms)",
+    "fr_FR": "Normalisation rapide (ms)",
+    "es_ES": "Normalización rápida (ms)",
+    "de_DE": "Schnelle Normalisierung (ms)",
+    "it_IT": "Normalizzazione rapida (ms)",
+    "nl_NL": "Snelle normalisatie (ms)",
+    "pl_PL": "Szybka normalizacja (ms)",
+    "pt_PT": "Normalização rápida (ms)"
+  },
+  "Notch automático (ANF)": {
+    "en_GB": "Automatic notch (ANF)",
+    "fr_FR": "Notch automatique (ANF)",
+    "es_ES": "Notch automático (ANF)",
+    "de_DE": "Automatischer Notch (ANF)",
+    "it_IT": "Notch automatico (ANF)",
+    "nl_NL": "Automatische notch (ANF)",
+    "pl_PL": "Notch automatyczny (ANF)",
+    "pt_PT": "Notch automático (ANF)"
+  },
+  "Notches manuais": {
+    "en_GB": "Manual notches",
+    "fr_FR": "Notches manuels",
+    "es_ES": "Notches manuales",
+    "de_DE": "Manuelle Notches",
+    "it_IT": "Notch manuali",
+    "nl_NL": "Handmatige notches",
+    "pl_PL": "Ręczne notche",
+    "pt_PT": "Notches manuais"
+  },
+  "Notch %1 em %2 Hz": {
+    "en_GB": "Notch %1 at %2 Hz",
+    "fr_FR": "Notch %1 à %2 Hz",
+    "es_ES": "Notch %1 en %2 Hz",
+    "de_DE": "Notch %1 bei %2 Hz",
+    "it_IT": "Notch %1 a %2 Hz",
+    "nl_NL": "Notch %1 op %2 Hz",
+    "pl_PL": "Notch %1 na %2 Hz",
+    "pt_PT": "Notch %1 em %2 Hz"
+  },
+  "Não foi possível criar o ficheiro em:\n%1": {
+    "en_GB": "Could not create the file in:\n%1",
+    "fr_FR": "Impossible de créer le fichier dans :\n%1",
+    "es_ES": "No se pudo crear el archivo en:\n%1",
+    "de_DE": "Datei konnte nicht erstellt werden in:\n%1",
+    "it_IT": "Impossibile creare il file in:\n%1",
+    "nl_NL": "Kon het bestand niet maken in:\n%1",
+    "pl_PL": "Nie udało się utworzyć pliku w:\n%1",
+    "pt_PT": "Não foi possível criar o ficheiro em:\n%1"
+  },
+  "Não foi possível guardar as definições em ": {
+    "en_GB": "Could not save the settings in ",
+    "fr_FR": "Impossible d'enregistrer les paramètres dans ",
+    "es_ES": "No se pudieron guardar los ajustes en ",
+    "de_DE": "Einstellungen konnten nicht gespeichert werden in ",
+    "it_IT": "Impossibile salvare le impostazioni in ",
+    "nl_NL": "Kon de instellingen niet opslaan in ",
+    "pl_PL": "Nie udało się zapisać ustawień w ",
+    "pt_PT": "Não foi possível guardar as definições em "
+  },
+  "Não foi possível guardar o fundo na pasta portable.": {
+    "en_GB": "Could not save the background in the program folder.",
+    "fr_FR": "Impossible d'enregistrer le fond dans le dossier du programme.",
+    "es_ES": "No se pudo guardar el fondo en la carpeta del programa.",
+    "de_DE": "Hintergrund konnte nicht im Programmordner gespeichert werden.",
+    "it_IT": "Impossibile salvare lo sfondo nella cartella del programma.",
+    "nl_NL": "Kon de achtergrond niet opslaan in de programmamap.",
+    "pl_PL": "Nie udało się zapisać tła w folderze programu.",
+    "pt_PT": "Não foi possível guardar o fundo na pasta portable."
+  },
+  "O codificador (FLAC.dll ou NRMP3.dll) não arrancou. Experimenta o formato WAV.": {
+    "en_GB": "The encoder (FLAC.dll or NRMP3.dll) did not start. Try the WAV format.",
+    "fr_FR": "L'encodeur (FLAC.dll ou NRMP3.dll) n'a pas démarré. Essayez le format WAV.",
+    "es_ES": "El codificador (FLAC.dll o NRMP3.dll) no arrancó. Prueba el formato WAV.",
+    "de_DE": "Der Encoder (FLAC.dll oder NRMP3.dll) startete nicht. WAV-Format versuchen.",
+    "it_IT": "Il codificatore (FLAC.dll o NRMP3.dll) non è partito. Prova il formato WAV.",
+    "nl_NL": "De encoder (FLAC.dll of NRMP3.dll) startte niet. Probeer WAV.",
+    "pl_PL": "Koder (FLAC.dll lub NRMP3.dll) nie uruchomił się. Spróbuj formatu WAV.",
+    "pt_PT": "O codificador (FLAC.dll ou NRMP3.dll) não arrancou. Experimenta o formato WAV."
+  },
+  "O áudio não arrancou.": {
+    "en_GB": "Audio did not start.",
+    "fr_FR": "L'audio n'a pas démarré.",
+    "es_ES": "El audio no arrancó.",
+    "de_DE": "Audio ist nicht gestartet.",
+    "it_IT": "L'audio non è partito.",
+    "nl_NL": "De audio is niet gestart.",
+    "pl_PL": "Dźwięk nie uruchomił się.",
+    "pt_PT": "O áudio não arrancou."
+  },
+  "Osciloscópio e envelope": {
+    "en_GB": "Oscilloscope and envelope",
+    "fr_FR": "Oscilloscope et enveloppe",
+    "es_ES": "Osciloscopio y envolvente",
+    "de_DE": "Oszilloskop und Hüllkurve",
+    "it_IT": "Oscilloscopio e inviluppo",
+    "nl_NL": "Oscilloscoop en omhullende",
+    "pl_PL": "Oscyloskop i obwiednia",
+    "pt_PT": "Osciloscópio e envelope"
+  },
+  "Paleta": {
+    "en_GB": "Palette",
+    "fr_FR": "Palette",
+    "es_ES": "Paleta",
+    "de_DE": "Palette",
+    "it_IT": "Tavolozza",
+    "nl_NL": "Palet",
+    "pl_PL": "Paleta",
+    "pt_PT": "Paleta"
+  },
+  "Para sinais médios e fortes: deixa um pouco do som original.": {
+    "en_GB": "For medium and strong signals: keeps a little of the original sound.",
+    "fr_FR": "Pour signaux moyens et forts : garde un peu du son d'origine.",
+    "es_ES": "Para señales medias y fuertes: deja algo del sonido original.",
+    "de_DE": "Für mittlere und starke Signale: lässt etwas Originalklang.",
+    "it_IT": "Per segnali medi e forti: lascia un po' del suono originale.",
+    "nl_NL": "Voor middelsterke en sterke signalen: laat wat origineel geluid.",
+    "pl_PL": "Dla sygnałów średnich i silnych: zostawia trochę oryginału.",
+    "pt_PT": "Para sinais médios e fortes: deixa um pouco do som original."
+  },
+  "Parar o áudio para procurar dispositivos novos.": {
+    "en_GB": "Stop audio to search for new devices.",
+    "fr_FR": "Arrêter l'audio pour chercher de nouveaux périphériques.",
+    "es_ES": "Detener el audio para buscar dispositivos nuevos.",
+    "de_DE": "Audio stoppen, um neue Geräte zu suchen.",
+    "it_IT": "Ferma l'audio per cercare nuovi dispositivi.",
+    "nl_NL": "Stop de audio om nieuwe apparaten te zoeken.",
+    "pl_PL": "Zatrzymaj dźwięk, aby wyszukać nowe urządzenia.",
+    "pt_PT": "Parar o áudio para procurar dispositivos novos."
+  },
+  "Pasta dentro do programa": {
+    "en_GB": "Folder inside the program",
+    "fr_FR": "Dossier dans le programme",
+    "es_ES": "Carpeta dentro del programa",
+    "de_DE": "Ordner im Programm",
+    "it_IT": "Cartella nel programma",
+    "nl_NL": "Map in het programma",
+    "pl_PL": "Folder w programie",
+    "pt_PT": "Pasta dentro do programa"
+  },
+  "Pasta relativa à aplicação; não usar caminhos absolutos nem '..'.": {
+    "en_GB": "Folder relative to the program; do not use absolute paths or '..'.",
+    "fr_FR": "Dossier relatif au programme ; pas de chemins absolus ni '..'.",
+    "es_ES": "Carpeta relativa al programa; no usar rutas absolutas ni '..'.",
+    "de_DE": "Ordner relativ zum Programm; keine absoluten Pfade oder '..'.",
+    "it_IT": "Cartella relativa al programma; niente percorsi assoluti né '..'.",
+    "nl_NL": "Map relatief aan het programma; geen absolute paden of '..'.",
+    "pl_PL": "Folder względem programu; bez ścieżek bezwzględnych i '..'.",
+    "pt_PT": "Pasta relativa à aplicação; não usar caminhos absolutos nem '..'."
+  },
+  "Pausar ou continuar a gravação nos mesmos ficheiros.": {
+    "en_GB": "Pause or resume recording in the same files.",
+    "fr_FR": "Mettre en pause ou reprendre l'enregistrement dans les mêmes fichiers.",
+    "es_ES": "Pausar o continuar la grabación en los mismos archivos.",
+    "de_DE": "Aufnahme in denselben Dateien pausieren oder fortsetzen.",
+    "it_IT": "Metti in pausa o riprendi la registrazione negli stessi file.",
+    "nl_NL": "Opname pauzeren of hervatten in dezelfde bestanden.",
+    "pl_PL": "Wstrzymaj lub wznów nagrywanie w tych samych plikach.",
+    "pt_PT": "Pausar ou continuar a gravação nos mesmos ficheiros."
+  },
+  "Peak na entrada": {
+    "en_GB": "Peak on input",
+    "fr_FR": "Crête en entrée",
+    "es_ES": "Pico en la entrada",
+    "de_DE": "Spitze am Eingang",
+    "it_IT": "Picco in ingresso",
+    "nl_NL": "Piek op ingang",
+    "pl_PL": "Szczyt na wejściu",
+    "pt_PT": "Peak na entrada"
+  },
+  "Peak na saída": {
+    "en_GB": "Peak on output",
+    "fr_FR": "Crête en sortie",
+    "es_ES": "Pico en la salida",
+    "de_DE": "Spitze am Ausgang",
+    "it_IT": "Picco in uscita",
+    "nl_NL": "Piek op uitgang",
+    "pl_PL": "Szczyt na wyjściu",
+    "pt_PT": "Peak na saída"
+  },
+  "Pequeno (moderno)": {
+    "en_GB": "Small (modern)",
+    "fr_FR": "Petit (moderne)",
+    "es_ES": "Pequeño (moderno)",
+    "de_DE": "Klein (modern)",
+    "it_IT": "Piccolo (moderno)",
+    "nl_NL": "Klein (modern)",
+    "pl_PL": "Mały (nowoczesny)",
+    "pt_PT": "Pequeno (moderno)"
+  },
+  "Personalizada": {
+    "en_GB": "Custom",
+    "fr_FR": "Personnalisée",
+    "es_ES": "Personalizada",
+    "de_DE": "Eigene",
+    "it_IT": "Personalizzata",
+    "nl_NL": "Eigen",
+    "pl_PL": "Własna",
+    "pt_PT": "Personalizada"
+  },
+  "Personalizado": {
+    "en_GB": "Custom",
+    "fr_FR": "Personnalisé",
+    "es_ES": "Personalizado",
+    "de_DE": "Eigene",
+    "it_IT": "Personalizzato",
+    "nl_NL": "Eigen",
+    "pl_PL": "Własny",
+    "pt_PT": "Personalizado"
+  },
+  "Pontos de partida": {
+    "en_GB": "Starting points",
+    "fr_FR": "Points de départ",
+    "es_ES": "Puntos de partida",
+    "de_DE": "Ausgangspunkte",
+    "it_IT": "Punti di partenza",
+    "nl_NL": "Startpunten",
+    "pl_PL": "Punkty wyjścia",
+    "pt_PT": "Pontos de partida"
+  },
+  "Precisão WAV/FLAC": {
+    "en_GB": "WAV/FLAC precision",
+    "fr_FR": "Précision WAV/FLAC",
+    "es_ES": "Precisión WAV/FLAC",
+    "de_DE": "WAV/FLAC-Genauigkeit",
+    "it_IT": "Precisione WAV/FLAC",
+    "nl_NL": "WAV/FLAC-precisie",
+    "pl_PL": "Precyzja WAV/FLAC",
+    "pt_PT": "Precisão WAV/FLAC"
+  },
+  "Preservar voz (%)": {
+    "en_GB": "Preserve voice (%)",
+    "fr_FR": "Préserver la voix (%)",
+    "es_ES": "Preservar voz (%)",
+    "de_DE": "Sprache erhalten (%)",
+    "it_IT": "Preserva voce (%)",
+    "nl_NL": "Stem behouden (%)",
+    "pl_PL": "Zachowaj głos (%)",
+    "pt_PT": "Preservar voz (%)"
+  },
+  "Preto": {
+    "en_GB": "Black",
+    "fr_FR": "Noir",
+    "es_ES": "Negro",
+    "de_DE": "Schwarz",
+    "it_IT": "Nero",
+    "nl_NL": "Zwart",
+    "pl_PL": "Czarny",
+    "pt_PT": "Preto"
+  },
+  "Primeiro o driver; as listas de entrada e saída mostram só os dispositivos dele. WASAPI é o recomendado.": {
+    "en_GB": "Choose the driver first; the input and output lists only show its devices. WASAPI is recommended.",
+    "fr_FR": "D'abord le pilote ; les listes d'entrée et de sortie n'affichent que ses périphériques. WASAPI est recommandé.",
+    "es_ES": "Primero el driver; las listas de entrada y salida solo muestran sus dispositivos. Se recomienda WASAPI.",
+    "de_DE": "Zuerst den Treiber; Eingangs- und Ausgangslisten zeigen nur seine Geräte. WASAPI wird empfohlen.",
+    "it_IT": "Prima il driver; gli elenchi di ingresso e uscita mostrano solo i suoi dispositivi. WASAPI è consigliato.",
+    "nl_NL": "Eerst de driver; de in- en uitgangslijsten tonen alleen zijn apparaten. WASAPI wordt aanbevolen.",
+    "pl_PL": "Najpierw sterownik; listy wejść i wyjść pokazują tylko jego urządzenia. Zalecany WASAPI.",
+    "pt_PT": "Primeiro o driver; as listas de entrada e saída mostram só os dispositivos dele. WASAPI é o recomendado."
+  },
+  "Processamento áudio": {
+    "en_GB": "Audio processing",
+    "fr_FR": "Traitement audio",
+    "es_ES": "Procesamiento de audio",
+    "de_DE": "Audioverarbeitung",
+    "it_IT": "Elaborazione audio",
+    "nl_NL": "Audioverwerking",
+    "pl_PL": "Przetwarzanie dźwięku",
+    "pt_PT": "Processamento áudio"
+  },
+  "Proteção agudos (%)": {
+    "en_GB": "Treble protection (%)",
+    "fr_FR": "Protection des aigus (%)",
+    "es_ES": "Protección de agudos (%)",
+    "de_DE": "Höhenschutz (%)",
+    "it_IT": "Protezione acuti (%)",
+    "nl_NL": "Bescherming hoog (%)",
+    "pl_PL": "Ochrona sopranów (%)",
+    "pt_PT": "Proteção agudos (%)"
+  },
+  "Pôr notch em %1 Hz": {
+    "en_GB": "Place notch at %1 Hz",
+    "fr_FR": "Placer un notch à %1 Hz",
+    "es_ES": "Poner notch en %1 Hz",
+    "de_DE": "Notch bei %1 Hz setzen",
+    "it_IT": "Metti notch a %1 Hz",
+    "nl_NL": "Notch plaatsen op %1 Hz",
+    "pl_PL": "Ustaw notch na %1 Hz",
+    "pt_PT": "Pôr notch em %1 Hz"
+  },
+  "Qualidade MP3": {
+    "en_GB": "MP3 quality",
+    "fr_FR": "Qualité MP3",
+    "es_ES": "Calidad MP3",
+    "de_DE": "MP3-Qualität",
+    "it_IT": "Qualità MP3",
+    "nl_NL": "MP3-kwaliteit",
+    "pl_PL": "Jakość MP3",
+    "pt_PT": "Qualidade MP3"
+  },
+  "Recuperação de atraso: foram descartadas amostras antigas. Se repetir com NR5 Premium, experimentar Voice Standard ou entrada mono.": {
+    "en_GB": "Delay recovery: old samples were discarded. If it repeats with NR5 Premium, try Voice Standard or mono input.",
+    "fr_FR": "Récupération de retard : d'anciens échantillons ont été écartés. Si cela se répète avec NR5 Premium, essayer Voice Standard ou une entrée mono.",
+    "es_ES": "Recuperación de retardo: se descartaron muestras antiguas. Si se repite con NR5 Premium, probar Voice Standard o entrada mono.",
+    "de_DE": "Verzögerungsausgleich: alte Samples wurden verworfen. Bei Wiederholung mit NR5 Premium Voice Standard oder Mono-Eingang versuchen.",
+    "it_IT": "Recupero del ritardo: campioni vecchi scartati. Se si ripete con NR5 Premium, prova Voice Standard o ingresso mono.",
+    "nl_NL": "Vertragingsherstel: oude samples weggegooid. Als het terugkomt met NR5 Premium, probeer Voice Standard of mono-ingang.",
+    "pl_PL": "Odzysk opóźnienia: odrzucono stare próbki. Jeśli się powtarza z NR5 Premium, spróbuj Voice Standard lub wejścia mono.",
+    "pt_PT": "Recuperação de atraso: foram descartadas amostras antigas. Se repetir com NR5 Premium, experimentar Voice Standard ou entrada mono."
+  },
+  "Reserva mínima de disco (%)": {
+    "en_GB": "Minimum disk reserve (%)",
+    "fr_FR": "Réserve disque minimale (%)",
+    "es_ES": "Reserva mínima de disco (%)",
+    "de_DE": "Minimale Speicherreserve (%)",
+    "it_IT": "Riserva minima disco (%)",
+    "nl_NL": "Minimale schijfreserve (%)",
+    "pl_PL": "Minimalna rezerwa dysku (%)",
+    "pt_PT": "Reserva mínima de disco (%)"
+  },
+  "Reserva mínima de disco (MB)": {
+    "en_GB": "Minimum disk reserve (MB)",
+    "fr_FR": "Réserve disque minimale (Mo)",
+    "es_ES": "Reserva mínima de disco (MB)",
+    "de_DE": "Minimale Speicherreserve (MB)",
+    "it_IT": "Riserva minima disco (MB)",
+    "nl_NL": "Minimale schijfreserve (MB)",
+    "pl_PL": "Minimalna rezerwa dysku (MB)",
+    "pt_PT": "Reserva mínima de disco (MB)"
+  },
+  "Retro 16:9; movimento amortecido. Arrastar o canto inferior direito para redimensionar.": {
+    "en_GB": "Retro 16:9; damped movement. Drag the bottom-right corner to resize.",
+    "fr_FR": "Rétro 16:9 ; mouvement amorti. Faire glisser le coin inférieur droit pour redimensionner.",
+    "es_ES": "Retro 16:9; movimiento amortiguado. Arrastrar la esquina inferior derecha para cambiar el tamaño.",
+    "de_DE": "Retro 16:9; gedämpfte Bewegung. Rechte untere Ecke ziehen zum Ändern der Größe.",
+    "it_IT": "Retro 16:9; movimento smorzato. Trascina l'angolo in basso a destra per ridimensionare.",
+    "nl_NL": "Retro 16:9; gedempte beweging. Sleep de rechteronderhoek om te vergroten.",
+    "pl_PL": "Retro 16:9; tłumiony ruch. Przeciągnij prawy dolny róg, aby zmienić rozmiar.",
+    "pt_PT": "Retro 16:9; movimento amortecido. Arrastar o canto inferior direito para redimensionar."
+  },
+  "Ruído": {
+    "en_GB": "Noise",
+    "fr_FR": "Bruit",
+    "es_ES": "Ruido",
+    "de_DE": "Rauschen",
+    "it_IT": "Rumore",
+    "nl_NL": "Ruis",
+    "pl_PL": "Szum",
+    "pt_PT": "Ruído"
+  },
+  "Sem limite": {
+    "en_GB": "No limit",
+    "fr_FR": "Sans limite",
+    "es_ES": "Sin límite",
+    "de_DE": "Kein Limit",
+    "it_IT": "Senza limite",
+    "nl_NL": "Geen limiet",
+    "pl_PL": "Bez limitu",
+    "pt_PT": "Sem limite"
+  },
+  "Sensibilidade (dB acima do normal)": {
+    "en_GB": "Sensitivity (dB above normal)",
+    "fr_FR": "Sensibilité (dB au-dessus de la normale)",
+    "es_ES": "Sensibilidad (dB sobre lo normal)",
+    "de_DE": "Empfindlichkeit (dB über normal)",
+    "it_IT": "Sensibilità (dB sopra il normale)",
+    "nl_NL": "Gevoeligheid (dB boven normaal)",
+    "pl_PL": "Czułość (dB ponad normę)",
+    "pt_PT": "Sensibilidade (dB acima do normal)"
+  },
+  "Sinal forte acima de (dB)": {
+    "en_GB": "Strong signal above (dB)",
+    "fr_FR": "Signal fort au-dessus de (dB)",
+    "es_ES": "Señal fuerte por encima de (dB)",
+    "de_DE": "Starkes Signal über (dB)",
+    "it_IT": "Segnale forte sopra (dB)",
+    "nl_NL": "Sterk signaal boven (dB)",
+    "pl_PL": "Silny sygnał powyżej (dB)",
+    "pt_PT": "Sinal forte acima de (dB)"
+  },
+  "Sinal fraco": {
+    "en_GB": "Weak signal",
+    "fr_FR": "Signal faible",
+    "es_ES": "Señal débil",
+    "de_DE": "Schwaches Signal",
+    "it_IT": "Segnale debole",
+    "nl_NL": "Zwak signaal",
+    "pl_PL": "Słaby sygnał",
+    "pt_PT": "Sinal fraco"
+  },
+  "Sinal/ruído": {
+    "en_GB": "Signal/noise",
+    "fr_FR": "Signal/bruit",
+    "es_ES": "Señal/ruido",
+    "de_DE": "Signal/Rauschen",
+    "it_IT": "Segnale/rumore",
+    "nl_NL": "Signaal/ruis",
+    "pl_PL": "Sygnał/szum",
+    "pt_PT": "Sinal/ruído"
+  },
+  "Sintonia SSB": {
+    "en_GB": "SSB tuning",
+    "fr_FR": "Accord SSB",
+    "es_ES": "Sintonía SSB",
+    "de_DE": "SSB-Abstimmung",
+    "it_IT": "Sintonia SSB",
+    "nl_NL": "SSB-afstemming",
+    "pl_PL": "Strojenie SSB",
+    "pt_PT": "Sintonia SSB"
+  },
+  "Suavização espectral (%)": {
+    "en_GB": "Spectral smoothing (%)",
+    "fr_FR": "Lissage spectral (%)",
+    "es_ES": "Suavizado espectral (%)",
+    "de_DE": "Spektrale Glättung (%)",
+    "it_IT": "Levigatura spettrale (%)",
+    "nl_NL": "Spectrale afvlakking (%)",
+    "pl_PL": "Wygładzanie widmowe (%)",
+    "pt_PT": "Suavização espectral (%)"
+  },
+  "Só entrada IN": {
+    "en_GB": "Input only (IN)",
+    "fr_FR": "Entrée seule (IN)",
+    "es_ES": "Solo entrada (IN)",
+    "de_DE": "Nur Eingang (IN)",
+    "it_IT": "Solo ingresso (IN)",
+    "nl_NL": "Alleen ingang (IN)",
+    "pl_PL": "Tylko wejście (IN)",
+    "pt_PT": "Só entrada IN"
+  },
+  "Só saída OUT": {
+    "en_GB": "Output only (OUT)",
+    "fr_FR": "Sortie seule (OUT)",
+    "es_ES": "Solo salida (OUT)",
+    "de_DE": "Nur Ausgang (OUT)",
+    "it_IT": "Solo uscita (OUT)",
+    "nl_NL": "Alleen uitgang (OUT)",
+    "pl_PL": "Tylko wyjście (OUT)",
+    "pt_PT": "Só saída OUT"
+  },
+  "Texto e botões": {
+    "en_GB": "Text and buttons",
+    "fr_FR": "Texte et boutons",
+    "es_ES": "Texto y botones",
+    "de_DE": "Text und Schaltflächen",
+    "it_IT": "Testo e pulsanti",
+    "nl_NL": "Tekst en knoppen",
+    "pl_PL": "Tekst i przyciski",
+    "pt_PT": "Texto e botões"
+  },
+  "Tirar todos os notches": {
+    "en_GB": "Remove all notches",
+    "fr_FR": "Retirer tous les notches",
+    "es_ES": "Quitar todos los notches",
+    "de_DE": "Alle Notches entfernen",
+    "it_IT": "Togli tutti i notch",
+    "nl_NL": "Alle notches verwijderen",
+    "pl_PL": "Usuń wszystkie notche",
+    "pt_PT": "Tirar todos os notches"
+  },
+  "Térmica": {
+    "en_GB": "Thermal",
+    "fr_FR": "Thermique",
+    "es_ES": "Térmica",
+    "de_DE": "Thermisch",
+    "it_IT": "Termica",
+    "nl_NL": "Thermisch",
+    "pl_PL": "Termiczna",
+    "pt_PT": "Térmica"
+  },
+  "VU analógico e digital": {
+    "en_GB": "Analogue and digital VU",
+    "fr_FR": "VU analogique et numérique",
+    "es_ES": "VU analógico y digital",
+    "de_DE": "Analoges und digitales VU",
+    "it_IT": "VU analogico e digitale",
+    "nl_NL": "Analoge en digitale VU",
+    "pl_PL": "VU analogowy i cyfrowy",
+    "pt_PT": "VU analógico e digital"
+  },
+  "Velocidade (linhas/s)": {
+    "en_GB": "Speed (lines/s)",
+    "fr_FR": "Vitesse (lignes/s)",
+    "es_ES": "Velocidad (líneas/s)",
+    "de_DE": "Geschwindigkeit (Zeilen/s)",
+    "it_IT": "Velocità (righe/s)",
+    "nl_NL": "Snelheid (lijnen/s)",
+    "pl_PL": "Prędkość (linii/s)",
+    "pt_PT": "Velocidade (linhas/s)"
+  },
+  "Voz e tom": {
+    "en_GB": "Voice and tone",
+    "fr_FR": "Voix et timbre",
+    "es_ES": "Voz y tono",
+    "de_DE": "Stimme und Klang",
+    "it_IT": "Voce e tono",
+    "nl_NL": "Stem en klank",
+    "pl_PL": "Głos i barwa",
+    "pt_PT": "Voz e tom"
+  },
+  "WASAPI exclusivo (opcional)": {
+    "en_GB": "WASAPI exclusive (optional)",
+    "fr_FR": "WASAPI exclusif (optionnel)",
+    "es_ES": "WASAPI exclusivo (opcional)",
+    "de_DE": "WASAPI exklusiv (optional)",
+    "it_IT": "WASAPI esclusivo (opzionale)",
+    "nl_NL": "WASAPI exclusief (optioneel)",
+    "pl_PL": "WASAPI wyłączny (opcjonalnie)",
+    "pt_PT": "WASAPI exclusivo (opcional)"
+  },
+  "WAV PCM — sem perdas": {
+    "en_GB": "WAV PCM — lossless",
+    "fr_FR": "WAV PCM — sans perte",
+    "es_ES": "WAV PCM — sin pérdidas",
+    "de_DE": "WAV PCM — verlustfrei",
+    "it_IT": "WAV PCM — senza perdite",
+    "nl_NL": "WAV PCM — verliesvrij",
+    "pl_PL": "WAV PCM — bezstratny",
+    "pt_PT": "WAV PCM — sem perdas"
+  },
+  "Waterfall e histórico do Panadapter AF": {
+    "en_GB": "Waterfall and AF Panadapter history",
+    "fr_FR": "Waterfall et historique du panadapter AF",
+    "es_ES": "Cascada e historial del panadapter AF",
+    "de_DE": "Wasserfall und AF-Panadapter-Verlauf",
+    "it_IT": "Waterfall e storico del panadapter AF",
+    "nl_NL": "Waterval en AF-panadaptergeschiedenis",
+    "pl_PL": "Wodospad i historia panadaptera AF",
+    "pt_PT": "Waterfall e histórico do Panadapter AF"
+  },
+  "Zona de voz (dB)": {
+    "en_GB": "Voice zone (dB)",
+    "fr_FR": "Zone de voix (dB)",
+    "es_ES": "Zona de voz (dB)",
+    "de_DE": "Sprachbereich (dB)",
+    "it_IT": "Zona voce (dB)",
+    "nl_NL": "Spraakzone (dB)",
+    "pl_PL": "Strefa głosu (dB)",
+    "pt_PT": "Zona de voz (dB)"
+  },
+  "a cortar: ": {
+    "en_GB": "cutting: ",
+    "fr_FR": "coupe : ",
+    "es_ES": "cortando: ",
+    "de_DE": "schneidet: ",
+    "it_IT": "taglio: ",
+    "nl_NL": "snijdt: ",
+    "pl_PL": "tnie: ",
+    "pt_PT": "a cortar: "
+  },
+  "automática: desvio %1 Hz · a corrigir %2 Hz": {
+    "en_GB": "automatic: offset %1 Hz · correcting %2 Hz",
+    "fr_FR": "automatique : écart %1 Hz · correction %2 Hz",
+    "es_ES": "automática: desvío %1 Hz · corrigiendo %2 Hz",
+    "de_DE": "automatisch: Abweichung %1 Hz · korrigiert %2 Hz",
+    "it_IT": "automatica: scarto %1 Hz · correzione %2 Hz",
+    "nl_NL": "automatisch: afwijking %1 Hz · corrigeert %2 Hz",
+    "pl_PL": "automatyczna: odchyłka %1 Hz · korekta %2 Hz",
+    "pt_PT": "automática: desvio %1 Hz · a corrigir %2 Hz"
+  },
+  "automática: à espera de áudio": {
+    "en_GB": "automatic: waiting for audio",
+    "fr_FR": "automatique : en attente d'audio",
+    "es_ES": "automática: esperando audio",
+    "de_DE": "automatisch: wartet auf Audio",
+    "it_IT": "automatica: in attesa di audio",
+    "nl_NL": "automatisch: wacht op audio",
+    "pl_PL": "automatyczna: czeka na dźwięk",
+    "pt_PT": "automática: à espera de áudio"
+  },
+  "automática: à procura de voz (correção atual %1 Hz)": {
+    "en_GB": "automatic: looking for voice (current correction %1 Hz)",
+    "fr_FR": "automatique : recherche de voix (correction actuelle %1 Hz)",
+    "es_ES": "automática: buscando voz (corrección actual %1 Hz)",
+    "de_DE": "automatisch: sucht Sprache (aktuelle Korrektur %1 Hz)",
+    "it_IT": "automatica: cerca la voce (correzione attuale %1 Hz)",
+    "nl_NL": "automatisch: zoekt spraak (huidige correctie %1 Hz)",
+    "pl_PL": "automatyczna: szuka głosu (bieżąca korekta %1 Hz)",
+    "pt_PT": "automática: à procura de voz (correção atual %1 Hz)"
+  },
+  "correção %1 ppm": {
+    "en_GB": "correction %1 ppm",
+    "fr_FR": "correction %1 ppm",
+    "es_ES": "corrección %1 ppm",
+    "de_DE": "Korrektur %1 ppm",
+    "it_IT": "correzione %1 ppm",
+    "nl_NL": "correctie %1 ppm",
+    "pl_PL": "korekta %1 ppm",
+    "pt_PT": "correção %1 ppm"
+  },
+  "desligada": {
+    "en_GB": "off",
+    "fr_FR": "désactivé",
+    "es_ES": "desactivada",
+    "de_DE": "aus",
+    "it_IT": "spenta",
+    "nl_NL": "uit",
+    "pl_PL": "wyłączona",
+    "pt_PT": "desligada"
+  },
+  "desligado": {
+    "en_GB": "off",
+    "fr_FR": "désactivé",
+    "es_ES": "desactivado",
+    "de_DE": "aus",
+    "it_IT": "spento",
+    "nl_NL": "uit",
+    "pl_PL": "wyłączony",
+    "pt_PT": "desligado"
+  },
+  "manual: %1 Hz": {
+    "en_GB": "manual: %1 Hz",
+    "fr_FR": "manuel : %1 Hz",
+    "es_ES": "manual: %1 Hz",
+    "de_DE": "manuell: %1 Hz",
+    "it_IT": "manuale: %1 Hz",
+    "nl_NL": "handmatig: %1 Hz",
+    "pl_PL": "ręczna: %1 Hz",
+    "pt_PT": "manual: %1 Hz"
+  },
+  "à procura de ritmos": {
+    "en_GB": "looking for rhythms",
+    "fr_FR": "recherche de rythmes",
+    "es_ES": "buscando ritmos",
+    "de_DE": "sucht Rhythmen",
+    "it_IT": "in cerca di ritmi",
+    "nl_NL": "zoekt ritmes",
+    "pl_PL": "szuka rytmów",
+    "pt_PT": "à procura de ritmos"
+  },
+  "nova fonte:": {
+    "en_GB": "new source:",
+    "fr_FR": "nouvelle source :",
+    "es_ES": "nueva fuente:",
+    "de_DE": "neue Quelle:",
+    "it_IT": "nuova sorgente:",
+    "nl_NL": "nieuwe bron:",
+    "pl_PL": "nowe źródło:",
+    "pt_PT": "nova fonte:"
+  },
+  "fonte terminou:": {
+    "en_GB": "source ended:",
+    "fr_FR": "source terminée :",
+    "es_ES": "fuente terminada:",
+    "de_DE": "Quelle beendet:",
+    "it_IT": "sorgente terminata:",
+    "nl_NL": "bron gestopt:",
+    "pl_PL": "źródło zakończone:",
+    "pt_PT": "fonte terminou:"
+  },
+  "a medir…": {
+    "en_GB": "measuring…",
+    "fr_FR": "mesure…",
+    "es_ES": "midiendo…",
+    "de_DE": "misst…",
+    "it_IT": "misura…",
+    "nl_NL": "meten…",
+    "pl_PL": "pomiar…",
+    "pt_PT": "a medir…"
+  },
+  "Ham DSP Studio · %1 · compilado %2": {
+    "en_GB": "Ham DSP Studio · %1 · built %2",
+    "fr_FR": "Ham DSP Studio · %1 · compilé %2",
+    "es_ES": "Ham DSP Studio · %1 · compilado %2",
+    "de_DE": "Ham DSP Studio · %1 · erstellt %2",
+    "it_IT": "Ham DSP Studio · %1 · compilato %2",
+    "nl_NL": "Ham DSP Studio · %1 · gebouwd %2",
+    "pl_PL": "Ham DSP Studio · %1 · zbudowano %2",
+    "pt_PT": "Ham DSP Studio · %1 · compilado %2"
+  },
+  "Off": {
+    "en_GB": "Off",
+    "fr_FR": "Arrêt",
+    "es_ES": "Apagado",
+    "de_DE": "Aus",
+    "it_IT": "Spento",
+    "nl_NL": "Uit",
+    "pl_PL": "Wył.",
+    "pt_PT": "Desligado"
+  },
+  "Choose color.": {
+    "en_GB": "Choose colour.",
+    "fr_FR": "Choisir la couleur.",
+    "es_ES": "Elegir color.",
+    "de_DE": "Farbe wählen.",
+    "it_IT": "Scegli il colore.",
+    "nl_NL": "Kies een kleur.",
+    "pl_PL": "Wybierz kolor.",
+    "pt_PT": "Escolher cor."
+  },
+  "dBFS": {
+    "en_GB": "dBFS",
+    "fr_FR": "dBFS",
+    "es_ES": "dBFS",
+    "de_DE": "dBFS",
+    "it_IT": "dBFS",
+    "nl_NL": "dBFS",
+    "pl_PL": "dBFS",
+    "pt_PT": "dBFS"
+  },
+  "16-bit": {
+    "en_GB": "16-bit",
+    "fr_FR": "16 bits",
+    "es_ES": "16 bits",
+    "de_DE": "16 Bit",
+    "it_IT": "16 bit",
+    "nl_NL": "16-bit",
+    "pl_PL": "16 bitów",
+    "pt_PT": "16-bit"
+  },
+  "24-bit": {
+    "en_GB": "24-bit",
+    "fr_FR": "24 bits",
+    "es_ES": "24 bits",
+    "de_DE": "24 Bit",
+    "it_IT": "24 bit",
+    "nl_NL": "24-bit",
+    "pl_PL": "24 bity",
+    "pt_PT": "24-bit"
+  },
+  "16000 Hz · AF ≤ 6 kHz": {
+    "en_GB": "16000 Hz · AF ≤ 6 kHz",
+    "fr_FR": "16000 Hz · AF ≤ 6 kHz",
+    "es_ES": "16000 Hz · AF ≤ 6 kHz",
+    "de_DE": "16000 Hz · AF ≤ 6 kHz",
+    "it_IT": "16000 Hz · AF ≤ 6 kHz",
+    "nl_NL": "16000 Hz · AF ≤ 6 kHz",
+    "pl_PL": "16000 Hz · AF ≤ 6 kHz",
+    "pt_PT": "16000 Hz · AF ≤ 6 kHz"
+  },
+  "32000 Hz · AF ≤ 10 kHz": {
+    "en_GB": "32000 Hz · AF ≤ 10 kHz",
+    "fr_FR": "32000 Hz · AF ≤ 10 kHz",
+    "es_ES": "32000 Hz · AF ≤ 10 kHz",
+    "de_DE": "32000 Hz · AF ≤ 10 kHz",
+    "it_IT": "32000 Hz · AF ≤ 10 kHz",
+    "nl_NL": "32000 Hz · AF ≤ 10 kHz",
+    "pl_PL": "32000 Hz · AF ≤ 10 kHz",
+    "pt_PT": "32000 Hz · AF ≤ 10 kHz"
+  },
+  "A imagem importada é reduzida para 1920×1080 e copiada para backgrounds dentro da pasta portable. Copiar essa pasta com o programa para preservar a imagem.": {
+    "en_GB": "The imported image is reduced to 1920×1080 and copied to the backgrounds folder inside the program folder. Copy that folder with the program to keep the image.",
+    "pt_PT": "A imagem importada é reduzida para 1920×1080 e copiada para backgrounds dentro da pasta portable. Copiar essa pasta com o programa para preservar a imagem."
+  },
+  "Ajusta apenas as cores pelo fundo e máximo observados, separadamente em IN e OUT. O eixo continua em dBFS absolutos; vermelho significa topo relativo quando Auto está ativo, não clipping.": {
+    "en_GB": "Adjusts only the colours to the observed floor and maximum, separately for IN and OUT. The axis stays in absolute dBFS; red means relative top when Auto is on, not clipping.",
+    "pt_PT": "Ajusta apenas as cores pelo fundo e máximo observados, separadamente em IN e OUT. O eixo continua em dBFS absolutos; vermelho significa topo relativo quando Auto está ativo, não clipping."
+  },
+  "Ajusta o ganho das zonas espectrais já pouco atenuadas pela rede. Não mistura o áudio original e mantém a fase processada. Zero desativa esta correção; valores altos podem deixar passar mais ruído.": {
+    "en_GB": "Adjusts the gain of spectral areas the network already attenuates little. Does not mix in the original audio and keeps the processed phase. Zero turns this correction off; high values can let more noise through.",
+    "pt_PT": "Ajusta o ganho das zonas espectrais já pouco atenuadas pela rede. Não mistura o áudio original e mantém a fase processada. Zero desativa esta correção; valores altos podem deixar passar mais ruído."
+  },
+  "Ajusta suavemente o contraste visual pelo nível dos bins na banda selecionada. Não altera o áudio. Desativar usa os limites manuais nas Definições.": {
+    "en_GB": "Gently adjusts the visual contrast to the level of the bins in the selected band. Does not change the audio. When off, the manual limits in Settings are used.",
+    "pt_PT": "Ajusta suavemente o contraste visual pelo nível dos bins na banda selecionada. Não altera o áudio. Desativar usa os limites manuais nas Definições."
+  },
+  "Ajuste dos agudos do espectro processado, com transição de 1500 a 4000 Hz. Zero mantém o equilíbrio original. Pode aumentar ruído residual e clipping.": {
+    "en_GB": "Treble adjustment of the processed spectrum, with a transition from 1500 to 4000 Hz. Zero keeps the original balance. Can increase residual noise and clipping.",
+    "pt_PT": "Ajuste dos agudos do espectro processado, com transição de 1500 a 4000 Hz. Zero mantém o equilíbrio original. Pode aumentar ruído residual e clipping."
+  },
+  "Ajuste dos graves do espectro já processado. Transição até 600 Hz. Aumentar também pode levantar ruído residual e picos.": {
+    "en_GB": "Bass adjustment of the processed spectrum. Transition up to 600 Hz. Raising it can also lift residual noise and peaks.",
+    "pt_PT": "Ajuste dos graves do espectro já processado. Transição até 600 Hz. Aumentar também pode levantar ruído residual e picos."
+  },
+  "Altura das visualizações. Nos VU, arrastar o canto inferior direito ajusta a altura; o separador central ajusta a largura relativa.": {
+    "en_GB": "Height of the displays. On the VU meters, drag the bottom-right corner to change the height; the centre divider changes the relative width.",
+    "pt_PT": "Altura das visualizações. Nos VU, arrastar o canto inferior direito ajusta a altura; o separador central ajusta a largura relativa."
+  },
+  "Arrastar para redimensionar a visualização. O VU mantém a proporção 16:9.": {
+    "en_GB": "Drag to resize the display. The VU keeps a 16:9 ratio.",
+    "pt_PT": "Arrastar para redimensionar a visualização. O VU mantém a proporção 16:9."
+  },
+  "Atraso do notch automático. Valores maiores protegem mais a voz (a voz muda depressa, a portadora não).": {
+    "en_GB": "Delay of the automatic notch. Larger values protect the voice more (the voice changes quickly, a carrier does not).",
+    "pt_PT": "Atraso do notch automático. Valores maiores protegem mais a voz (a voz muda depressa, a portadora não)."
+  },
+  "Auto: cores relativas ao fundo e máximo, por monitor. O eixo e os níveis continuam em dBFS absolutos.": {
+    "en_GB": "Auto: colours relative to the floor and maximum of each monitor. The axis and levels stay in absolute dBFS.",
+    "pt_PT": "Auto: cores relativas ao fundo e máximo, por monitor. O eixo e os níveis continuam em dBFS absolutos."
+  },
+  "Barras contínuas, quadrados ou segmentos horizontais. Altera apenas o desenho.": {
+    "en_GB": "Solid bars, squares or horizontal segments. Only changes the drawing.",
+    "pt_PT": "Barras contínuas, quadrados ou segmentos horizontais. Altera apenas o desenho."
+  },
+  "Bitrate MP3 TOTAL de cada ficheiro, partilhado pelos canais: 64 kbit/s compacto; 96 voz; 128 normal; 192/320 maior qualidade. Uma hora a 96 kbit/s ocupa cerca de 43,2 MB por ficheiro; dois ficheiros cerca de 86,4 MB. MP3 grava a 48 kHz, reamostrando apenas a gravação quando necessário.": {
+    "en_GB": "TOTAL MP3 bitrate of each file, shared by the channels: 64 kbit/s compact; 96 voice; 128 normal; 192/320 higher quality. One hour at 96 kbit/s takes about 43.2 MB per file; two files about 86.4 MB. MP3 records at 48 kHz, resampling only the recording when needed.",
+    "pt_PT": "Bitrate MP3 TOTAL de cada ficheiro, partilhado pelos canais: 64 kbit/s compacto; 96 voz; 128 normal; 192/320 maior qualidade. Uma hora a 96 kbit/s ocupa cerca de 43,2 MB por ficheiro; dois ficheiros cerca de 86,4 MB. MP3 grava a 48 kHz, reamostrando apenas a gravação quando necessário."
+  },
+  "Clica ou arrasta para mudar o ponto de troca para o filtro de sinal forte.": {
+    "en_GB": "Click or drag to change the switch point to the strong-signal filter.",
+    "pt_PT": "Clica ou arrasta para mudar o ponto de troca para o filtro de sinal forte."
+  },
+  "Compara a máscara com o instante certo do sinal de entrada. Ligado: ataques e finais de palavra mais completos e Max Gain, Alpha e Mask Floor atuam onde devem. Desligado: comportamento antigo (até à V25).": {
+    "en_GB": "Compares the mask with the right moment of the input signal. On: fuller word starts and endings, and Max Gain, Alpha and Mask Floor act where they should. Off: old behaviour (up to V25).",
+    "pt_PT": "Compara a máscara com o instante certo do sinal de entrada. Ligado: ataques e finais de palavra mais completos e Max Gain, Alpha e Mask Floor atuam onde devem. Desligado: comportamento antigo (até à V25)."
+  },
+  "Comprimento do filtro adaptativo do notch automático. Mais taps separam melhor tons próximos, mas reagem mais devagar.": {
+    "en_GB": "Length of the adaptive filter of the automatic notch. More taps separate close tones better but react more slowly.",
+    "pt_PT": "Comprimento do filtro adaptativo do notch automático. Mais taps separam melhor tons próximos, mas reagem mais devagar."
+  },
+  "Cores verde/amarelo/laranja/vermelho por amplitude. Com Cores automáticas, a escala é relativa ao fundo e pico de cada monitor; sem Auto segue a escala visual fixa. Vermelho relativo não significa clipping.": {
+    "en_GB": "Green/yellow/orange/red colours by amplitude. With Automatic colours the scale is relative to the floor and peak of each monitor; without Auto it follows the fixed visual scale. Relative red does not mean clipping.",
+    "pt_PT": "Cores verde/amarelo/laranja/vermelho por amplitude. Com Cores automáticas, a escala é relativa ao fundo e pico de cada monitor; sem Auto segue a escala visual fixa. Vermelho relativo não significa clipping."
+  },
+  "Corrige uma estação SSB mal sintonizada só pelo áudio, com qualquer rádio. Manual: escolhes os Hz. Automática: o programa mede o desvio pelos harmónicos da voz (precisa de 5 a 10 s de fala) e corrige devagar, até ±300 Hz. Acrescenta 2,6 ms de atraso.": {
+    "en_GB": "Corrects a mistuned SSB station from the audio alone, with any radio. Manual: you choose the Hz. Automatic: the program measures the offset from the voice harmonics (needs 5 to 10 s of speech) and corrects it slowly, up to ±300 Hz. Adds 2.6 ms of delay.",
+    "pt_PT": "Corrige uma estação SSB mal sintonizada só pelo áudio, com qualquer rádio. Manual: escolhes os Hz. Automática: o programa mede o desvio pelos harmónicos da voz (precisa de 5 a 10 s de fala) e corrige devagar, até ±300 Hz. Acrescenta 2,6 ms de atraso."
+  },
+  "Corte inferior após o filtro neural, com transição suave de 100 Hz. Zero desativa o corte inferior. Não recupera frequências removidas pela rede.": {
+    "en_GB": "Low cut after the neural filter, with a smooth 100 Hz transition. Zero turns the low cut off. Does not bring back frequencies removed by the network.",
+    "pt_PT": "Corte inferior após o filtro neural, com transição suave de 100 Hz. Zero desativa o corte inferior. Não recupera frequências removidas pela rede."
+  },
+  "Corte superior após o filtro neural, com transição de 100 Hz. Abrir a banda permite passar mais conteúdo já existente; não alarga o treino da rede. Amostragem interna 16 kHz.": {
+    "en_GB": "High cut after the neural filter, with a 100 Hz transition. Opening the band lets more existing content through; it does not widen the network training. Internal sampling 16 kHz.",
+    "pt_PT": "Corte superior após o filtro neural, com transição de 100 Hz. Abrir a banda permite passar mais conteúdo já existente; não alarga o treino da rede. Amostragem interna 16 kHz."
+  },
+  "Duração de cada corte. 0 = medida automaticamente em cada estalido (o filtro do rádio estica-os para 1 a 8 ms).": {
+    "en_GB": "Length of each cut. 0 = measured automatically on each click (the radio filter stretches them to 1 to 8 ms).",
+    "pt_PT": "Duração de cada corte. 0 = medida automaticamente em cada estalido (o filtro do rádio estica-os para 1 a 8 ms)."
+  },
+  "Duração máxima de áudio efetivamente gravado. A pausa não conta. Ao atingir o limite, os ficheiros são finalizados e a receção continua.": {
+    "en_GB": "Maximum length of audio actually recorded. Pauses do not count. When the limit is reached, the files are finished and reception continues.",
+    "pt_PT": "Duração máxima de áudio efetivamente gravado. A pausa não conta. Ao atingir o limite, os ficheiros são finalizados e a receção continua."
+  },
+  "Escolher estéreo real ou a média mono (L+R)/2. A escolha não altera o processamento recebido.": {
+    "en_GB": "Choose true stereo or the mono average (L+R)/2. The choice does not change the processing.",
+    "pt_PT": "Escolher estéreo real ou a média mono (L+R)/2. A escolha não altera o processamento recebido."
+  },
+  "Escolher o clássico integrado, o pequeno ou grande modernos incluídos, ou um ficheiro externo compatível. Todos usam 30 ms declarados para manter a troca alinhada. O carregamento é preparado em segundo plano; a troca usa transição sem reabrir os dispositivos. O modelo anterior mantém-se se o ficheiro não for compatível.": {
+    "en_GB": "Choose the built-in classic model, the small or large modern models, or a compatible external file. All declare 30 ms to keep switching aligned. Loading is prepared in the background; switching uses a crossfade without reopening the devices. The previous model stays if the file is not compatible.",
+    "pt_PT": "Escolher o clássico integrado, o pequeno ou grande modernos incluídos, ou um ficheiro externo compatível. Todos usam 30 ms declarados para manter a troca alinhada. O carregamento é preparado em segundo plano; a troca usa transição sem reabrir os dispositivos. O modelo anterior mantém-se se o ficheiro não for compatível."
+  },
+  "Esquecimento do notch automático. Mais alto larga mais depressa uma portadora que desapareceu.": {
+    "en_GB": "Forgetting rate of the automatic notch. Higher lets go of a carrier that has disappeared more quickly.",
+    "pt_PT": "Esquecimento do notch automático. Mais alto larga mais depressa uma portadora que desapareceu."
+  },
+  "Este é o NR2+: o NR2 do Thetis com duas passagens. A segunda limpa o ruído que a primeira deixa nas pausas. Em \"NR2+ · 2.ª passagem\" escolhes a intensidade; 0 % desliga-a e fica o NR2 original.": {
+    "en_GB": "This is NR2+: the Thetis NR2 with two passes. The second pass cleans the noise the first leaves in the pauses. Set its strength in \"NR2+ · 2nd pass\"; 0 % turns it off and leaves the original NR2.",
+    "pt_PT": "Este é o NR2+: o NR2 do Thetis com duas passagens. A segunda limpa o ruído que a primeira deixa nas pausas. Em \"NR2+ · 2.ª passagem\" escolhes a intensidade; 0 % desliga-a e fica o NR2 original."
+  },
+  "Experimental: suaviza o logaritmo do ganho entre três bins vizinhos, apenas em zonas pouco suprimidas. Zero desativa. Não é a suavização temporal Attack/Release.": {
+    "en_GB": "Experimental: smooths the log gain across three neighbouring bins, only in lightly suppressed areas. Zero turns it off. Not the Attack/Release time smoothing.",
+    "pt_PT": "Experimental: suaviza o logaritmo do ganho entre três bins vizinhos, apenas em zonas pouco suprimidas. Zero desativa. Não é a suavização temporal Attack/Release."
+  },
+  "FLAC: qualidade sem perdas; tamanho variável conforme o áudio. O ruído pode reduzir a compressão.": {
+    "en_GB": "FLAC: lossless quality; size depends on the audio. Noise can reduce the compression.",
+    "pt_PT": "FLAC: qualidade sem perdas; tamanho variável conforme o áudio. O ruído pode reduzir a compressão."
+  },
+  "Frequência do notch manual 1. 0 = desligado.": {
+    "en_GB": "Frequency of manual notch 1. 0 = off.",
+    "pt_PT": "Frequência do notch manual 1. 0 = desligado."
+  },
+  "Frequência do notch manual 2. 0 = desligado.": {
+    "en_GB": "Frequency of manual notch 2. 0 = off.",
+    "pt_PT": "Frequência do notch manual 2. 0 = desligado."
+  },
+  "Frequência do notch manual 3. 0 = desligado.": {
+    "en_GB": "Frequency of manual notch 3. 0 = off.",
+    "pt_PT": "Frequência do notch manual 3. 0 = desligado."
+  },
+  "Frequência do notch manual 4. 0 = desligado.": {
+    "en_GB": "Frequency of manual notch 4. 0 = off.",
+    "pt_PT": "Frequência do notch manual 4. 0 = desligado."
+  },
+  "Frequência onde começa a proteção adicional dos agudos; aumenta suavemente durante os 1200 Hz seguintes.": {
+    "en_GB": "Frequency where the extra treble protection starts; it rises smoothly over the next 1200 Hz.",
+    "pt_PT": "Frequência onde começa a proteção adicional dos agudos; aumenta suavemente durante os 1200 Hz seguintes."
+  },
+  "Ganho constante no modo Fixed. Não regula automaticamente o nível; valores elevados podem causar clipping e amplificar ruído.": {
+    "en_GB": "Constant gain in Fixed mode. Does not regulate the level automatically; high values can cause clipping and amplify noise.",
+    "pt_PT": "Ganho constante no modo Fixed. Não regula automaticamente o nível; valores elevados podem causar clipping e amplificar ruído."
+  },
+  "Ganho máximo AGC real, em dB, nos modos Fast, Slow e Auto. Corresponde a max_gain=10^(dB/20) do WDSP. Valores altos amplificam também ruído; o modo Manual mantém o limite anterior.": {
+    "en_GB": "Real AGC maximum gain, in dB, in Fast, Slow and Auto modes. Corresponds to WDSP max_gain=10^(dB/20). High values also amplify noise; Manual mode keeps the previous limit.",
+    "pt_PT": "Ganho máximo AGC real, em dB, nos modos Fast, Slow e Auto. Corresponde a max_gain=10^(dB/20) do WDSP. Valores altos amplificam também ruído; o modo Manual mantém o limite anterior."
+  },
+  "Hz a deslocar o áudio. Positivo sobe a voz (fica mais aguda), negativo desce. Usa quando a voz soa a pato (aguda demais) ou abafada (grave demais).": {
+    "en_GB": "Hz to shift the audio. Positive raises the voice (higher pitch), negative lowers it. Use it when the voice sounds like Donald Duck (too high) or muffled (too low).",
+    "pt_PT": "Hz a deslocar o áudio. Positivo sobe a voz (fica mais aguda), negativo desce. Usa quando a voz soa a pato (aguda demais) ou abafada (grave demais)."
+  },
+  "IN grava antes do ganho manual; OUT grava o áudio efetivamente enviado ao dispositivo, depois do processamento e ganho. Ambos usam o mesmo identificador de data/hora, sem alinhamento de round-trip.": {
+    "en_GB": "IN records before the manual gain; OUT records the audio actually sent to the device, after processing and gain. Both use the same date/time stamp, without round-trip alignment.",
+    "pt_PT": "IN grava antes do ganho manual; OUT grava o áudio efetivamente enviado ao dispositivo, depois do processamento e ganho. Ambos usam o mesmo identificador de data/hora, sem alinhamento de round-trip."
+  },
+  "Inclinação da curva de ganho, com a conversão usada no WCPAGC/Thetis. Zero faz compressão de nível mais firme; valores maiores deixam variar mais o nível.": {
+    "en_GB": "Slope of the gain curve, with the conversion used in WCPAGC/Thetis. Zero gives firmer level compression; larger values let the level vary more.",
+    "pt_PT": "Inclinação da curva de ganho, com a conversão usada no WCPAGC/Thetis. Zero faz compressão de nível mais firme; valores maiores deixam variar mais o nível."
+  },
+  "Janela do segundo NR2. 1024 limpa mais as pausas e acrescenta menos atraso; 4096 é mais suave na voz mas acrescenta 80 ms.": {
+    "en_GB": "Window of the second NR2. 1024 cleans the pauses more and adds less delay; 4096 is gentler on the voice but adds 80 ms.",
+    "pt_PT": "Janela do segundo NR2. 1024 limpa mais as pausas e acrescenta menos atraso; 4096 é mais suave na voz mas acrescenta 80 ms."
+  },
+  "Largura do notch manual 1. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.": {
+    "en_GB": "Width of manual notch 1. Narrow (20–60 Hz) for carriers; wide for drifting hums.",
+    "pt_PT": "Largura do notch manual 1. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam."
+  },
+  "Largura do notch manual 2. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.": {
+    "en_GB": "Width of manual notch 2. Narrow (20–60 Hz) for carriers; wide for drifting hums.",
+    "pt_PT": "Largura do notch manual 2. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam."
+  },
+  "Largura do notch manual 3. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.": {
+    "en_GB": "Width of manual notch 3. Narrow (20–60 Hz) for carriers; wide for drifting hums.",
+    "pt_PT": "Largura do notch manual 3. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam."
+  },
+  "Largura do notch manual 4. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam.": {
+    "en_GB": "Width of manual notch 4. Narrow (20–60 Hz) for carriers; wide for drifting hums.",
+    "pt_PT": "Largura do notch manual 4. Estreito (20–60 Hz) para portadoras; largo para zumbidos que variam."
+  },
+  "Liga a correção de sintonia SSB com o método escolhido dentro do painel (Manual ou Automática).": {
+    "en_GB": "Turns on SSB tuning correction with the method chosen inside the panel (Manual or Automatic).",
+    "pt_PT": "Liga a correção de sintonia SSB com o método escolhido dentro do painel (Manual ou Automática)."
+  },
+  "Liga os notches manuais. Para pôr um, clica com o botão direito no espetro ou nas barras, na frequência do assobio.": {
+    "en_GB": "Turns on the manual notches. To place one, right-click the spectrum or the bars at the whistle frequency.",
+    "pt_PT": "Liga os notches manuais. Para pôr um, clica com o botão direito no espetro ou nas barras, na frequência do assobio."
+  },
+  "Limiar de Hang do WCPAGC em percentagem, equivalente ao slider do Thetis. Atua quando o modo usa Hang.": {
+    "en_GB": "WCPAGC Hang threshold in percent, equivalent to the Thetis slider. Acts when the mode uses Hang.",
+    "pt_PT": "Limiar de Hang do WCPAGC em percentagem, equivalente ao slider do Thetis. Atua quando o modo usa Hang."
+  },
+  "Limiar do aviso vermelho. O valor mostrado tem média de um segundo e atualiza quatro vezes por segundo. O aviso usa o valor instantâneo para não ocultar aumentos.": {
+    "en_GB": "Threshold of the red warning. The value shown is a one-second average updated four times per second. The warning uses the instantaneous value so increases are not hidden.",
+    "pt_PT": "Limiar do aviso vermelho. O valor mostrado tem média de um segundo e atualiza quatro vezes por segundo. O aviso usa o valor instantâneo para não ocultar aumentos."
+  },
+  "Limite personalizado de gravação, em minutos. Os presets de 10 min/30 min/1 h/2 h não usam este campo.": {
+    "en_GB": "Custom recording limit, in minutes. The 10 min/30 min/1 h/2 h presets do not use this field.",
+    "pt_PT": "Limite personalizado de gravação, em minutos. Os presets de 10 min/30 min/1 h/2 h não usam este campo."
+  },
+  "Mantém os máximos do espectro da entrada, independentemente da saída. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras.": {
+    "en_GB": "Holds the input spectrum peaks, independently of the output. Turning it off resets the Peak. Available in FFT, AF Panadapter and bars.",
+    "pt_PT": "Mantém os máximos do espectro da entrada, independentemente da saída. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras."
+  },
+  "Mantém os máximos do espectro da saída, independentemente da entrada. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras.": {
+    "en_GB": "Holds the output spectrum peaks, independently of the input. Turning it off resets the Peak. Available in FFT, AF Panadapter and bars.",
+    "pt_PT": "Mantém os máximos do espectro da saída, independentemente da entrada. Desativar reinicia o Peak. Disponível em FFT, Panadapter AF e barras."
+  },
+  "Manual mantém as afinações anteriores. Fast usa recuperação 50 ms; Slow 500 ms e hang original WDSP. Auto adapta a recuperação pelo nível acima do ruído, de 150 a 1500 ms; é uma extensão da aplicação.": {
+    "en_GB": "Manual keeps the previous settings. Fast uses 50 ms recovery; Slow 500 ms and the original WDSP hang. Auto adapts the recovery to the level above noise, from 150 to 1500 ms; this is an extension of this program.",
+    "pt_PT": "Manual mantém as afinações anteriores. Fast usa recuperação 50 ms; Slow 500 ms e hang original WDSP. Auto adapta a recuperação pelo nível acima do ruído, de 150 a 1500 ms; é uma extensão da aplicação."
+  },
+  "Mistura entre o som filtrado (100%) e o original (0%), alinhados no tempo e por isso sem eco. Entre 80 e 95% costuma devolver naturalidade em sinais médios e fortes.": {
+    "en_GB": "Mix between the filtered sound (100%) and the original (0%), time-aligned so there is no echo. Between 80 and 95% usually brings back a natural sound on medium and strong signals.",
+    "pt_PT": "Mistura entre o som filtrado (100%) e o original (0%), alinhados no tempo e por isso sem eco. Entre 80 e 95% costuma devolver naturalidade em sinais médios e fortes."
+  },
+  "Mostra os controlos do NR5+ que mudam pouco o som: Max Gain, Alpha, Knee, Tau, Smooth e Suavização espectral. Os valores continuam a ser usados mesmo escondidos.": {
+    "en_GB": "Shows the NR5+ controls that change the sound little: Max Gain, Alpha, Knee, Tau, Smooth and Spectral smoothing. Their values are still used when hidden.",
+    "pt_PT": "Mostra os controlos do NR5+ que mudam pouco o som: Max Gain, Alpha, Knee, Tau, Smooth e Suavização espectral. Os valores continuam a ser usados mesmo escondidos."
+  },
+  "NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Cada fonte encontrada ou perdida aparece na lista.": {
+    "en_GB": "Noise blanker that learns the rhythm of repetitive clicks (electric fences, sparks, switching supplies), predicts the next one and cuts only that instant, filling it with the continuation of the sound. No delay. Every source found or lost appears in the list.",
+    "pt_PT": "NB que aprende o ritmo dos estalidos repetitivos (cercas elétricas, faíscas, fontes comutadas), prevê o próximo e corta só esse instante, preenchendo com a continuação do som. Sem atraso. Cada fonte encontrada ou perdida aparece na lista."
+  },
+  "NR2+: passa o áudio por um segundo NR2 depois do primeiro. As pausas ficam muito mais silenciosas (−63 dBFS em vez de −47 na tua gravação). 0 = NR2 original. Valores altos podem tornar a voz mais \"aguada\" em sinais fracos; aí usa o NR5+ ou o AUTO.": {
+    "en_GB": "NR2+: runs the audio through a second NR2 after the first. Pauses become much quieter (−63 dBFS instead of −47 in a test recording). 0 = original NR2. High values can make the voice sound \"watery\" on weak signals; use NR5+ or AUTO there.",
+    "pt_PT": "NR2+: passa o áudio por um segundo NR2 depois do primeiro. As pausas ficam muito mais silenciosas (−63 dBFS em vez de −47 na tua gravação). 0 = NR2 original. Valores altos podem tornar a voz mais \"aguada\" em sinais fracos; aí usa o NR5+ ou o AUTO."
+  },
+  "NR3: clássico, pequeno/grande modernos e ficheiro externo disponíveis. Troca durante o áudio a 48 kHz.": {
+    "en_GB": "NR3: classic, small/large modern and external file available. Switches while audio runs at 48 kHz.",
+    "pt_PT": "NR3: clássico, pequeno/grande modernos e ficheiro externo disponíveis. Troca durante o áudio a 48 kHz."
+  },
+  "Nas gravações individuais: preservar L/R em estéreo ou guardar a média mono. No ficheiro estéreo IN/OUT, o programa força dois canais: entrada mono no esquerdo e saída mono no direito.": {
+    "en_GB": "For single recordings: keep L/R in stereo or save the mono average. In the stereo IN/OUT file the program forces two channels: mono input on the left and mono output on the right.",
+    "pt_PT": "Nas gravações individuais: preservar L/R em estéreo ou guardar a média mono. No ficheiro estéreo IN/OUT, o programa força dois canais: entrada mono no esquerdo e saída mono no direito."
+  },
+  "Nos dois ficheiros IN/OUT ou no estéreo IN/OUT: associa a saída à entrada pela identidade da amostra e compensa o atraso declarado pelos DSP. A espera nas filas fica compensada sem introduzir mais atraso na escuta. Não é uma medição física do rádio ou dos drivers; mudanças de NR e filtros de fase variável podem deixar diferenças transitórias.": {
+    "en_GB": "In the two IN/OUT files or the stereo IN/OUT file: matches output to input by sample identity and compensates the delay declared by the DSP. Queue waiting is compensated without adding listening delay. This is not a physical measurement of the radio or drivers; NR changes and variable-phase filters can leave short differences.",
+    "pt_PT": "Nos dois ficheiros IN/OUT ou no estéreo IN/OUT: associa a saída à entrada pela identidade da amostra e compensa o atraso declarado pelos DSP. A espera nas filas fica compensada sem introduzir mais atraso na escuta. Não é uma medição física do rádio ou dos drivers; mudanças de NR e filtros de fase variável podem deixar diferenças transitórias."
+  },
+  "Notch automático do WDSP (ANF), o mesmo do Thetis. Segue sozinho portadoras e assobios estáveis e tira-os antes dos filtros. Pode deixar a voz um pouco mais oca: liga só quando houver portadoras.": {
+    "en_GB": "WDSP automatic notch (ANF), the same as in Thetis. It follows steady carriers and whistles by itself and removes them before the filters. It can make the voice slightly hollow: turn it on only when there are carriers.",
+    "pt_PT": "Notch automático do WDSP (ANF), o mesmo do Thetis. Segue sozinho portadoras e assobios estáveis e tira-os antes dos filtros. Pode deixar a voz um pouco mais oca: liga só quando houver portadoras."
+  },
+  "Não há espaço livre suficiente para gravar.\n\nLivre: %1 MB · reserva pedida: %2 MB.\nLiberta espaço ou baixa a reserva em Definições → Gravação.": {
+    "en_GB": "Not enough free space to record.\n\nFree: %1 MB · requested reserve: %2 MB.\nFree some space or lower the reserve in Settings → Recording.",
+    "pt_PT": "Não há espaço livre suficiente para gravar.\n\nLivre: %1 MB · reserva pedida: %2 MB.\nLiberta espaço ou baixa a reserva em Definições → Gravação."
+  },
+  "Nível inferior da escala de cores do waterfall em modo manual. Deve ser menor que o limite superior.": {
+    "en_GB": "Lower level of the waterfall colour scale in manual mode. Must be lower than the upper limit.",
+    "pt_PT": "Nível inferior da escala de cores do waterfall em modo manual. Deve ser menor que o limite superior."
+  },
+  "Nível superior da escala de cores do waterfall em modo manual. Os picos acima usam a cor mais intensa.": {
+    "en_GB": "Upper level of the waterfall colour scale in manual mode. Peaks above it use the strongest colour.",
+    "pt_PT": "Nível superior da escala de cores do waterfall em modo manual. Os picos acima usam a cor mais intensa."
+  },
+  "O NR5+ é o NR5 do Thetis melhorado: a rede é a mesma, com mais controlos. Mais preservação, menos efeito ou mais equalização pode subir o ruído residual.": {
+    "en_GB": "NR5+ is the Thetis NR5 improved: the same network with more controls. More preservation, less effect or more equalisation can raise the residual noise.",
+    "pt_PT": "O NR5+ é o NR5 do Thetis melhorado: a rede é a mesma, com mais controlos. Mais preservação, menos efeito ou mais equalização pode subir o ruído residual."
+  },
+  "O Windows está a bloquear o microfone para as aplicações de ambiente de trabalho. Essa permissão também vale para cabos virtuais e entradas de linha.\n\nAtiva em Definições → Privacidade e segurança → Microfone → \"Permitir que as aplicações de ambiente de trabalho acedam ao microfone\".\n\nDetalhe: ": {
+    "en_GB": "Windows is blocking the microphone for desktop apps. This permission also applies to virtual cables and line inputs.\n\nTurn it on in Settings → Privacy & security → Microphone → \"Let desktop apps access your microphone\".\n\nDetail: ",
+    "pt_PT": "O Windows está a bloquear o microfone para as aplicações de ambiente de trabalho. Essa permissão também vale para cabos virtuais e entradas de linha.\n\nAtiva em Definições → Privacidade e segurança → Microfone → \"Permitir que as aplicações de ambiente de trabalho acedam ao microfone\".\n\nDetalhe: "
+  },
+  "Paleta do waterfall/histórico. Personalizada usa as cores de fundo e picos guardadas no perfil. As restantes paletas mantêm essas escolhas disponíveis para regressar a Personalizada.": {
+    "en_GB": "Waterfall/history palette. Custom uses the background and peak colours saved in the profile. The other palettes keep those choices available to return to Custom.",
+    "pt_PT": "Paleta do waterfall/histórico. Personalizada usa as cores de fundo e picos guardadas no perfil. As restantes paletas mantêm essas escolhas disponíveis para regressar a Personalizada."
+  },
+  "Parar a gravação se o espaço livre do volume ficar abaixo desta percentagem. Consulta no início e a cada dois segundos, fora dos callbacks. A receção continua.": {
+    "en_GB": "Stop recording if the free space on the drive falls below this percentage. Checked at the start and every two seconds, outside the audio callbacks. Reception continues.",
+    "pt_PT": "Parar a gravação se o espaço livre do volume ficar abaixo desta percentagem. Consulta no início e a cada dois segundos, fora dos callbacks. A receção continua."
+  },
+  "Pasta relativa dentro da aplicação. As gravações recebem prefixos IN_ e OUT_ e data/hora partilhadas. A pausa continua nos mesmos ficheiros.": {
+    "en_GB": "Folder relative to the program. Recordings get IN_ and OUT_ prefixes and a shared date/time. Pause continues in the same files.",
+    "pt_PT": "Pasta relativa dentro da aplicação. As gravações recebem prefixos IN_ e OUT_ e data/hora partilhadas. A pausa continua nos mesmos ficheiros."
+  },
+  "Precisão de WAV e FLAC. 24 bits usam mais espaço que 16 bits e preservam maior resolução de amplitude. Ambos os formatos são sem perdas relativamente às amostras quantizadas; não são WAV de vírgula flutuante.": {
+    "en_GB": "Precision of WAV and FLAC. 24 bits use more space than 16 bits and keep more amplitude resolution. Both formats are lossless relative to the quantised samples; they are not floating-point WAV.",
+    "pt_PT": "Precisão de WAV e FLAC. 24 bits usam mais espaço que 16 bits e preservam maior resolução de amplitude. Ambos os formatos são sem perdas relativamente às amostras quantizadas; não são WAV de vírgula flutuante."
+  },
+  "Preservação adicional nas zonas de agudos pouco atenuadas pela rede. Mantém a fase processada e não mistura o original. Pode aumentar ruído residual.": {
+    "en_GB": "Extra preservation in treble areas the network attenuates little. Keeps the processed phase and does not mix in the original. Can increase residual noise.",
+    "pt_PT": "Preservação adicional nas zonas de agudos pouco atenuadas pela rede. Mantém a fase processada e não mistura o original. Pode aumentar ruído residual."
+  },
+  "Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som.": {
+    "en_GB": "Looks for clicks that repeat with a steady rhythm (electric fences, sparks, switching supplies: 0.7 to 66 per second), predicts the next one and cuts only that instant, filling the gap with the continuation of the sound.",
+    "pt_PT": "Procura estalidos que se repetem com ritmo certo (cercas elétricas, faíscas, fontes comutadas: de 0,7 a 66 por segundo), prevê o próximo e corta só esse instante, preenchendo o buraco com a continuação do som."
+  },
+  "Quantos dB um estalido tem de estar acima do som normal para contar. Mais baixo apanha estalidos fracos, mas pode confundir-se com a voz.": {
+    "en_GB": "How many dB a click must be above the normal sound to count. Lower catches weak clicks but can be confused with the voice.",
+    "pt_PT": "Quantos dB um estalido tem de estar acima do som normal para contar. Mais baixo apanha estalidos fracos, mas pode confundir-se com a voz."
+  },
+  "Relative path of the imported RNNoise model. Aceita modelos clássicos ou binários modernos com a arquitetura validada. O ficheiro é copiado para models dentro da pasta portable.": {
+    "en_GB": "Relative path of the imported RNNoise model. Accepts classic models or modern binaries with the validated architecture. The file is copied to the models folder inside the program folder.",
+    "pt_PT": "Caminho relativo do modelo RNNoise importado. Aceita modelos clássicos ou binários modernos com a arquitetura validada. O ficheiro é copiado para models dentro da pasta do programa."
+  },
+  "Reserva mínima de espaço livre, em MB binários. A gravação pára se faltar esta reserva OU a reserva percentual. Falhas de escrita inesperadas também são detetadas.": {
+    "en_GB": "Minimum free space reserve, in binary MB. Recording stops if this reserve OR the percentage reserve is missing. Unexpected write failures are also detected.",
+    "pt_PT": "Reserva mínima de espaço livre, em MB binários. A gravação pára se faltar esta reserva OU a reserva percentual. Falhas de escrita inesperadas também são detetadas."
+  },
+  "Resposta rápida do normalizador interno quando a energia sobe. Zero usa a média original Tau. Atua nas características da rede, não é ganho de saída nem compressor de áudio.": {
+    "en_GB": "Fast response of the internal normaliser when energy rises. Zero uses the original Tau average. Acts on the network features; it is not output gain or an audio compressor.",
+    "pt_PT": "Resposta rápida do normalizador interno quando a energia sobe. Zero usa a média original Tau. Atua nas características da rede, não é ganho de saída nem compressor de áudio."
+  },
+  "Selected frequency range applies in full to EACH monitor, from 1 to 10 kHz, limited by Nyquist. Diagnostic Nyquist shows the full sampled band.": {
+    "en_GB": "Selected frequency range applies in full to EACH monitor, from 1 to 10 kHz, limited by Nyquist. Diagnostic Nyquist shows the full sampled band.",
+    "pt_PT": "A largura escolhida aplica-se inteira a CADA monitor, de 1 a 10 kHz, limitada por Nyquist. O modo de diagnóstico Nyquist mostra a banda amostrada completa."
+  },
+  "Só IN: áudio antes do ganho. Só OUT: áudio enviado ao dispositivo. Dois ficheiros: IN e OUT separados, com data/hora emparelhada; podem usar compensação de atraso. Estéreo IN/OUT: entrada mono à esquerda e saída mono à direita, num só ficheiro.": {
+    "en_GB": "IN only: audio before the gain. OUT only: audio sent to the device. Two files: separate IN and OUT with matching date/time; can use delay compensation. Stereo IN/OUT: mono input on the left and mono output on the right, in a single file.",
+    "pt_PT": "Só IN: áudio antes do ganho. Só OUT: áudio enviado ao dispositivo. Dois ficheiros: IN e OUT separados, com data/hora emparelhada; podem usar compensação de atraso. Estéreo IN/OUT: entrada mono à esquerda e saída mono à direita, num só ficheiro."
+  },
+  "Só preserva zonas que a rede atenua menos do que este valor. Abaixo desse ganho continua a redução original. Não é uma medição de SNR nem uma deteção garantida de voz.": {
+    "en_GB": "Only preserves areas the network attenuates less than this value. Below that gain the original reduction continues. It is not an SNR measurement nor a guaranteed voice detection.",
+    "pt_PT": "Só preserva zonas que a rede atenua menos do que este valor. Abaixo desse ganho continua a redução original. Não é uma medição de SNR nem uma deteção garantida de voz."
+  },
+  "Tempo de esquecimento da rede neural. Sem esquecimento (0, igual ao Thetis) o ruído residual vai subindo com o uso e só baixa ao trocar de filtro. Valores baixos limpam mais; 3 s é o ponto de partida.": {
+    "en_GB": "Forgetting time of the neural network. Without forgetting (0, as in Thetis) the residual noise creeps up with use and only drops when you switch filters. Low values clean more; 3 s is the starting point.",
+    "pt_PT": "Tempo de esquecimento da rede neural. Sem esquecimento (0, igual ao Thetis) o ruído residual vai subindo com o uso e só baixa ao trocar de filtro. Valores baixos limpam mais; 3 s é o ponto de partida."
+  },
+  "Tempo de retenção antes da recuperação, ajustável em Manual/Custom. Long usa 2000 ms; Slow 1000 ms; Medium/Fast/Auto não usam Hang.": {
+    "en_GB": "Hold time before recovery, adjustable in Manual/Custom. Long uses 2000 ms; Slow 1000 ms; Medium/Fast/Auto do not use Hang.",
+    "pt_PT": "Tempo de retenção antes da recuperação, ajustável em Manual/Custom. Long usa 2000 ms; Slow 1000 ms; Medium/Fast/Auto não usam Hang."
+  },
+  "Tempo de retenção da atenuação antes de recuperar o volume. Não mantém ganho positivo sobre o ruído nas pausas. Zero preserva o comportamento anterior.": {
+    "en_GB": "Hold time of the attenuation before the volume recovers. Does not keep positive gain on the noise in pauses. Zero keeps the previous behaviour.",
+    "pt_PT": "Tempo de retenção da atenuação antes de recuperar o volume. Não mantém ganho positivo sobre o ruído nas pausas. Zero preserva o comportamento anterior."
+  },
+  "Textura apenas do fundo da interface; não altera os gráficos nem o áudio. Os materiais integrados são desenhados pelo programa.": {
+    "en_GB": "Texture of the interface background only; does not change the graphs or the audio. The built-in materials are drawn by the program.",
+    "pt_PT": "Textura apenas do fundo da interface; não altera os gráficos nem o áudio. Os materiais integrados são desenhados pelo programa."
+  },
+  "Usa o filtro de sinal forte quando a voz está este número de dB acima do ruído. Mede a relação sinal/ruído do áudio, por isso não depende do volume. Baixar se o NR5 distorcer antes da troca; subir para ficar mais tempo no NR5/NR5+.": {
+    "en_GB": "Uses the strong-signal filter when the voice is this many dB above the noise. It measures the signal-to-noise ratio of the audio, so it does not depend on the volume. Lower it if NR5 distorts before the switch; raise it to stay longer on NR5/NR5+.",
+    "pt_PT": "Usa o filtro de sinal forte quando a voz está este número de dB acima do ruído. Mede a relação sinal/ruído do áudio, por isso não depende do volume. Baixar se o NR5 distorcer antes da troca; subir para ficar mais tempo no NR5/NR5+."
+  },
+  "Velocidade de adaptação do notch automático. Mais alto segue mais depressa portadoras que mudam de frequência.": {
+    "en_GB": "Adaptation speed of the automatic notch. Higher follows carriers that change frequency more quickly.",
+    "pt_PT": "Velocidade de adaptação do notch automático. Mais alto segue mais depressa portadoras que mudam de frequência."
+  },
+  "Velocidade de deslocamento do waterfall e histórico do Panadapter, em linhas por segundo. Acima da frequência de atualização, linhas repetidas mantêm a escala temporal; não aumentam a resolução temporal da FFT nem alteram a latência do áudio.": {
+    "en_GB": "Scroll speed of the waterfall and Panadapter history, in lines per second. Above the refresh rate, repeated lines keep the time scale; they do not increase the FFT time resolution or change the audio latency.",
+    "pt_PT": "Velocidade de deslocamento do waterfall e histórico do Panadapter, em linhas por segundo. Acima da frequência de atualização, linhas repetidas mantêm a escala temporal; não aumentam a resolução temporal da FFT nem alteram a latência do áudio."
+  },
+  "Visual amplitude magnification for oscilloscope and envelope only. Audio samples and spectral bandwidth are unchanged.": {
+    "en_GB": "Visual amplitude magnification for oscilloscope and envelope only. Audio samples and spectral bandwidth are unchanged.",
+    "pt_PT": "Ampliação visual da amplitude, só no osciloscópio e no envelope. As amostras de áudio e a largura espectral não mudam."
+  },
+  "WASAPI exclusivo opcional. Pode reduzir o buffering quando o dispositivo suporta o formato. Não elimina o atraso dos NR e pode impedir outros programas de abrir o dispositivo; alguns VAC não o suportam.": {
+    "en_GB": "Optional WASAPI exclusive. Can reduce buffering when the device supports the format. Does not remove the NR delay and can stop other programs from opening the device; some virtual cables do not support it.",
+    "pt_PT": "WASAPI exclusivo opcional. Pode reduzir o buffering quando o dispositivo suporta o formato. Não elimina o atraso dos NR e pode impedir outros programas de abrir o dispositivo; alguns VAC não o suportam."
+  },
+  "WASAPI exclusivo: pode reduzir a latência se o dispositivo suportar o formato. Pode impedir outras aplicações de usar o mesmo dispositivo; VAC pode não suportar.": {
+    "en_GB": "WASAPI exclusive: can reduce latency if the device supports the format. Can stop other programs from using the same device; virtual cables may not support it.",
+    "pt_PT": "WASAPI exclusivo: pode reduzir a latência se o dispositivo suportar o formato. Pode impedir outras aplicações de usar o mesmo dispositivo; VAC pode não suportar."
+  },
+  "WAV PCM 16 ou 24 bits sem compressão. Usa a taxa do motor. Não requer codecs externos. O limite RIFF é 4 GiB por ficheiro.": {
+    "en_GB": "Uncompressed 16 or 24-bit WAV PCM. Uses the engine sample rate. Needs no external codecs. The RIFF limit is 4 GiB per file.",
+    "pt_PT": "WAV PCM 16 ou 24 bits sem compressão. Usa a taxa do motor. Não requer codecs externos. O limite RIFF é 4 GiB por ficheiro."
+  },
+  "WAV PCM e FLAC preservam as amostras quantizadas, sem perdas. MP3 reduz muito o tamanho com perda de informação e alguns leitores expõem um pequeno atraso/enchimento próprio do codec; ambos os canais do estéreo partilham esse atraso. pode esconder ou criar pequenos artefactos, por isso use WAV/FLAC para avaliar os NR. WAV e MP3 têm compatibilidade ampla; FLAC é suportado por leitores atuais, mas pode faltar em leitores antigos.": {
+    "en_GB": "WAV PCM and FLAC keep the quantised samples without loss. MP3 greatly reduces size with loss of information, and some players show a small codec delay/padding; both stereo channels share that delay. MP3 can hide or create small artefacts, so use WAV/FLAC to evaluate the NR. WAV and MP3 are widely compatible; FLAC is supported by current players but may be missing from old ones.",
+    "pt_PT": "WAV PCM e FLAC preservam as amostras quantizadas, sem perdas. MP3 reduz muito o tamanho com perda de informação e alguns leitores expõem um pequeno atraso/enchimento próprio do codec; ambos os canais do estéreo partilham esse atraso. pode esconder ou criar pequenos artefactos, por isso use WAV/FLAC para avaliar os NR. WAV e MP3 têm compatibilidade ampla; FLAC é suportado por leitores atuais, mas pode faltar em leitores antigos."
+  },
+  "WAV e FLAC preservam as amostras quantizadas. MP3 grava comprimido a 48 kHz; o bitrate é o total por ficheiro, partilhado pelos canais. Dois ficheiros duplicam aproximadamente o espaço. No estéreo IN/OUT, cada tap é convertido para mono. A compensação usa identidades de amostras e atraso declarado pelos DSP: não mede o rádio ou o hardware por loopback e pode deixar diferenças transitórias nas mudanças de NR. Pausa retoma os mesmos ficheiros. Disco verificado a cada 2 s; WAV limitado a 4 GiB por ficheiro.": {
+    "en_GB": "WAV and FLAC keep the quantised samples. MP3 records compressed at 48 kHz; the bitrate is the total per file, shared by the channels. Two files roughly double the space. In stereo IN/OUT each tap is converted to mono. Compensation uses sample identities and the delay declared by the DSP: it does not measure the radio or hardware by loopback and can leave short differences when NR changes. Pause resumes the same files. Disk checked every 2 s; WAV limited to 4 GiB per file.",
+    "pt_PT": "WAV e FLAC preservam as amostras quantizadas. MP3 grava comprimido a 48 kHz; o bitrate é o total por ficheiro, partilhado pelos canais. Dois ficheiros duplicam aproximadamente o espaço. No estéreo IN/OUT, cada tap é convertido para mono. A compensação usa identidades de amostras e atraso declarado pelos DSP: não mede o rádio ou o hardware por loopback e pode deixar diferenças transitórias nas mudanças de NR. Pausa retoma os mesmos ficheiros. Disco verificado a cada 2 s; WAV limitado a 4 GiB por ficheiro."
+  },
+  "Pausa": {
+    "en_GB": "Pause",
+    "fr_FR": "Pause",
+    "es_ES": "Pausa",
+    "de_DE": "Pause",
+    "it_IT": "Pausa",
+    "nl_NL": "Pauze",
+    "pl_PL": "Pauza",
+    "pt_PT": "Pausa"
+  },
+  "Continuar": {
+    "en_GB": "Resume",
+    "fr_FR": "Reprendre",
+    "es_ES": "Continuar",
+    "de_DE": "Fortsetzen",
+    "it_IT": "Riprendi",
+    "nl_NL": "Hervatten",
+    "pl_PL": "Wznów",
+    "pt_PT": "Continuar"
   }
 }
