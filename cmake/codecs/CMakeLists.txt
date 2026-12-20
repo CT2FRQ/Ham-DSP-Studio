@@ -1,0 +1,25 @@
+set(BUILD_SHARED_LIBS ON CACHE BOOL "" FORCE)
+set(BUILD_CXXLIBS OFF CACHE BOOL "" FORCE)
+set(BUILD_PROGRAMS ON CACHE BOOL "" FORCE)
+set(BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(BUILD_TESTING OFF CACHE BOOL "" FORCE)
+set(INSTALL_MANPAGES OFF CACHE BOOL "" FORCE)
+set(BUILD_DOCS OFF CACHE BOOL "" FORCE)
+set(WITH_OGG OFF CACHE BOOL "" FORCE)
+set(ENABLE_MULTITHREADING OFF CACHE BOOL "" FORCE)
+add_subdirectory(${CMAKE_SOURCE_DIR}/external/flac-1.5.0 ${CMAKE_BINARY_DIR}/flac)
+set(LAME_ROOT ${CMAKE_SOURCE_DIR}/external/lame-3.100)
+file(GLOB LAME_FILES ${LAME_ROOT}/libmp3lame/*.c)
+list(FILTER LAME_FILES EXCLUDE REGEX "/fft\\.c$")
+add_library(NRMP3 SHARED ${LAME_FILES} ${CMAKE_SOURCE_DIR}/src/lame_fft_clean.c ${LAME_ROOT}/libmp3lame/vector/xmm_quantize_sub.c)
+target_include_directories(NRMP3 PRIVATE ${LAME_ROOT} ${LAME_ROOT}/include ${LAME_ROOT}/mpglib ${LAME_ROOT}/libmp3lame)
+if(MSVC)
+ target_compile_options(NRMP3 PRIVATE /FI${LAME_ROOT}/configMS.h /wd4244 /wd4267 /wd4996)
+ target_compile_definitions(NRMP3 PRIVATE _CRT_SECURE_NO_WARNINGS)
+endif()
+set_target_properties(NRMP3 PROPERTIES WINDOWS_EXPORT_ALL_SYMBOLS ON OUTPUT_NAME NRMP3)
+add_custom_target(RecordingCodecs ALL
+ COMMAND ${CMAKE_COMMAND} -E make_directory ${NR_RUNTIME_DIR}
+ COMMAND ${CMAKE_COMMAND} -E copy_if_different $<TARGET_FILE:FLAC> ${NR_RUNTIME_DIR}/FLAC.dll
+ COMMAND ${CMAKE_COMMAND} -E copy_if_different $<TARGET_FILE:NRMP3> ${NR_RUNTIME_DIR}/NRMP3.dll
+ DEPENDS FLAC NRMP3)

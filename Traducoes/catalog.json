@@ -1,0 +1,2462 @@
+{
+  "Settings": {
+    "en_GB": "Settings",
+    "pt_PT": "Definições",
+    "fr_FR": "Paramètres",
+    "es_ES": "Ajustes",
+    "de_DE": "Einstellungen",
+    "it_IT": "Impostazioni",
+    "nl_NL": "Instellingen",
+    "pl_PL": "Ustawienia"
+  },
+  "General": {
+    "en_GB": "General",
+    "pt_PT": "Geral",
+    "fr_FR": "Général",
+    "es_ES": "General",
+    "de_DE": "Allgemein",
+    "it_IT": "Generale",
+    "nl_NL": "Algemeen",
+    "pl_PL": "Ogólne"
+  },
+  "Appearance and colors": {
+    "en_GB": "Appearance and colors",
+    "pt_PT": "Aparência e cores",
+    "fr_FR": "Apparence et couleurs",
+    "es_ES": "Apariencia y colores",
+    "de_DE": "Darstellung und Farben",
+    "it_IT": "Aspetto e colori",
+    "nl_NL": "Uiterlijk en kleuren",
+    "pl_PL": "Wygląd i kolory"
+  },
+  "Language": {
+    "en_GB": "Language",
+    "pt_PT": "Idioma",
+    "fr_FR": "Langue",
+    "es_ES": "Idioma",
+    "de_DE": "Sprache",
+    "it_IT": "Lingua",
+    "nl_NL": "Taal",
+    "pl_PL": "Język"
+  },
+  "Audio": {
+    "en_GB": "Audio",
+    "pt_PT": "Áudio",
+    "fr_FR": "Audio",
+    "es_ES": "Audio",
+    "de_DE": "Audio",
+    "it_IT": "Audio",
+    "nl_NL": "Audio",
+    "pl_PL": "Dźwięk"
+  },
+  "Visualizations": {
+    "en_GB": "Visualizations",
+    "pt_PT": "Visualizações",
+    "fr_FR": "Visualisations",
+    "es_ES": "Visualizaciones",
+    "de_DE": "Visualisierungen",
+    "it_IT": "Visualizzazioni",
+    "nl_NL": "Weergaven",
+    "pl_PL": "Wizualizacje"
+  },
+  "Profiles": {
+    "en_GB": "Profiles",
+    "pt_PT": "Perfis",
+    "fr_FR": "Profils",
+    "es_ES": "Perfiles",
+    "de_DE": "Profile",
+    "it_IT": "Profili",
+    "nl_NL": "Profielen",
+    "pl_PL": "Profile"
+  },
+  "Advanced / Diagnostics": {
+    "en_GB": "Advanced / Diagnostics",
+    "pt_PT": "Avançado / Diagnóstico",
+    "fr_FR": "Avancé / Diagnostic",
+    "es_ES": "Avanzado / Diagnóstico",
+    "de_DE": "Erweitert / Diagnose",
+    "it_IT": "Avanzate / Diagnostica",
+    "nl_NL": "Geavanceerd / Diagnose",
+    "pl_PL": "Zaawansowane / Diagnostyka"
+  },
+  "Start audio": {
+    "en_GB": "Start audio",
+    "pt_PT": "Iniciar áudio",
+    "fr_FR": "Démarrer l’audio",
+    "es_ES": "Iniciar audio",
+    "de_DE": "Audio starten",
+    "it_IT": "Avvia audio",
+    "nl_NL": "Audio starten",
+    "pl_PL": "Uruchom dźwięk"
+  },
+  "Stop audio": {
+    "en_GB": "Stop audio",
+    "pt_PT": "Parar áudio",
+    "fr_FR": "Arrêter l’audio",
+    "es_ES": "Detener audio",
+    "de_DE": "Audio stoppen",
+    "it_IT": "Arresta audio",
+    "nl_NL": "Audio stoppen",
+    "pl_PL": "Zatrzymaj dźwięk"
+  },
+  "Stopped": {
+    "en_GB": "Stopped",
+    "pt_PT": "Parado",
+    "fr_FR": "Arrêté",
+    "es_ES": "Detenido",
+    "de_DE": "Gestoppt",
+    "it_IT": "Arrestato",
+    "nl_NL": "Gestopt",
+    "pl_PL": "Zatrzymano"
+  },
+  "Running": {
+    "en_GB": "Running",
+    "pt_PT": "Em execução",
+    "fr_FR": "En marche",
+    "es_ES": "En ejecución",
+    "de_DE": "Aktiv",
+    "it_IT": "In esecuzione",
+    "nl_NL": "Actief",
+    "pl_PL": "Uruchomiono"
+  },
+  "Input gain": {
+    "en_GB": "Input gain",
+    "pt_PT": "Ganho de entrada",
+    "fr_FR": "Gain d’entrée",
+    "es_ES": "Ganancia de entrada",
+    "de_DE": "Eingangsverstärkung",
+    "it_IT": "Guadagno ingresso",
+    "nl_NL": "Ingangsversterking",
+    "pl_PL": "Wzmocnienie wejścia"
+  },
+  "Output gain": {
+    "en_GB": "Output gain",
+    "pt_PT": "Ganho de saída",
+    "fr_FR": "Gain de sortie",
+    "es_ES": "Ganancia de salida",
+    "de_DE": "Ausgangsverstärkung",
+    "it_IT": "Guadagno uscita",
+    "nl_NL": "Uitgangsversterking",
+    "pl_PL": "Wzmocnienie wyjścia"
+  },
+  "Input": {
+    "en_GB": "Input",
+    "pt_PT": "Entrada",
+    "fr_FR": "Entrée",
+    "es_ES": "Entrada",
+    "de_DE": "Eingang",
+    "it_IT": "Ingresso",
+    "nl_NL": "Ingang",
+    "pl_PL": "Wejście"
+  },
+  "Output": {
+    "en_GB": "Output",
+    "pt_PT": "Saída",
+    "fr_FR": "Sortie",
+    "es_ES": "Salida",
+    "de_DE": "Ausgang",
+    "it_IT": "Uscita",
+    "nl_NL": "Uitgang",
+    "pl_PL": "Wyjście"
+  },
+  "Audio configuration": {
+    "en_GB": "Audio configuration",
+    "pt_PT": "Configuração de áudio",
+    "fr_FR": "Configuration audio",
+    "es_ES": "Configuración de audio",
+    "de_DE": "Audiokonfiguration",
+    "it_IT": "Configurazione audio",
+    "nl_NL": "Audioconfiguratie",
+    "pl_PL": "Konfiguracja dźwięku"
+  },
+  "Sample rate": {
+    "en_GB": "Sample rate",
+    "pt_PT": "Amostragem",
+    "fr_FR": "Fréquence d’échantillonnage",
+    "es_ES": "Frecuencia de muestreo",
+    "de_DE": "Abtastrate",
+    "it_IT": "Frequenza di campionamento",
+    "nl_NL": "Samplefrequentie",
+    "pl_PL": "Częstotliwość próbkowania"
+  },
+  "Buffer": {
+    "en_GB": "Buffer",
+    "pt_PT": "Buffer",
+    "fr_FR": "Tampon",
+    "es_ES": "Búfer",
+    "de_DE": "Puffer",
+    "it_IT": "Buffer",
+    "nl_NL": "Buffer",
+    "pl_PL": "Bufor"
+  },
+  "Initial queue": {
+    "en_GB": "Initial queue",
+    "pt_PT": "Fila inicial",
+    "fr_FR": "File initiale",
+    "es_ES": "Cola inicial",
+    "de_DE": "Anfangspuffer",
+    "it_IT": "Coda iniziale",
+    "nl_NL": "Startbuffer",
+    "pl_PL": "Bufor początkowy"
+  },
+  "Mono input": {
+    "en_GB": "Mono input",
+    "pt_PT": "Entrada mono",
+    "fr_FR": "Entrée mono",
+    "es_ES": "Entrada mono",
+    "de_DE": "Mono-Eingang",
+    "it_IT": "Ingresso mono",
+    "nl_NL": "Mono-ingang",
+    "pl_PL": "Wejście mono"
+  },
+  "Mono output": {
+    "en_GB": "Mono output",
+    "pt_PT": "Saída mono",
+    "fr_FR": "Sortie mono",
+    "es_ES": "Salida mono",
+    "de_DE": "Mono-Ausgang",
+    "it_IT": "Uscita mono",
+    "nl_NL": "Mono-uitgang",
+    "pl_PL": "Wyjście mono"
+  },
+  "Estimated latency": {
+    "en_GB": "Estimated latency",
+    "pt_PT": "Latência estimada",
+    "fr_FR": "Latence estimée",
+    "es_ES": "Latencia estimada",
+    "de_DE": "Geschätzte Latenz",
+    "it_IT": "Latenza stimata",
+    "nl_NL": "Geschatte vertraging",
+    "pl_PL": "Szacowane opóźnienie"
+  },
+  "Callback CPU": {
+    "en_GB": "Callback CPU",
+    "pt_PT": "CPU dos callbacks",
+    "fr_FR": "CPU des callbacks",
+    "es_ES": "CPU de callbacks",
+    "de_DE": "Callback-CPU",
+    "it_IT": "CPU dei callback",
+    "nl_NL": "Callback-CPU",
+    "pl_PL": "CPU callbacków"
+  },
+  "DSP worker": {
+    "en_GB": "DSP worker",
+    "pt_PT": "Worker DSP",
+    "fr_FR": "Traitement DSP",
+    "es_ES": "Proceso DSP",
+    "de_DE": "DSP-Thread",
+    "it_IT": "Thread DSP",
+    "nl_NL": "DSP-thread",
+    "pl_PL": "Wątek DSP"
+  },
+  "Queues": {
+    "en_GB": "Queues",
+    "pt_PT": "Filas",
+    "fr_FR": "Files",
+    "es_ES": "Colas",
+    "de_DE": "Warteschlangen",
+    "it_IT": "Code",
+    "nl_NL": "Wachtrijen",
+    "pl_PL": "Kolejki"
+  },
+  "View": {
+    "en_GB": "View",
+    "pt_PT": "Visualização",
+    "fr_FR": "Vue",
+    "es_ES": "Vista",
+    "de_DE": "Ansicht",
+    "it_IT": "Vista",
+    "nl_NL": "Weergave",
+    "pl_PL": "Widok"
+  },
+  "Oscilloscope": {
+    "en_GB": "Oscilloscope",
+    "pt_PT": "Osciloscópio",
+    "fr_FR": "Oscilloscope",
+    "es_ES": "Osciloscopio",
+    "de_DE": "Oszilloskop",
+    "it_IT": "Oscilloscopio",
+    "nl_NL": "Oscilloscoop",
+    "pl_PL": "Oscyloskop"
+  },
+  "Audio FFT": {
+    "en_GB": "Audio FFT",
+    "pt_PT": "FFT de áudio",
+    "fr_FR": "FFT audio",
+    "es_ES": "FFT de audio",
+    "de_DE": "Audio-FFT",
+    "it_IT": "FFT audio",
+    "nl_NL": "Audio-FFT",
+    "pl_PL": "FFT audio"
+  },
+  "AF Panadapter": {
+    "en_GB": "AF Panadapter",
+    "pt_PT": "Panadapter AF",
+    "fr_FR": "Panadapter BF",
+    "es_ES": "Panadapter AF",
+    "de_DE": "AF-Panadapter",
+    "it_IT": "Panadapter AF",
+    "nl_NL": "AF-panadapter",
+    "pl_PL": "Panadapter AF"
+  },
+  "Frequency bars": {
+    "en_GB": "Frequency bars",
+    "pt_PT": "Barras de frequência",
+    "fr_FR": "Barres de fréquence",
+    "es_ES": "Barras de frecuencia",
+    "de_DE": "Frequenzbalken",
+    "it_IT": "Barre di frequenza",
+    "nl_NL": "Frequentiebalken",
+    "pl_PL": "Słupki częstotliwości"
+  },
+  "Amplitude envelope": {
+    "en_GB": "Amplitude envelope",
+    "pt_PT": "Envelope de amplitude",
+    "fr_FR": "Enveloppe d’amplitude",
+    "es_ES": "Envolvente de amplitud",
+    "de_DE": "Amplitudenhüllkurve",
+    "it_IT": "Inviluppo di ampiezza",
+    "nl_NL": "Amplitude-envelop",
+    "pl_PL": "Obwiednia amplitudy"
+  },
+  "Audio waterfall": {
+    "en_GB": "Audio waterfall",
+    "pt_PT": "Waterfall de áudio",
+    "fr_FR": "Spectrogramme audio",
+    "es_ES": "Cascada de audio",
+    "de_DE": "Audio-Wasserfall",
+    "it_IT": "Waterfall audio",
+    "nl_NL": "Audio-waterval",
+    "pl_PL": "Wodospad audio"
+  },
+  "Window": {
+    "en_GB": "Window",
+    "pt_PT": "Janela",
+    "fr_FR": "Fenêtre",
+    "es_ES": "Ventana",
+    "de_DE": "Fenster",
+    "it_IT": "Finestra",
+    "nl_NL": "Venster",
+    "pl_PL": "Okno"
+  },
+  "Rectangular": {
+    "en_GB": "Rectangular",
+    "pt_PT": "Retangular",
+    "fr_FR": "Rectangulaire",
+    "es_ES": "Rectangular",
+    "de_DE": "Rechteck",
+    "it_IT": "Rettangolare",
+    "nl_NL": "Rechthoekig",
+    "pl_PL": "Prostokątne"
+  },
+  "Defaults": {
+    "en_GB": "Defaults",
+    "pt_PT": "Defaults",
+    "fr_FR": "Valeurs par défaut",
+    "es_ES": "Predeterminados",
+    "de_DE": "Standardwerte",
+    "it_IT": "Predefiniti",
+    "nl_NL": "Standaardwaarden",
+    "pl_PL": "Domyślne"
+  },
+  "Actual gain": {
+    "en_GB": "Actual gain",
+    "pt_PT": "Ganho efetivo",
+    "fr_FR": "Gain effectif",
+    "es_ES": "Ganancia efectiva",
+    "de_DE": "Tatsächliche Verstärkung",
+    "it_IT": "Guadagno effettivo",
+    "nl_NL": "Werkelijke versterking",
+    "pl_PL": "Rzeczywiste wzmocnienie"
+  },
+  "Effect (%)": {
+    "en_GB": "Effect (%)",
+    "pt_PT": "Efeito (%)",
+    "fr_FR": "Effet (%)",
+    "es_ES": "Efecto (%)",
+    "de_DE": "Effekt (%)",
+    "it_IT": "Effetto (%)",
+    "nl_NL": "Effect (%)",
+    "pl_PL": "Efekt (%)"
+  },
+  "Fixed input gain (dB)": {
+    "en_GB": "Fixed input gain (dB)",
+    "pt_PT": "Ganho fixo de entrada (dB)",
+    "fr_FR": "Gain d’entrée fixe (dB)",
+    "es_ES": "Ganancia fija de entrada (dB)",
+    "de_DE": "Feste Eingangsverstärkung (dB)",
+    "it_IT": "Guadagno ingresso fisso (dB)",
+    "nl_NL": "Vaste ingangsversterking (dB)",
+    "pl_PL": "Stałe wzmocnienie wejścia (dB)"
+  },
+  "ANF after NR": {
+    "en_GB": "ANF after NR",
+    "pt_PT": "ANF após NR",
+    "fr_FR": "ANF après NR",
+    "es_ES": "ANF después de NR",
+    "de_DE": "ANF nach NR",
+    "it_IT": "ANF dopo NR",
+    "nl_NL": "ANF na NR",
+    "pl_PL": "ANF po NR"
+  },
+  "Noise Post Processing": {
+    "en_GB": "Noise Post Processing",
+    "pt_PT": "Pós-processamento de ruído",
+    "fr_FR": "Post-traitement du bruit",
+    "es_ES": "Posprocesado de ruido",
+    "de_DE": "Rausch-Nachbearbeitung",
+    "it_IT": "Post-elaborazione del rumore",
+    "nl_NL": "Ruisnabewerking",
+    "pl_PL": "Przetwarzanie końcowe szumu"
+  },
+  "Standard (built in)": {
+    "en_GB": "Standard (built in)",
+    "pt_PT": "Standard (integrado)",
+    "fr_FR": "Standard (intégré)",
+    "es_ES": "Estándar (integrado)",
+    "de_DE": "Standard (integriert)",
+    "it_IT": "Standard (integrato)",
+    "nl_NL": "Standaard (ingebouwd)",
+    "pl_PL": "Standardowy (wbudowany)"
+  },
+  "External model": {
+    "en_GB": "External model",
+    "pt_PT": "Modelo externo",
+    "fr_FR": "Modèle externe",
+    "es_ES": "Modelo externo",
+    "de_DE": "Externes Modell",
+    "it_IT": "Modello esterno",
+    "nl_NL": "Extern model",
+    "pl_PL": "Model zewnętrzny"
+  },
+  "Choose model…": {
+    "en_GB": "Choose model…",
+    "pt_PT": "Escolher modelo…",
+    "fr_FR": "Choisir un modèle…",
+    "es_ES": "Elegir modelo…",
+    "de_DE": "Modell auswählen…",
+    "it_IT": "Scegli modello…",
+    "nl_NL": "Model kiezen…",
+    "pl_PL": "Wybierz model…"
+  },
+  "Choose color…": {
+    "en_GB": "Choose color…",
+    "pt_PT": "Escolher cor…",
+    "fr_FR": "Choisir une couleur…",
+    "es_ES": "Elegir color…",
+    "de_DE": "Farbe auswählen…",
+    "it_IT": "Scegli colore…",
+    "nl_NL": "Kleur kiezen…",
+    "pl_PL": "Wybierz kolor…"
+  },
+  "Refresh devices": {
+    "en_GB": "Refresh devices",
+    "pt_PT": "Atualizar dispositivos",
+    "fr_FR": "Actualiser les périphériques",
+    "es_ES": "Actualizar dispositivos",
+    "de_DE": "Geräte aktualisieren",
+    "it_IT": "Aggiorna dispositivi",
+    "nl_NL": "Apparaten vernieuwen",
+    "pl_PL": "Odśwież urządzenia"
+  },
+  "Close": {
+    "en_GB": "Close",
+    "pt_PT": "Fechar",
+    "fr_FR": "Fermer",
+    "es_ES": "Cerrar",
+    "de_DE": "Schließen",
+    "it_IT": "Chiudi",
+    "nl_NL": "Sluiten",
+    "pl_PL": "Zamknij"
+  },
+  "Main background": {
+    "en_GB": "Main background",
+    "pt_PT": "Fundo principal",
+    "fr_FR": "Fond principal",
+    "es_ES": "Fondo principal",
+    "de_DE": "Haupthintergrund",
+    "it_IT": "Sfondo principale",
+    "nl_NL": "Hoofdachtergrond",
+    "pl_PL": "Tło główne"
+  },
+  "Panel background": {
+    "en_GB": "Panel background",
+    "pt_PT": "Fundo dos painéis",
+    "fr_FR": "Fond des panneaux",
+    "es_ES": "Fondo de paneles",
+    "de_DE": "Panelhintergrund",
+    "it_IT": "Sfondo pannelli",
+    "nl_NL": "Paneelachtergrond",
+    "pl_PL": "Tło paneli"
+  },
+  "Accent / active controls": {
+    "en_GB": "Accent / active controls",
+    "pt_PT": "Realce / controlos ativos",
+    "fr_FR": "Accent / contrôles actifs",
+    "es_ES": "Realce / controles activos",
+    "de_DE": "Akzent / aktive Elemente",
+    "it_IT": "Accento / controlli attivi",
+    "nl_NL": "Accent / actieve elementen",
+    "pl_PL": "Akcent / aktywne elementy"
+  },
+  "Text and labels": {
+    "en_GB": "Text and labels",
+    "pt_PT": "Texto e etiquetas",
+    "fr_FR": "Texte et étiquettes",
+    "es_ES": "Texto y etiquetas",
+    "de_DE": "Text und Beschriftungen",
+    "it_IT": "Testo ed etichette",
+    "nl_NL": "Tekst en labels",
+    "pl_PL": "Tekst i etykiety"
+  },
+  "Active button text": {
+    "en_GB": "Active button text",
+    "pt_PT": "Texto dos botões ativos",
+    "fr_FR": "Texte des boutons actifs",
+    "es_ES": "Texto de botones activos",
+    "de_DE": "Text aktiver Schaltflächen",
+    "it_IT": "Testo pulsanti attivi",
+    "nl_NL": "Tekst actieve knoppen",
+    "pl_PL": "Tekst aktywnych przycisków"
+  },
+  "Borders": {
+    "en_GB": "Borders",
+    "pt_PT": "Bordas",
+    "fr_FR": "Bordures",
+    "es_ES": "Bordes",
+    "de_DE": "Rahmen",
+    "it_IT": "Bordi",
+    "nl_NL": "Randen",
+    "pl_PL": "Obramowania"
+  },
+  "Waveform color": {
+    "en_GB": "Waveform color",
+    "pt_PT": "Cor da forma de onda",
+    "fr_FR": "Couleur de la forme d’onde",
+    "es_ES": "Color de forma de onda",
+    "de_DE": "Wellenformfarbe",
+    "it_IT": "Colore forma d’onda",
+    "nl_NL": "Golfvormkleur",
+    "pl_PL": "Kolor przebiegu"
+  },
+  "Spectrum color": {
+    "en_GB": "Spectrum color",
+    "pt_PT": "Cor do espectro",
+    "fr_FR": "Couleur du spectre",
+    "es_ES": "Color del espectro",
+    "de_DE": "Spektrumfarbe",
+    "it_IT": "Colore spettro",
+    "nl_NL": "Spectrumkleur",
+    "pl_PL": "Kolor widma"
+  },
+  "Restore original theme": {
+    "en_GB": "Restore original theme",
+    "pt_PT": "Restaurar tema original",
+    "fr_FR": "Restaurer le thème original",
+    "es_ES": "Restaurar tema original",
+    "de_DE": "Originaldesign wiederherstellen",
+    "it_IT": "Ripristina tema originale",
+    "nl_NL": "Oorspronkelijk thema herstellen",
+    "pl_PL": "Przywróć oryginalny motyw"
+  },
+  "Orange and black": {
+    "en_GB": "Orange and black",
+    "pt_PT": "Laranja vivo e preto",
+    "fr_FR": "Orange et noir",
+    "es_ES": "Naranja y negro",
+    "de_DE": "Orange und Schwarz",
+    "it_IT": "Arancione e nero",
+    "nl_NL": "Oranje en zwart",
+    "pl_PL": "Pomarańczowy i czarny"
+  },
+  "SDR turquoise": {
+    "en_GB": "SDR turquoise",
+    "pt_PT": "Turquesa SDR",
+    "fr_FR": "Turquoise SDR",
+    "es_ES": "Turquesa SDR",
+    "de_DE": "SDR-Türkis",
+    "it_IT": "Turchese SDR",
+    "nl_NL": "SDR-turkoois",
+    "pl_PL": "Turkusowy SDR"
+  },
+  "Midnight blue": {
+    "en_GB": "Midnight blue",
+    "pt_PT": "Azul noite",
+    "fr_FR": "Bleu nuit",
+    "es_ES": "Azul noche",
+    "de_DE": "Mitternachtsblau",
+    "it_IT": "Blu notte",
+    "nl_NL": "Nachtblauw",
+    "pl_PL": "Granatowy"
+  },
+  "Graphite": {
+    "en_GB": "Graphite",
+    "pt_PT": "Grafite",
+    "fr_FR": "Graphite",
+    "es_ES": "Grafito",
+    "de_DE": "Graphit",
+    "it_IT": "Grafite",
+    "nl_NL": "Grafiet",
+    "pl_PL": "Grafit"
+  },
+  "Show audio configuration": {
+    "en_GB": "Show audio configuration",
+    "pt_PT": "Mostrar configuração de áudio",
+    "fr_FR": "Afficher la configuration audio",
+    "es_ES": "Mostrar configuración de audio",
+    "de_DE": "Audiokonfiguration anzeigen",
+    "it_IT": "Mostra configurazione audio",
+    "nl_NL": "Audioconfiguratie tonen",
+    "pl_PL": "Pokaż konfigurację dźwięku"
+  },
+  "FFT smoothing": {
+    "en_GB": "FFT smoothing",
+    "pt_PT": "Suavização FFT",
+    "fr_FR": "Lissage FFT",
+    "es_ES": "Suavizado FFT",
+    "de_DE": "FFT-Glättung",
+    "it_IT": "Smoothing FFT",
+    "nl_NL": "FFT-afvlakking",
+    "pl_PL": "Wygładzanie FFT"
+  },
+  "Amplitude minimum (dBFS)": {
+    "en_GB": "Amplitude minimum (dBFS)",
+    "pt_PT": "Amplitude mínima (dBFS)",
+    "fr_FR": "Amplitude minimale (dBFS)",
+    "es_ES": "Amplitud mínima (dBFS)",
+    "de_DE": "Minimale Amplitude (dBFS)",
+    "it_IT": "Ampiezza minima (dBFS)",
+    "nl_NL": "Minimale amplitude (dBFS)",
+    "pl_PL": "Minimalna amplituda (dBFS)"
+  },
+  "Amplitude maximum (dBFS)": {
+    "en_GB": "Amplitude maximum (dBFS)",
+    "pt_PT": "Amplitude máxima (dBFS)",
+    "fr_FR": "Amplitude maximale (dBFS)",
+    "es_ES": "Amplitud máxima (dBFS)",
+    "de_DE": "Maximale Amplitude (dBFS)",
+    "it_IT": "Ampiezza massima (dBFS)",
+    "nl_NL": "Maximale amplitude (dBFS)",
+    "pl_PL": "Maksymalna amplituda (dBFS)"
+  },
+  "Save profile": {
+    "en_GB": "Save profile",
+    "pt_PT": "Guardar perfil",
+    "fr_FR": "Enregistrer le profil",
+    "es_ES": "Guardar perfil",
+    "de_DE": "Profil speichern",
+    "it_IT": "Salva profilo",
+    "nl_NL": "Profiel opslaan",
+    "pl_PL": "Zapisz profil"
+  },
+  "Save profile as": {
+    "en_GB": "Save profile as",
+    "pt_PT": "Guardar perfil como",
+    "fr_FR": "Enregistrer le profil sous",
+    "es_ES": "Guardar perfil como",
+    "de_DE": "Profil speichern unter",
+    "it_IT": "Salva profilo come",
+    "nl_NL": "Profiel opslaan als",
+    "pl_PL": "Zapisz profil jako"
+  },
+  "Load profile": {
+    "en_GB": "Load profile",
+    "pt_PT": "Carregar perfil",
+    "fr_FR": "Charger le profil",
+    "es_ES": "Cargar perfil",
+    "de_DE": "Profil laden",
+    "it_IT": "Carica profilo",
+    "nl_NL": "Profiel laden",
+    "pl_PL": "Wczytaj profil"
+  },
+  "Restore all defaults": {
+    "en_GB": "Restore all defaults",
+    "pt_PT": "Restaurar todos os defaults",
+    "fr_FR": "Restaurer tous les réglages",
+    "es_ES": "Restaurar todos los valores",
+    "de_DE": "Alle Standardwerte wiederherstellen",
+    "it_IT": "Ripristina tutti i predefiniti",
+    "nl_NL": "Alle standaardwaarden herstellen",
+    "pl_PL": "Przywróć wszystkie domyślne"
+  },
+  "Profile name": {
+    "en_GB": "Profile name",
+    "pt_PT": "Nome do perfil",
+    "fr_FR": "Nom du profil",
+    "es_ES": "Nombre del perfil",
+    "de_DE": "Profilname",
+    "it_IT": "Nome profilo",
+    "nl_NL": "Profielnaam",
+    "pl_PL": "Nazwa profilu"
+  },
+  "Profile": {
+    "en_GB": "Profile",
+    "pt_PT": "Perfil",
+    "fr_FR": "Profil",
+    "es_ES": "Perfil",
+    "de_DE": "Profil",
+    "it_IT": "Profilo",
+    "nl_NL": "Profiel",
+    "pl_PL": "Profil"
+  },
+  "Profile saved": {
+    "en_GB": "Profile saved",
+    "pt_PT": "Perfil guardado",
+    "fr_FR": "Profil enregistré",
+    "es_ES": "Perfil guardado",
+    "de_DE": "Profil gespeichert",
+    "it_IT": "Profilo salvato",
+    "nl_NL": "Profiel opgeslagen",
+    "pl_PL": "Profil zapisany"
+  },
+  "Profile loaded": {
+    "en_GB": "Profile loaded",
+    "pt_PT": "Perfil carregado",
+    "fr_FR": "Profil chargé",
+    "es_ES": "Perfil cargado",
+    "de_DE": "Profil geladen",
+    "it_IT": "Profilo caricato",
+    "nl_NL": "Profiel geladen",
+    "pl_PL": "Profil wczytany"
+  },
+  "Invalid profile": {
+    "en_GB": "Invalid profile",
+    "pt_PT": "Perfil inválido",
+    "fr_FR": "Profil non valide",
+    "es_ES": "Perfil no válido",
+    "de_DE": "Ungültiges Profil",
+    "it_IT": "Profilo non valido",
+    "nl_NL": "Ongeldig profiel",
+    "pl_PL": "Nieprawidłowy profil"
+  },
+  "Stop audio before loading a profile.": {
+    "en_GB": "Stop audio before loading a profile.",
+    "pt_PT": "Para o áudio antes de carregar um perfil.",
+    "fr_FR": "Arrêtez l’audio avant de charger un profil.",
+    "es_ES": "Detén el audio antes de cargar un perfil.",
+    "de_DE": "Audio vor dem Laden eines Profils stoppen.",
+    "it_IT": "Arresta l’audio prima di caricare un profilo.",
+    "nl_NL": "Stop audio voordat u een profiel laadt.",
+    "pl_PL": "Zatrzymaj dźwięk przed wczytaniem profilu."
+  },
+  "Audio device unavailable": {
+    "en_GB": "Audio device unavailable",
+    "pt_PT": "Dispositivo de áudio indisponível",
+    "fr_FR": "Périphérique audio indisponible",
+    "es_ES": "Dispositivo de audio no disponible",
+    "de_DE": "Audiogerät nicht verfügbar",
+    "it_IT": "Dispositivo audio non disponibile",
+    "nl_NL": "Audioapparaat niet beschikbaar",
+    "pl_PL": "Urządzenie audio niedostępne"
+  },
+  "RNNoise requires 48000 Hz": {
+    "en_GB": "RNNoise requires 48000 Hz",
+    "pt_PT": "RNNoise exige 48000 Hz",
+    "fr_FR": "RNNoise exige 48000 Hz",
+    "es_ES": "RNNoise requiere 48000 Hz",
+    "de_DE": "RNNoise benötigt 48000 Hz",
+    "it_IT": "RNNoise richiede 48000 Hz",
+    "nl_NL": "RNNoise vereist 48000 Hz",
+    "pl_PL": "RNNoise wymaga 48000 Hz"
+  },
+  "External model file not found": {
+    "en_GB": "External model file not found",
+    "pt_PT": "Ficheiro do modelo externo não encontrado",
+    "fr_FR": "Fichier du modèle externe introuvable",
+    "es_ES": "Archivo de modelo externo no encontrado",
+    "de_DE": "Externe Modelldatei nicht gefunden",
+    "it_IT": "File modello esterno non trovato",
+    "nl_NL": "Extern modelbestand niet gevonden",
+    "pl_PL": "Nie znaleziono pliku modelu zewnętrznego"
+  },
+  "Not exposed by this library API": {
+    "en_GB": "Not exposed by this library API",
+    "pt_PT": "Não exposto pela API desta biblioteca",
+    "fr_FR": "Non exposé par cette API",
+    "es_ES": "No expuesto por esta API",
+    "de_DE": "Von dieser API nicht angeboten",
+    "it_IT": "Non esposto da questa API",
+    "nl_NL": "Niet beschikbaar via deze API",
+    "pl_PL": "Niedostępne w tym API"
+  },
+  "Ready. Select a safe input and output route.": {
+    "en_GB": "Ready. Select a safe input and output route.",
+    "pt_PT": "Pronto. Seleciona uma rota de entrada e saída segura.",
+    "fr_FR": "Prêt. Choisissez une entrée et une sortie sûres.",
+    "es_ES": "Listo. Elige una ruta de entrada y salida segura.",
+    "de_DE": "Bereit. Sicheren Ein- und Ausgang wählen.",
+    "it_IT": "Pronto. Scegli un percorso di ingresso e uscita sicuro.",
+    "nl_NL": "Gereed. Kies een veilige in- en uitgang.",
+    "pl_PL": "Gotowe. Wybierz bezpieczną trasę wejścia i wyjścia."
+  },
+  "Audio running. Latency is estimated, not measured by loopback.": {
+    "en_GB": "Audio running. Latency is estimated, not measured by loopback.",
+    "pt_PT": "Áudio ativo. Latência estimada, sem medição por loopback.",
+    "fr_FR": "Audio actif. Latence estimée, sans mesure en boucle.",
+    "es_ES": "Audio activo. Latencia estimada, sin medición de bucle.",
+    "de_DE": "Audio aktiv. Latenz geschätzt, ohne Loopback-Messung.",
+    "it_IT": "Audio attivo. Latenza stimata, senza misura loopback.",
+    "nl_NL": "Audio actief. Vertraging geschat, zonder loopbackmeting.",
+    "pl_PL": "Dźwięk aktywny. Opóźnienie szacowane, bez pomiaru pętli."
+  },
+  "Missing device: a safe alternative was selected. Audio remains stopped.": {
+    "en_GB": "Missing device: a safe alternative was selected. Audio remains stopped.",
+    "pt_PT": "Dispositivo em falta: selecionada uma alternativa segura. O áudio continua parado.",
+    "fr_FR": "Périphérique absent : autre choix sûr. L’audio reste arrêté.",
+    "es_ES": "Dispositivo ausente: se eligió una alternativa segura. Audio detenido.",
+    "de_DE": "Gerät fehlt: sichere Alternative gewählt. Audio bleibt gestoppt.",
+    "it_IT": "Dispositivo assente: selezionata un’alternativa sicura. Audio fermo.",
+    "nl_NL": "Apparaat ontbreekt: veilig alternatief gekozen. Audio blijft gestopt.",
+    "pl_PL": "Brak urządzenia: wybrano bezpieczną alternatywę. Dźwięk zatrzymany."
+  },
+  "Settings and JSON profiles are portable. Audio never starts automatically.": {
+    "en_GB": "Settings and JSON profiles are portable. Audio never starts automatically.",
+    "pt_PT": "As definições e os perfis JSON são portáteis. O áudio nunca arranca automaticamente.",
+    "fr_FR": "Réglages et profils JSON portables. Aucun démarrage audio automatique.",
+    "es_ES": "Los ajustes y perfiles JSON son portátiles. El audio nunca se inicia solo.",
+    "de_DE": "Einstellungen und JSON-Profile sind portabel. Kein automatischer Audiostart.",
+    "it_IT": "Impostazioni e profili JSON sono portatili. L’audio non si avvia da solo.",
+    "nl_NL": "Instellingen en JSON-profielen zijn draagbaar. Audio start nooit automatisch.",
+    "pl_PL": "Ustawienia i profile JSON są przenośne. Dźwięk nie uruchamia się automatycznie."
+  },
+  "Gain controls and level meters stay visible while audio configuration is collapsed.": {
+    "en_GB": "Gain controls and level meters stay visible while audio configuration is collapsed.",
+    "pt_PT": "Os ganhos e níveis continuam visíveis com a configuração recolhida.",
+    "fr_FR": "Gains et niveaux restent visibles quand la configuration est repliée.",
+    "es_ES": "Ganancias y niveles siguen visibles con la configuración plegada.",
+    "de_DE": "Verstärkung und Pegel bleiben bei eingeklappter Konfiguration sichtbar.",
+    "it_IT": "Guadagni e livelli restano visibili con la configurazione chiusa.",
+    "nl_NL": "Versterking en meters blijven zichtbaar als de configuratie is ingeklapt.",
+    "pl_PL": "Wzmocnienia i mierniki pozostają widoczne po zwinięciu konfiguracji."
+  },
+  "Text contrast is corrected automatically when necessary.": {
+    "en_GB": "Text contrast is corrected automatically when necessary.",
+    "pt_PT": "O contraste do texto é corrigido automaticamente quando necessário.",
+    "fr_FR": "Le contraste du texte est corrigé automatiquement si nécessaire.",
+    "es_ES": "El contraste del texto se corrige automáticamente si es necesario.",
+    "de_DE": "Der Textkontrast wird bei Bedarf automatisch korrigiert.",
+    "it_IT": "Il contrasto del testo viene corretto automaticamente se necessario.",
+    "nl_NL": "Tekstcontrast wordt zo nodig automatisch gecorrigeerd.",
+    "pl_PL": "Kontrast tekstu jest automatycznie poprawiany w razie potrzeby."
+  },
+  "The interface language changes immediately. Technical DSP names are preserved.": {
+    "en_GB": "The interface language changes immediately. Technical DSP names are preserved.",
+    "pt_PT": "O idioma muda imediatamente. Os nomes técnicos DSP são preservados.",
+    "fr_FR": "La langue change immédiatement. Les noms techniques DSP sont conservés.",
+    "es_ES": "El idioma cambia al instante. Se conservan los nombres técnicos DSP.",
+    "de_DE": "Die Sprache ändert sich sofort. Technische DSP-Namen bleiben erhalten.",
+    "it_IT": "La lingua cambia subito. I nomi tecnici DSP restano invariati.",
+    "nl_NL": "De taal wijzigt direct. Technische DSP-namen blijven behouden.",
+    "pl_PL": "Język zmienia się natychmiast. Nazwy techniczne DSP pozostają bez zmian."
+  },
+  "Devices, sample rate, buffer and initial queue are locked while audio is running.": {
+    "en_GB": "Devices, sample rate, buffer and initial queue are locked while audio is running.",
+    "pt_PT": "Dispositivos, amostragem, buffer e fila inicial ficam bloqueados durante a receção.",
+    "fr_FR": "Périphériques, fréquence, tampon et file sont verrouillés pendant l’audio.",
+    "es_ES": "Dispositivos, muestreo, búfer y cola se bloquean durante el audio.",
+    "de_DE": "Geräte, Abtastrate, Puffer und Startwarteschlange sind bei Audio gesperrt.",
+    "it_IT": "Dispositivi, campionamento, buffer e coda sono bloccati durante l’audio.",
+    "nl_NL": "Apparaten, samplefrequentie, buffer en startwachtrij zijn tijdens audio vergrendeld.",
+    "pl_PL": "Urządzenia, próbkowanie, bufor i kolejka są zablokowane podczas odbioru."
+  },
+  "Independent device clocks may drift. Driver and DSP latency are reported separately; round-trip is not measured.": {
+    "en_GB": "Independent device clocks may drift. Driver and DSP latency are reported separately; round-trip is not measured.",
+    "pt_PT": "Relógios independentes podem derivar. Latências do driver e DSP separadas; round-trip não medido.",
+    "fr_FR": "Des horloges indépendantes peuvent dériver. Latences pilote et DSP séparées ; aller-retour non mesuré.",
+    "es_ES": "Los relojes independientes pueden derivar. Latencias del controlador y DSP separadas; sin medida de ida y vuelta.",
+    "de_DE": "Unabhängige Takte können driften. Treiber- und DSP-Latenz getrennt; kein Roundtrip gemessen.",
+    "it_IT": "Clock indipendenti possono derivare. Latenze driver e DSP separate; round-trip non misurato.",
+    "nl_NL": "Onafhankelijke klokken kunnen afwijken. Driver- en DSP-latentie apart; round-trip niet gemeten.",
+    "pl_PL": "Niezależne zegary mogą dryfować. Opóźnienia sterownika i DSP osobno; bez pomiaru round-trip."
+  },
+  "Loopback inputs are blocked. Avoid physical and acoustic feedback in your routing.": {
+    "en_GB": "Loopback inputs are blocked. Avoid physical and acoustic feedback in your routing.",
+    "pt_PT": "Entradas loopback bloqueadas. Evita realimentação física e acústica nas rotas.",
+    "fr_FR": "Entrées de boucle bloquées. Évitez les retours physiques et acoustiques.",
+    "es_ES": "Entradas de bucle bloqueadas. Evita realimentación física y acústica.",
+    "de_DE": "Loopback-Eingänge gesperrt. Physische und akustische Rückkopplung vermeiden.",
+    "it_IT": "Ingressi loopback bloccati. Evita feedback fisico e acustico.",
+    "nl_NL": "Loopback-ingangen geblokkeerd. Vermijd fysieke en akoestische terugkoppeling.",
+    "pl_PL": "Wejścia loopback są blokowane. Unikaj sprzężeń fizycznych i akustycznych."
+  },
+  "AF spectra show demodulated audio in Hz and dBFS per bin, not RF or I/Q.": {
+    "en_GB": "AF spectra show demodulated audio in Hz and dBFS per bin, not RF or I/Q.",
+    "pt_PT": "Os espectros AF mostram áudio desmodulado em Hz e dBFS por bin, sem representação RF ou I/Q.",
+    "fr_FR": "Les spectres BF affichent l’audio démodulé en Hz et dBFS par bin, sans RF ni I/Q.",
+    "es_ES": "Los espectros AF muestran audio demodulado en Hz y dBFS por bin, sin RF ni I/Q.",
+    "de_DE": "AF-Spektren zeigen demoduliertes Audio in Hz und dBFS pro Bin, kein RF oder I/Q.",
+    "it_IT": "Gli spettri AF mostrano audio demodulato in Hz e dBFS per bin, senza RF o I/Q.",
+    "nl_NL": "AF-spectra tonen gedemoduleerde audio in Hz en dBFS per bin, zonder RF of I/Q.",
+    "pl_PL": "Widma AF pokazują zdemodulowane audio w Hz i dBFS na prążek, bez RF lub I/Q."
+  },
+  "Hann is the default window. FFT runs in a separate visualization thread.": {
+    "en_GB": "Hann is the default window. FFT runs in a separate visualization thread.",
+    "pt_PT": "Hann é a janela por defeito. A FFT corre numa thread de visualização separada.",
+    "fr_FR": "Hann est la fenêtre par défaut. FFT dans un thread de visualisation séparé.",
+    "es_ES": "Hann es la ventana predeterminada. FFT en un hilo de visualización separado.",
+    "de_DE": "Hann ist das Standardfenster. FFT läuft in einem separaten Darstellungsthread.",
+    "it_IT": "Hann è la finestra predefinita. FFT su un thread di visualizzazione separato.",
+    "nl_NL": "Hann is het standaardvenster. FFT draait in een aparte weergavethread.",
+    "pl_PL": "Hann jest oknem domyślnym. FFT działa w osobnym wątku wizualizacji."
+  },
+  "No small model is included. External models must match the original RNNoise format.": {
+    "en_GB": "No small model is included. External models must match the original RNNoise format.",
+    "pt_PT": "Não está incluído um modelo pequeno. Os modelos externos têm de usar o formato RNNoise original.",
+    "fr_FR": "Aucun petit modèle inclus. Les modèles externes doivent respecter le format RNNoise original.",
+    "es_ES": "No se incluye un modelo pequeño. Los externos deben usar el formato RNNoise original.",
+    "de_DE": "Kein kleines Modell enthalten. Externe Modelle müssen dem RNNoise-Originalformat entsprechen.",
+    "it_IT": "Nessun modello piccolo incluso. I modelli esterni devono usare il formato RNNoise originale.",
+    "nl_NL": "Geen klein model inbegrepen. Externe modellen moeten het oorspronkelijke RNNoise-formaat gebruiken.",
+    "pl_PL": "Nie dołączono małego modelu. Modele zewnętrzne muszą używać oryginalnego formatu RNNoise."
+  },
+  "Algorithms 1–3 are Temporal / NLM / NLM+DFTT in this API. Rescale adjusts noise-profile power; SNR Threshold is not exposed.": {
+    "en_GB": "Algorithms 1–3 are Temporal / NLM / NLM+DFTT in this API. Rescale adjusts noise-profile power; SNR Threshold is not exposed.",
+    "pt_PT": "Nesta API, os algoritmos 1–3 são Temporal / NLM / NLM+DFTT. Rescale ajusta a potência do perfil; SNR Threshold não está exposto.",
+    "fr_FR": "Dans cette API, 1–3 signifie Temporal / NLM / NLM+DFTT. Rescale règle la puissance du profil ; SNR Threshold absent.",
+    "es_ES": "En esta API, 1–3 significa Temporal / NLM / NLM+DFTT. Rescale ajusta la potencia del perfil; SNR Threshold no disponible.",
+    "de_DE": "In dieser API: 1–3 = Temporal / NLM / NLM+DFTT. Rescale ändert die Profilleistung; SNR Threshold fehlt.",
+    "it_IT": "In questa API, 1–3 = Temporal / NLM / NLM+DFTT. Rescale regola la potenza del profilo; SNR Threshold non esposto.",
+    "nl_NL": "In deze API: 1–3 = Temporal / NLM / NLM+DFTT. Rescale regelt het profielvermogen; SNR Threshold ontbreekt.",
+    "pl_PL": "W tym API: 1–3 = Temporal / NLM / NLM+DFTT. Rescale reguluje moc profilu; brak SNR Threshold."
+  },
+  "Driver + queues + declared DSP delay. No round-trip measurement.": {
+    "en_GB": "Driver + queues + declared DSP delay. No round-trip measurement.",
+    "pt_PT": "Driver + filas + atraso DSP declarado. Sem medição round-trip.",
+    "fr_FR": "Pilote + files + délai DSP déclaré. Sans mesure aller-retour.",
+    "es_ES": "Controlador + colas + retardo DSP declarado. Sin medida de ida y vuelta.",
+    "de_DE": "Treiber + Warteschlangen + deklarierte DSP-Verzögerung. Keine Roundtrip-Messung.",
+    "it_IT": "Driver + code + ritardo DSP dichiarato. Nessuna misura round-trip.",
+    "nl_NL": "Driver + wachtrijen + opgegeven DSP-vertraging. Geen round-tripmeting.",
+    "pl_PL": "Sterownik + kolejki + deklarowane opóźnienie DSP. Bez pomiaru round-trip."
+  },
+  "No noise reduction": {
+    "en_GB": "No noise reduction",
+    "pt_PT": "Sem redução de ruído",
+    "fr_FR": "Sans réduction du bruit",
+    "es_ES": "Sin reducción de ruido",
+    "de_DE": "Keine Rauschunterdrückung",
+    "it_IT": "Nessuna riduzione rumore",
+    "nl_NL": "Geen ruisonderdrukking",
+    "pl_PL": "Bez redukcji szumu"
+  },
+  "Adaptive NR · ANF is a separate notch option": {
+    "en_GB": "Adaptive NR · ANF is a separate notch option",
+    "pt_PT": "NR adaptativo · ANF é uma opção notch separada",
+    "fr_FR": "NR adaptatif · ANF est un filtre notch séparé",
+    "es_ES": "NR adaptativo · ANF es un notch separado",
+    "de_DE": "Adaptives NR · ANF ist eine separate Notch-Option",
+    "it_IT": "NR adattivo · ANF è un notch separato",
+    "nl_NL": "Adaptieve NR · ANF is een aparte notch-optie",
+    "pl_PL": "Adaptacyjne NR · ANF to osobna opcja notch"
+  },
+  "RX Leveler · after NR": {
+    "en_GB": "RX Leveler · after NR",
+    "pt_PT": "RX Leveler · após NR",
+    "fr_FR": "RX Leveler · après NR",
+    "es_ES": "RX Leveler · después de NR",
+    "de_DE": "RX Leveler · nach NR",
+    "it_IT": "RX Leveler · dopo NR",
+    "nl_NL": "RX Leveler · na NR",
+    "pl_PL": "RX Leveler · po NR"
+  },
+  "Amplitude": {
+    "en_GB": "Amplitude",
+    "pt_PT": "Amplitude",
+    "fr_FR": "Amplitude",
+    "es_ES": "Amplitud",
+    "de_DE": "Amplitude",
+    "it_IT": "Ampiezza",
+    "nl_NL": "Amplitude",
+    "pl_PL": "Amplituda"
+  },
+  "Audio waterfall — newest at top": {
+    "en_GB": "Audio waterfall — newest at top",
+    "pt_PT": "Waterfall de áudio — mais recente no topo",
+    "fr_FR": "Spectrogramme — plus récent en haut",
+    "es_ES": "Cascada de audio — reciente arriba",
+    "de_DE": "Audio-Wasserfall — neueste Zeile oben",
+    "it_IT": "Waterfall audio — più recente in alto",
+    "nl_NL": "Audio-waterval — nieuwste bovenaan",
+    "pl_PL": "Wodospad audio — najnowsze u góry"
+  },
+  "Peak Hold": {
+    "en_GB": "Peak Hold",
+    "pt_PT": "Peak Hold",
+    "fr_FR": "Peak Hold",
+    "es_ES": "Peak Hold",
+    "de_DE": "Peak Hold",
+    "it_IT": "Peak Hold",
+    "nl_NL": "Peak Hold",
+    "pl_PL": "Peak Hold"
+  },
+  "Taps": {
+    "en_GB": "Taps",
+    "pt_PT": "Taps",
+    "fr_FR": "Taps",
+    "es_ES": "Taps",
+    "de_DE": "Taps",
+    "it_IT": "Taps",
+    "nl_NL": "Taps",
+    "pl_PL": "Taps"
+  },
+  "Delay": {
+    "en_GB": "Delay",
+    "pt_PT": "Delay",
+    "fr_FR": "Delay",
+    "es_ES": "Delay",
+    "de_DE": "Delay",
+    "it_IT": "Delay",
+    "nl_NL": "Delay",
+    "pl_PL": "Delay"
+  },
+  "Gain ×10⁻⁶": {
+    "en_GB": "Gain ×10⁻⁶",
+    "pt_PT": "Gain ×10⁻⁶",
+    "fr_FR": "Gain ×10⁻⁶",
+    "es_ES": "Gain ×10⁻⁶",
+    "de_DE": "Gain ×10⁻⁶",
+    "it_IT": "Gain ×10⁻⁶",
+    "nl_NL": "Gain ×10⁻⁶",
+    "pl_PL": "Gain ×10⁻⁶"
+  },
+  "Leak ×10⁻³": {
+    "en_GB": "Leak ×10⁻³",
+    "pt_PT": "Leak ×10⁻³",
+    "fr_FR": "Leak ×10⁻³",
+    "es_ES": "Leak ×10⁻³",
+    "de_DE": "Leak ×10⁻³",
+    "it_IT": "Leak ×10⁻³",
+    "nl_NL": "Leak ×10⁻³",
+    "pl_PL": "Leak ×10⁻³"
+  },
+  "ANF Taps": {
+    "en_GB": "ANF Taps",
+    "pt_PT": "ANF Taps",
+    "fr_FR": "ANF Taps",
+    "es_ES": "ANF Taps",
+    "de_DE": "ANF Taps",
+    "it_IT": "ANF Taps",
+    "nl_NL": "ANF Taps",
+    "pl_PL": "ANF Taps"
+  },
+  "ANF Delay": {
+    "en_GB": "ANF Delay",
+    "pt_PT": "ANF Delay",
+    "fr_FR": "ANF Delay",
+    "es_ES": "ANF Delay",
+    "de_DE": "ANF Delay",
+    "it_IT": "ANF Delay",
+    "nl_NL": "ANF Delay",
+    "pl_PL": "ANF Delay"
+  },
+  "ANF Gain ×10⁻⁶": {
+    "en_GB": "ANF Gain ×10⁻⁶",
+    "pt_PT": "ANF Gain ×10⁻⁶",
+    "fr_FR": "ANF Gain ×10⁻⁶",
+    "es_ES": "ANF Gain ×10⁻⁶",
+    "de_DE": "ANF Gain ×10⁻⁶",
+    "it_IT": "ANF Gain ×10⁻⁶",
+    "nl_NL": "ANF Gain ×10⁻⁶",
+    "pl_PL": "ANF Gain ×10⁻⁶"
+  },
+  "ANF Leak ×10⁻³": {
+    "en_GB": "ANF Leak ×10⁻³",
+    "pt_PT": "ANF Leak ×10⁻³",
+    "fr_FR": "ANF Leak ×10⁻³",
+    "es_ES": "ANF Leak ×10⁻³",
+    "de_DE": "ANF Leak ×10⁻³",
+    "it_IT": "ANF Leak ×10⁻³",
+    "nl_NL": "ANF Leak ×10⁻³",
+    "pl_PL": "ANF Leak ×10⁻³"
+  },
+  "Gain Method": {
+    "en_GB": "Gain Method",
+    "pt_PT": "Gain Method",
+    "fr_FR": "Gain Method",
+    "es_ES": "Gain Method",
+    "de_DE": "Gain Method",
+    "it_IT": "Gain Method",
+    "nl_NL": "Gain Method",
+    "pl_PL": "Gain Method"
+  },
+  "NPE Method": {
+    "en_GB": "NPE Method",
+    "pt_PT": "NPE Method",
+    "fr_FR": "NPE Method",
+    "es_ES": "NPE Method",
+    "de_DE": "NPE Method",
+    "it_IT": "NPE Method",
+    "nl_NL": "NPE Method",
+    "pl_PL": "NPE Method"
+  },
+  "T1": {
+    "en_GB": "T1",
+    "pt_PT": "T1",
+    "fr_FR": "T1",
+    "es_ES": "T1",
+    "de_DE": "T1",
+    "it_IT": "T1",
+    "nl_NL": "T1",
+    "pl_PL": "T1"
+  },
+  "T2": {
+    "en_GB": "T2",
+    "pt_PT": "T2",
+    "fr_FR": "T2",
+    "es_ES": "T2",
+    "de_DE": "T2",
+    "it_IT": "T2",
+    "nl_NL": "T2",
+    "pl_PL": "T2"
+  },
+  "AE Filter": {
+    "en_GB": "AE Filter",
+    "pt_PT": "AE Filter",
+    "fr_FR": "AE Filter",
+    "es_ES": "AE Filter",
+    "de_DE": "AE Filter",
+    "it_IT": "AE Filter",
+    "nl_NL": "AE Filter",
+    "pl_PL": "AE Filter"
+  },
+  "Level (%)": {
+    "en_GB": "Level (%)",
+    "pt_PT": "Level (%)",
+    "fr_FR": "Level (%)",
+    "es_ES": "Level (%)",
+    "de_DE": "Level (%)",
+    "it_IT": "Level (%)",
+    "nl_NL": "Level (%)",
+    "pl_PL": "Level (%)"
+  },
+  "Factor (%)": {
+    "en_GB": "Factor (%)",
+    "pt_PT": "Factor (%)",
+    "fr_FR": "Factor (%)",
+    "es_ES": "Factor (%)",
+    "de_DE": "Factor (%)",
+    "it_IT": "Factor (%)",
+    "nl_NL": "Factor (%)",
+    "pl_PL": "Factor (%)"
+  },
+  "Rate (s)": {
+    "en_GB": "Rate (s)",
+    "pt_PT": "Rate (s)",
+    "fr_FR": "Rate (s)",
+    "es_ES": "Rate (s)",
+    "de_DE": "Rate (s)",
+    "it_IT": "Rate (s)",
+    "nl_NL": "Rate (s)",
+    "pl_PL": "Rate (s)"
+  },
+  "Taper (%)": {
+    "en_GB": "Taper (%)",
+    "pt_PT": "Taper (%)",
+    "fr_FR": "Taper (%)",
+    "es_ES": "Taper (%)",
+    "de_DE": "Taper (%)",
+    "it_IT": "Taper (%)",
+    "nl_NL": "Taper (%)",
+    "pl_PL": "Taper (%)"
+  },
+  "Reduction (dB)": {
+    "en_GB": "Reduction (dB)",
+    "pt_PT": "Reduction (dB)",
+    "fr_FR": "Reduction (dB)",
+    "es_ES": "Reduction (dB)",
+    "de_DE": "Reduction (dB)",
+    "it_IT": "Reduction (dB)",
+    "nl_NL": "Reduction (dB)",
+    "pl_PL": "Reduction (dB)"
+  },
+  "Smoothing (%)": {
+    "en_GB": "Smoothing (%)",
+    "pt_PT": "Smoothing (%)",
+    "fr_FR": "Smoothing (%)",
+    "es_ES": "Smoothing (%)",
+    "de_DE": "Smoothing (%)",
+    "it_IT": "Smoothing (%)",
+    "nl_NL": "Smoothing (%)",
+    "pl_PL": "Smoothing (%)"
+  },
+  "Whitening (%)": {
+    "en_GB": "Whitening (%)",
+    "pt_PT": "Whitening (%)",
+    "fr_FR": "Whitening (%)",
+    "es_ES": "Whitening (%)",
+    "de_DE": "Whitening (%)",
+    "it_IT": "Whitening (%)",
+    "nl_NL": "Whitening (%)",
+    "pl_PL": "Whitening (%)"
+  },
+  "Profile rescale (dB)": {
+    "en_GB": "Profile rescale (dB)",
+    "pt_PT": "Profile rescale (dB)",
+    "fr_FR": "Profile rescale (dB)",
+    "es_ES": "Profile rescale (dB)",
+    "de_DE": "Profile rescale (dB)",
+    "it_IT": "Profile rescale (dB)",
+    "nl_NL": "Profile rescale (dB)",
+    "pl_PL": "Profile rescale (dB)"
+  },
+  "SNR Threshold (unavailable)": {
+    "en_GB": "SNR Threshold (unavailable)",
+    "pt_PT": "SNR Threshold (indisponível)",
+    "fr_FR": "SNR Threshold (indisponible)",
+    "es_ES": "SNR Threshold (no disponible)",
+    "de_DE": "SNR Threshold (nicht verfügbar)",
+    "it_IT": "SNR Threshold (non disponibile)",
+    "nl_NL": "SNR Threshold (niet beschikbaar)",
+    "pl_PL": "SNR Threshold (niedostępny)"
+  },
+  "libspecbleach algorithm": {
+    "en_GB": "libspecbleach algorithm",
+    "pt_PT": "libspecbleach algorithm",
+    "fr_FR": "libspecbleach algorithm",
+    "es_ES": "libspecbleach algorithm",
+    "de_DE": "libspecbleach algorithm",
+    "it_IT": "libspecbleach algorithm",
+    "nl_NL": "libspecbleach algorithm",
+    "pl_PL": "libspecbleach algorithm"
+  },
+  "Model": {
+    "en_GB": "Model",
+    "pt_PT": "Model",
+    "fr_FR": "Model",
+    "es_ES": "Model",
+    "de_DE": "Model",
+    "it_IT": "Model",
+    "nl_NL": "Model",
+    "pl_PL": "Model"
+  },
+  "Mask Floor (dB)": {
+    "en_GB": "Mask Floor (dB)",
+    "pt_PT": "Mask Floor (dB)",
+    "fr_FR": "Mask Floor (dB)",
+    "es_ES": "Mask Floor (dB)",
+    "de_DE": "Mask Floor (dB)",
+    "it_IT": "Mask Floor (dB)",
+    "nl_NL": "Mask Floor (dB)",
+    "pl_PL": "Mask Floor (dB)"
+  },
+  "Max Gain (dB)": {
+    "en_GB": "Max Gain (dB)",
+    "pt_PT": "Max Gain (dB)",
+    "fr_FR": "Max Gain (dB)",
+    "es_ES": "Max Gain (dB)",
+    "de_DE": "Max Gain (dB)",
+    "it_IT": "Max Gain (dB)",
+    "nl_NL": "Max Gain (dB)",
+    "pl_PL": "Max Gain (dB)"
+  },
+  "Alpha": {
+    "en_GB": "Alpha",
+    "pt_PT": "Alpha",
+    "fr_FR": "Alpha",
+    "es_ES": "Alpha",
+    "de_DE": "Alpha",
+    "it_IT": "Alpha",
+    "nl_NL": "Alpha",
+    "pl_PL": "Alpha"
+  },
+  "Alpha Knee (dB)": {
+    "en_GB": "Alpha Knee (dB)",
+    "pt_PT": "Alpha Knee (dB)",
+    "fr_FR": "Alpha Knee (dB)",
+    "es_ES": "Alpha Knee (dB)",
+    "de_DE": "Alpha Knee (dB)",
+    "it_IT": "Alpha Knee (dB)",
+    "nl_NL": "Alpha Knee (dB)",
+    "pl_PL": "Alpha Knee (dB)"
+  },
+  "Tau (s)": {
+    "en_GB": "Tau (s)",
+    "pt_PT": "Tau (s)",
+    "fr_FR": "Tau (s)",
+    "es_ES": "Tau (s)",
+    "de_DE": "Tau (s)",
+    "it_IT": "Tau (s)",
+    "nl_NL": "Tau (s)",
+    "pl_PL": "Tau (s)"
+  },
+  "Smooth Attack (ms)": {
+    "en_GB": "Smooth Attack (ms)",
+    "pt_PT": "Smooth Attack (ms)",
+    "fr_FR": "Smooth Attack (ms)",
+    "es_ES": "Smooth Attack (ms)",
+    "de_DE": "Smooth Attack (ms)",
+    "it_IT": "Smooth Attack (ms)",
+    "nl_NL": "Smooth Attack (ms)",
+    "pl_PL": "Smooth Attack (ms)"
+  },
+  "Smooth Release (ms)": {
+    "en_GB": "Smooth Release (ms)",
+    "pt_PT": "Smooth Release (ms)",
+    "fr_FR": "Smooth Release (ms)",
+    "es_ES": "Smooth Release (ms)",
+    "de_DE": "Smooth Release (ms)",
+    "it_IT": "Smooth Release (ms)",
+    "nl_NL": "Smooth Release (ms)",
+    "pl_PL": "Smooth Release (ms)"
+  },
+  "Hann": {
+    "en_GB": "Hann",
+    "pt_PT": "Hann",
+    "fr_FR": "Hann",
+    "es_ES": "Hann",
+    "de_DE": "Hann",
+    "it_IT": "Hann",
+    "nl_NL": "Hann",
+    "pl_PL": "Hann"
+  },
+  "Hamming": {
+    "en_GB": "Hamming",
+    "pt_PT": "Hamming",
+    "fr_FR": "Hamming",
+    "es_ES": "Hamming",
+    "de_DE": "Hamming",
+    "it_IT": "Hamming",
+    "nl_NL": "Hamming",
+    "pl_PL": "Hamming"
+  },
+  "Blackman": {
+    "en_GB": "Blackman",
+    "pt_PT": "Blackman",
+    "fr_FR": "Blackman",
+    "es_ES": "Blackman",
+    "de_DE": "Blackman",
+    "it_IT": "Blackman",
+    "nl_NL": "Blackman",
+    "pl_PL": "Blackman"
+  },
+  "Zoom": {
+    "en_GB": "Zoom",
+    "pt_PT": "Zoom",
+    "fr_FR": "Zoom",
+    "es_ES": "Zoom",
+    "de_DE": "Zoom",
+    "it_IT": "Zoom",
+    "nl_NL": "Zoom",
+    "pl_PL": "Zoom"
+  },
+  "Target (dBFS)": {
+    "en_GB": "Target (dBFS)",
+    "pt_PT": "Alvo (dBFS)",
+    "fr_FR": "Cible (dBFS)",
+    "es_ES": "Objetivo (dBFS)",
+    "de_DE": "Ziel (dBFS)",
+    "it_IT": "Obiettivo (dBFS)",
+    "nl_NL": "Doel (dBFS)",
+    "pl_PL": "Cel (dBFS)"
+  },
+  "Maximum boost (dB)": {
+    "en_GB": "Maximum boost (dB)",
+    "pt_PT": "Boost máximo (dB)",
+    "fr_FR": "Gain maximal (dB)",
+    "es_ES": "Refuerzo máximo (dB)",
+    "de_DE": "Maximale Anhebung (dB)",
+    "it_IT": "Boost massimo (dB)",
+    "nl_NL": "Maximale versterking (dB)",
+    "pl_PL": "Maksymalne wzmocnienie (dB)"
+  },
+  "Noise Gate (dBFS)": {
+    "en_GB": "Noise Gate (dBFS)",
+    "pt_PT": "Noise Gate (dBFS)",
+    "fr_FR": "Noise Gate (dBFS)",
+    "es_ES": "Noise Gate (dBFS)",
+    "de_DE": "Noise Gate (dBFS)",
+    "it_IT": "Noise Gate (dBFS)",
+    "nl_NL": "Noise Gate (dBFS)",
+    "pl_PL": "Noise Gate (dBFS)"
+  },
+  "Attack (ms)": {
+    "en_GB": "Attack (ms)",
+    "pt_PT": "Ataque (ms)",
+    "fr_FR": "Attaque (ms)",
+    "es_ES": "Ataque (ms)",
+    "de_DE": "Anstieg (ms)",
+    "it_IT": "Attacco (ms)",
+    "nl_NL": "Aanval (ms)",
+    "pl_PL": "Narastanie (ms)"
+  },
+  "Release (ms)": {
+    "en_GB": "Release (ms)",
+    "pt_PT": "Libertação (ms)",
+    "fr_FR": "Relâchement (ms)",
+    "es_ES": "Liberación (ms)",
+    "de_DE": "Abfall (ms)",
+    "it_IT": "Rilascio (ms)",
+    "nl_NL": "Herstel (ms)",
+    "pl_PL": "Opadanie (ms)"
+  },
+  "FFT": {
+    "en_GB": "FFT",
+    "pt_PT": "FFT",
+    "fr_FR": "FFT",
+    "es_ES": "FFT",
+    "de_DE": "FFT",
+    "it_IT": "FFT",
+    "nl_NL": "FFT",
+    "pl_PL": "FFT"
+  },
+  "WDSP EMNR": {
+    "en_GB": "WDSP EMNR",
+    "pt_PT": "WDSP EMNR",
+    "fr_FR": "WDSP EMNR",
+    "es_ES": "WDSP EMNR",
+    "de_DE": "WDSP EMNR",
+    "it_IT": "WDSP EMNR",
+    "nl_NL": "WDSP EMNR",
+    "pl_PL": "WDSP EMNR"
+  },
+  "RNNoise · 48000 Hz · 480-sample frames": {
+    "en_GB": "RNNoise · 48000 Hz · 480-sample frames",
+    "pt_PT": "RNNoise · 48000 Hz · 480-sample frames",
+    "fr_FR": "RNNoise · 48000 Hz · 480-sample frames",
+    "es_ES": "RNNoise · 48000 Hz · 480-sample frames",
+    "de_DE": "RNNoise · 48000 Hz · 480-sample frames",
+    "it_IT": "RNNoise · 48000 Hz · 480-sample frames",
+    "nl_NL": "RNNoise · 48000 Hz · 480-sample frames",
+    "pl_PL": "RNNoise · 48000 Hz · 480-sample frames"
+  },
+  "libspecbleach 0.4.1 · adapted API": {
+    "en_GB": "libspecbleach 0.4.1 · adapted API",
+    "pt_PT": "libspecbleach 0.4.1 · adapted API",
+    "fr_FR": "libspecbleach 0.4.1 · adapted API",
+    "es_ES": "libspecbleach 0.4.1 · adapted API",
+    "de_DE": "libspecbleach 0.4.1 · adapted API",
+    "it_IT": "libspecbleach 0.4.1 · adapted API",
+    "nl_NL": "libspecbleach 0.4.1 · adapted API",
+    "pl_PL": "libspecbleach 0.4.1 · adapted API"
+  },
+  "WDSP NNR · four original models": {
+    "en_GB": "WDSP NNR · four original models",
+    "pt_PT": "WDSP NNR · four original models",
+    "fr_FR": "WDSP NNR · four original models",
+    "es_ES": "WDSP NNR · four original models",
+    "de_DE": "WDSP NNR · four original models",
+    "it_IT": "WDSP NNR · four original models",
+    "nl_NL": "WDSP NNR · four original models",
+    "pl_PL": "WDSP NNR · four original models"
+  },
+  "dBFS / bin": {
+    "en_GB": "dBFS / bin",
+    "pt_PT": "dBFS / bin",
+    "fr_FR": "dBFS / bin",
+    "es_ES": "dBFS / bin",
+    "de_DE": "dBFS / bin",
+    "it_IT": "dBFS / bin",
+    "nl_NL": "dBFS / bin",
+    "pl_PL": "dBFS / bin"
+  },
+  "Time (s)": {
+    "en_GB": "Time (s)",
+    "pt_PT": "Tempo (s)",
+    "fr_FR": "Temps (s)",
+    "es_ES": "Tiempo (s)",
+    "de_DE": "Zeit (s)",
+    "it_IT": "Tempo (s)",
+    "nl_NL": "Tijd (s)",
+    "pl_PL": "Czas (s)"
+  },
+  "Applies to Trained gain method": {
+    "en_GB": "Applies to Trained gain method",
+    "pt_PT": "Aplica-se ao método Trained",
+    "fr_FR": "S’applique à la méthode Trained",
+    "es_ES": "Se aplica al método Trained",
+    "de_DE": "Gilt für die Trained-Methode",
+    "it_IT": "Si applica al metodo Trained",
+    "nl_NL": "Geldt voor de Trained-methode",
+    "pl_PL": "Dotyczy metody Trained"
+  },
+  "Requested DSP is unavailable; current filter was kept.": {
+    "en_GB": "Requested DSP is unavailable; current filter was kept.",
+    "pt_PT": "O DSP pedido está indisponível; foi mantido o filtro atual.",
+    "fr_FR": "Le DSP demandé est indisponible ; le filtre actuel est conservé.",
+    "es_ES": "El DSP solicitado no está disponible; se conserva el filtro actual.",
+    "de_DE": "Angeforderter DSP nicht verfügbar; aktueller Filter beibehalten.",
+    "it_IT": "DSP richiesto non disponibile; mantenuto il filtro attuale.",
+    "nl_NL": "Gevraagde DSP niet beschikbaar; huidig filter behouden.",
+    "pl_PL": "Żądany DSP jest niedostępny; zachowano bieżący filtr."
+  },
+  "Post-DSP mono monitor (L+R)/2, before output gain.": {
+    "en_GB": "Post-DSP mono monitor (L+R)/2, before output gain.",
+    "pt_PT": "Monitor mono (L+R)/2 após DSP, antes do ganho de saída.",
+    "fr_FR": "Moniteur mono (L+R)/2 après DSP, avant le gain de sortie.",
+    "es_ES": "Monitor mono (L+R)/2 tras DSP, antes de la ganancia de salida.",
+    "de_DE": "Mono-Monitor (L+R)/2 nach DSP, vor der Ausgangsverstärkung.",
+    "it_IT": "Monitor mono (L+R)/2 dopo DSP, prima del guadagno di uscita.",
+    "nl_NL": "Mono-monitor (L+R)/2 na DSP, vóór uitgangsversterking.",
+    "pl_PL": "Monitor mono (L+R)/2 po DSP, przed wzmocnieniem wyjścia."
+  },
+  "AF low-pass": {
+    "en_GB": "AF low-pass",
+    "pt_PT": "Filtro AF passa-baixo",
+    "fr_FR": "Filtre AF passe-bas",
+    "es_ES": "Filtro AF paso bajo",
+    "de_DE": "AF-Tiefpass",
+    "it_IT": "Filtro AF passa-basso",
+    "nl_NL": "AF-laagdoorlaat",
+    "pl_PL": "Filtr dolnoprzepustowy AF"
+  },
+  "AGC WDSP": {
+    "en_GB": "AGC WDSP",
+    "pt_PT": "AGC WDSP",
+    "fr_FR": "AGC WDSP",
+    "es_ES": "AGC WDSP",
+    "de_DE": "AGC WDSP",
+    "it_IT": "AGC WDSP",
+    "nl_NL": "AGC WDSP",
+    "pl_PL": "AGC WDSP"
+  },
+  "NR position": {
+    "en_GB": "NR position",
+    "pt_PT": "Posição do NR",
+    "fr_FR": "Position du NR",
+    "es_ES": "Posición del NR",
+    "de_DE": "NR-Position",
+    "it_IT": "Posizione NR",
+    "nl_NL": "NR-positie",
+    "pl_PL": "Pozycja NR"
+  },
+  "AGC target (dBFS)": {
+    "en_GB": "AGC target (dBFS)",
+    "pt_PT": "Alvo AGC (dBFS)",
+    "fr_FR": "Cible AGC (dBFS)",
+    "es_ES": "Objetivo AGC (dBFS)",
+    "de_DE": "AGC-Ziel (dBFS)",
+    "it_IT": "Obiettivo AGC (dBFS)",
+    "nl_NL": "AGC-doel (dBFS)",
+    "pl_PL": "Cel AGC (dBFS)"
+  },
+  "AGC max boost (dB)": {
+    "en_GB": "AGC max boost (dB)",
+    "pt_PT": "Ganho máximo AGC (dB)",
+    "fr_FR": "Gain maximal AGC (dB)",
+    "es_ES": "Ganancia máxima AGC (dB)",
+    "de_DE": "AGC-Maximalverstärkung (dB)",
+    "it_IT": "Guadagno massimo AGC (dB)",
+    "nl_NL": "Maximale AGC-versterking (dB)",
+    "pl_PL": "Maks. wzmocnienie AGC (dB)"
+  },
+  "Gain limit threshold (dBFS)": {
+    "en_GB": "Gain limit threshold (dBFS)",
+    "pt_PT": "Limiar de ganho (dBFS)",
+    "fr_FR": "Seuil de gain (dBFS)",
+    "es_ES": "Umbral de ganancia (dBFS)",
+    "de_DE": "Verstärkungsschwelle (dBFS)",
+    "it_IT": "Soglia di guadagno (dBFS)",
+    "nl_NL": "Versterkingsdrempel (dBFS)",
+    "pl_PL": "Próg wzmocnienia (dBFS)"
+  },
+  "AGC attack (ms)": {
+    "en_GB": "AGC attack (ms)",
+    "pt_PT": "Ataque AGC (ms)",
+    "fr_FR": "Attaque AGC (ms)",
+    "es_ES": "Ataque AGC (ms)",
+    "de_DE": "AGC-Ansprechzeit (ms)",
+    "it_IT": "Attacco AGC (ms)",
+    "nl_NL": "AGC-aanlooptijd (ms)",
+    "pl_PL": "Atak AGC (ms)"
+  },
+  "AGC release (ms)": {
+    "en_GB": "AGC release (ms)",
+    "pt_PT": "Recuperação AGC (ms)",
+    "fr_FR": "Relâchement AGC (ms)",
+    "es_ES": "Recuperación AGC (ms)",
+    "de_DE": "AGC-Abklingzeit (ms)",
+    "it_IT": "Rilascio AGC (ms)",
+    "nl_NL": "AGC-hersteltijd (ms)",
+    "pl_PL": "Powrót AGC (ms)"
+  },
+  "Weak signal": {
+    "en_GB": "Weak signal",
+    "pt_PT": "Sinal fraco",
+    "fr_FR": "Signal faible",
+    "es_ES": "Señal débil",
+    "de_DE": "Schwaches Signal",
+    "it_IT": "Segnale debole",
+    "nl_NL": "Zwak signaal",
+    "pl_PL": "Słaby sygnał"
+  },
+  "Strong signal": {
+    "en_GB": "Strong signal",
+    "pt_PT": "Sinal forte",
+    "fr_FR": "Signal fort",
+    "es_ES": "Señal fuerte",
+    "de_DE": "Starkes Signal",
+    "it_IT": "Segnale forte",
+    "nl_NL": "Sterk signaal",
+    "pl_PL": "Silny sygnał"
+  },
+  "Switch above (dBFS RMS)": {
+    "en_GB": "Switch above (dBFS RMS)",
+    "pt_PT": "Comutar acima (dBFS RMS)",
+    "fr_FR": "Basculer au-dessus (dBFS RMS)",
+    "es_ES": "Cambiar por encima (dBFS RMS)",
+    "de_DE": "Umschalten oberhalb (dBFS RMS)",
+    "it_IT": "Commutare sopra (dBFS RMS)",
+    "nl_NL": "Omschakelen boven (dBFS RMS)",
+    "pl_PL": "Przełącz powyżej (dBFS RMS)"
+  },
+  "Hysteresis (dB)": {
+    "en_GB": "Hysteresis (dB)",
+    "pt_PT": "Histerese (dB)",
+    "fr_FR": "Hystérésis (dB)",
+    "es_ES": "Histéresis (dB)",
+    "de_DE": "Hysterese (dB)",
+    "it_IT": "Isteresi (dB)",
+    "nl_NL": "Hysterese (dB)",
+    "pl_PL": "Histereza (dB)"
+  },
+  "Switch attack (ms)": {
+    "en_GB": "Switch attack (ms)",
+    "pt_PT": "Ataque da comutação (ms)",
+    "fr_FR": "Attaque de commutation (ms)",
+    "es_ES": "Ataque del cambio (ms)",
+    "de_DE": "Umschalt-Ansprechzeit (ms)",
+    "it_IT": "Attacco commutazione (ms)",
+    "nl_NL": "Omschakelvertraging (ms)",
+    "pl_PL": "Atak przełączania (ms)"
+  },
+  "Return delay (ms)": {
+    "en_GB": "Return delay (ms)",
+    "pt_PT": "Tempo de retorno (ms)",
+    "fr_FR": "Délai de retour (ms)",
+    "es_ES": "Tiempo de retorno (ms)",
+    "de_DE": "Rückkehrverzögerung (ms)",
+    "it_IT": "Ritardo di ritorno (ms)",
+    "nl_NL": "Terugkeervertraging (ms)",
+    "pl_PL": "Opóźnienie powrotu (ms)"
+  },
+  "Crossfade (ms)": {
+    "en_GB": "Crossfade (ms)",
+    "pt_PT": "Transição gradual (ms)",
+    "fr_FR": "Fondu croisé (ms)",
+    "es_ES": "Fundido cruzado (ms)",
+    "de_DE": "Überblendung (ms)",
+    "it_IT": "Dissolvenza (ms)",
+    "nl_NL": "Overvloeien (ms)",
+    "pl_PL": "Przenikanie (ms)"
+  },
+  "Manual": {
+    "en_GB": "Manual",
+    "pt_PT": "Manual",
+    "fr_FR": "Manuel",
+    "es_ES": "Manual",
+    "de_DE": "Manuell",
+    "it_IT": "Manuale",
+    "nl_NL": "Handmatig",
+    "pl_PL": "Ręczny"
+  },
+  "AGC / automatic NR settings": {
+    "en_GB": "AGC / automatic NR settings",
+    "pt_PT": "Definições AGC / NR automático",
+    "fr_FR": "Réglages AGC / NR automatique",
+    "es_ES": "Ajustes AGC / NR automático",
+    "de_DE": "AGC / automatische NR",
+    "it_IT": "Impostazioni AGC / NR automatico",
+    "nl_NL": "AGC / automatische NR-instellingen",
+    "pl_PL": "Ustawienia AGC / automatyczny NR"
+  },
+  "Show AGC / AUTO NR": {
+    "en_GB": "Show AGC / AUTO NR",
+    "pt_PT": "Mostrar AGC / AUTO NR",
+    "fr_FR": "Afficher AGC / AUTO NR",
+    "es_ES": "Mostrar AGC / AUTO NR",
+    "de_DE": "AGC / AUTO NR anzeigen",
+    "it_IT": "Mostra AGC / AUTO NR",
+    "nl_NL": "AGC / AUTO NR tonen",
+    "pl_PL": "Pokaż AGC / AUTO NR"
+  },
+  "Active button background": {
+    "en_GB": "Active button background",
+    "pt_PT": "Fundo dos botões ativos",
+    "fr_FR": "Fond des boutons actifs",
+    "es_ES": "Fondo de botones activos",
+    "de_DE": "Hintergrund aktiver Tasten",
+    "it_IT": "Sfondo pulsanti attivi",
+    "nl_NL": "Achtergrond actieve knoppen",
+    "pl_PL": "Tło aktywnych przycisków"
+  },
+  "Accent / highlights": {
+    "en_GB": "Accent / highlights",
+    "pt_PT": "Realce / destaques",
+    "fr_FR": "Accent / surbrillance",
+    "es_ES": "Acento / resaltado",
+    "de_DE": "Akzent / Hervorhebung",
+    "it_IT": "Accento / evidenziazioni",
+    "nl_NL": "Accent / markeringen",
+    "pl_PL": "Akcent / wyróżnienia"
+  },
+  "AGC is software. A clipped radio/VAC input cannot be repaired. Zero boost attenuates strong signals without raising weak noise.": {
+    "pt_PT": "O AGC atua por software. Não recupera áudio já saturado no rádio/VAC. Ganho máximo zero atenua sinais fortes sem amplificar o ruído fraco."
+  },
+  "AUTO runs both filters continuously and aligns their delays. CPU use increases. Level is measured before AGC/NR/Leveler; tabs display parameters.": {
+    "pt_PT": "AUTO mantém os dois filtros ativos e alinha os atrasos. O consumo de CPU aumenta. O nível é medido antes do AGC/NR/Leveler; as abas mostram os parâmetros."
+  },
+  "AGC and AUTO NR controls are on the main screen. Stop audio before enabling them or changing the filter pair/position. NR Pre/Post-AGC is independent of NR2 Noise Post Processing.": {
+    "pt_PT": "Os controlos AGC e AUTO NR estão no ecrã principal. Pare o áudio para os ativar ou alterar o par/posição. Pre/Post-AGC é independente do pós-processamento de ruído do NR2."
+  },
+  "Post-DSP mono monitor (L+R)/2, before output gain. Spectra: 0–10 kHz; wheel zoom, drag pan, double-click reset.": {
+    "pt_PT": "Monitor mono (L+R)/2 após DSP, antes do ganho de saída. Espectros: 0–10 kHz; roda amplia, arrastar desloca, duplo clique repõe."
+  },
+  "Boost threshold (dBFS)": {
+    "pt_PT": "Limiar de amplificação (dBFS)",
+    "en_GB": "Boost threshold (dBFS)",
+    "fr_FR": "Seuil d’amplification (dBFS)",
+    "es_ES": "Umbral de amplificación (dBFS)",
+    "de_DE": "Verstärkungsschwelle (dBFS)",
+    "it_IT": "Soglia di amplificazione (dBFS)",
+    "nl_NL": "Versterkingsdrempel (dBFS)",
+    "pl_PL": "Próg wzmocnienia (dBFS)"
+  },
+  "Automatic text contrast": {
+    "pt_PT": "Contraste automático do texto",
+    "en_GB": "Automatic text contrast",
+    "fr_FR": "Contraste automatique du texte",
+    "es_ES": "Contraste automático del texto",
+    "de_DE": "Automatischer Textkontrast",
+    "it_IT": "Contrasto automatico del testo",
+    "nl_NL": "Automatisch tekstcontrast",
+    "pl_PL": "Automatyczny kontrast tekstu"
+  },
+  "Manual input gain applied before AF filtering, AGC and noise reduction. Positive values amplify the input.": {
+    "pt_PT": "Ganho manual antes do filtro AF, AGC e NR. Valores positivos amplificam a entrada."
+  },
+  "Final output gain after NR and RX Leveler. Excessive positive gain can clip the device output.": {
+    "pt_PT": "Ganho final após o DSP e Leveler. Um ganho positivo excessivo pode saturar a saída."
+  },
+  "Capture device. Changing it requires stopping the audio streams.": {
+    "pt_PT": "Dispositivo de captura. Para o substituir é necessário parar os streams."
+  },
+  "Playback device, independent of the capture device. Changing it requires stopping audio.": {
+    "pt_PT": "Dispositivo de reprodução, independente da entrada. A substituição requer parar áudio."
+  },
+  "Samples per second at the audio interface. Lower rates can reduce CPU but increase a fixed FFT window duration. RNNoise requires 48000 Hz.": {
+    "pt_PT": "Amostras por segundo. Taxas menores podem reduzir CPU mas aumentar a duração da FFT. RNNoise exige 48000 Hz."
+  },
+  "PortAudio callback buffer in frames. Smaller values trade scheduling tolerance for latency; they do not improve noise reduction.": {
+    "pt_PT": "Buffer PortAudio em frames. Valores menores reduzem a tolerância a atrasos de execução, sem melhorar o NR."
+  },
+  "Requested playback queue at startup. At least two callback buffers are used.": {
+    "pt_PT": "Fila inicial de reprodução. São usados pelo menos dois buffers do callback."
+  },
+  "Average left and right before DSP. WDSP then computes one mono channel and duplicates it, reducing CPU.": {
+    "pt_PT": "Calcula a média dos canais antes do DSP. No WDSP processa um canal mono e duplica a saída, reduzindo CPU."
+  },
+  "Average the processed channels at the final device output.": {
+    "pt_PT": "Calcula a média dos canais processados na saída final."
+  },
+  "Fourth-order AF low-pass cutoff. A live change uses a short crossfade. This does not change the DSP sample rate.": {
+    "pt_PT": "Corte do filtro AF passa-baixo de quarta ordem. A mudança em execução usa uma transição gradual; não altera a amostragem."
+  },
+  "Length of the adaptive NR filter. More taps increase computation and change its ability to model correlated audio.": {
+    "pt_PT": "Comprimento do filtro adaptativo NR. Mais coeficientes aumentam o cálculo e alteram a modelação do áudio correlacionado."
+  },
+  "Delay, in samples, between the adaptive filter reference and current input.": {
+    "pt_PT": "Atraso da referência do filtro adaptativo, em amostras."
+  },
+  "Adaptation step of classic NR, expressed in millionths. Higher values adapt faster but may be less stable.": {
+    "pt_PT": "Passo de adaptação do NR clássico, em milionésimos. Valores altos adaptam mais depressa e podem reduzir a estabilidade."
+  },
+  "Leakage of classic NR coefficients, expressed in thousandths.": {
+    "pt_PT": "Fuga dos coeficientes do NR clássico, em milésimos."
+  },
+  "Enable the separate adaptive notch filter after classic NR. ANF suppresses steady tones; it is not another NR mode.": {
+    "pt_PT": "Liga o notch adaptativo independente após o NR clássico, para suprimir tons persistentes."
+  },
+  "Number of adaptive notch filter taps. Used only when ANF is enabled.": {
+    "pt_PT": "Número de coeficientes ANF. Só atua com ANF ligado."
+  },
+  "Adaptive notch reference delay in samples. Used only when ANF is enabled.": {
+    "pt_PT": "Atraso da referência ANF, em amostras. Só atua com ANF ligado."
+  },
+  "ANF adaptation step, expressed in millionths.": {
+    "pt_PT": "Passo de adaptação ANF, em milionésimos."
+  },
+  "ANF coefficient leakage, expressed in thousandths.": {
+    "pt_PT": "Fuga dos coeficientes ANF, em milésimos."
+  },
+  "Select the original EMNR spectral gain estimator: Linear, Log, Gamma or Trained.": {
+    "pt_PT": "Escolhe o estimador de ganho espectral EMNR: Linear, Log, Gamma ou Trained."
+  },
+  "Select the original EMNR noise-power estimator: OSMS, MMSE or NSTAT.": {
+    "pt_PT": "Escolhe o estimador de potência de ruído EMNR: OSMS, MMSE ou NSTAT."
+  },
+  "Original EMNR zeta threshold used by the Trained gain method. It is inactive with the other gain methods.": {
+    "pt_PT": "Limiar zeta original EMNR, usado no método Trained. Não atua nos outros métodos de ganho."
+  },
+  "Original EMNR AE t2 parameter used by the Trained gain method. It is inactive with the other gain methods.": {
+    "pt_PT": "Parâmetro ae.t2 original EMNR, usado no método Trained. Não atua nos outros métodos de ganho."
+  },
+  "Enable the original EMNR AE enhancement filter.": {
+    "pt_PT": "Liga o filtro de melhoria AE original do EMNR."
+  },
+  "Enable EMNR noise post processing. This is independent of the NR position before or after AGC.": {
+    "pt_PT": "Liga o pós-processamento de ruído EMNR. É independente da posição do NR antes/depois do AGC."
+  },
+  "Noise post-processing level, in percent. Only applied when Noise Post Processing is enabled.": {
+    "pt_PT": "Nível do pós-processamento de ruído, em percentagem. Só atua quando esse pós-processamento está ligado."
+  },
+  "Noise post-processing factor, in percent. Only applied when post processing is enabled.": {
+    "pt_PT": "Fator do pós-processamento de ruído, em percentagem. Só atua com pós-processamento ligado."
+  },
+  "Decay time constant of the noise post processor, in seconds.": {
+    "pt_PT": "Constante de tempo de decaimento do pós-processamento de ruído, em segundos."
+  },
+  "Taper of the noise post-processing weighting, in percent.": {
+    "pt_PT": "Afunilamento da ponderação do pós-processamento de ruído, em percentagem."
+  },
+  "Mix denoised RNNoise audio with its latency-aligned dry signal.": {
+    "pt_PT": "Mistura o áudio RNNoise com o sinal original alinhado pelo atraso do algoritmo."
+  },
+  "Gain before the RNNoise network with output compensation. Excessive input gain can saturate the network input.": {
+    "pt_PT": "Ganho antes da rede RNNoise, com compensação à saída. Ganho excessivo pode saturar a entrada da rede."
+  },
+  "Choose the built-in standard RNNoise model or a compatible external model. External model replacement requires stopping audio.": {
+    "pt_PT": "Modelo RNNoise standard integrado ou externo compatível. A substituição do ficheiro/modelo externo requer parar áudio."
+  },
+  "Relative path of the imported RNNoise model. The original RNNoise model format is required.": {
+    "pt_PT": "Caminho relativo do modelo importado. Exige o formato original de modelos RNNoise."
+  },
+  "Requested maximum noise reduction, converted from dB to the native suppression parameter.": {
+    "pt_PT": "Redução máxima pedida, convertida de dB para o parâmetro nativo de supressão."
+  },
+  "Native libspecbleach suppression-mask smoothing percentage.": {
+    "pt_PT": "Suavização nativa da máscara de supressão libspecbleach, em percentagem."
+  },
+  "Native libspecbleach noise-whitening percentage.": {
+    "pt_PT": "Percentagem nativa de branqueamento do ruído libspecbleach."
+  },
+  "Noise-profile power scale in dB, adapted to the current libspecbleach API.": {
+    "pt_PT": "Escala de potência do perfil de ruído, em dB, adaptada à API atual."
+  },
+  "Unavailable: this libspecbleach API exposes no equivalent SNR Threshold. This field does not control audio.": {
+    "pt_PT": "Indisponível: a API libspecbleach usada não expõe SNR Threshold equivalente. Este campo não controla o áudio."
+  },
+  "Choose Temporal, NLM or NLM plus DFTT in the bundled libspecbleach API.": {
+    "pt_PT": "Escolhe Temporal, NLM ou NLM + DFTT na API libspecbleach incluída."
+  },
+  "Mix processed SpecBleach audio with its latency-aligned dry signal.": {
+    "pt_PT": "Mistura o SpecBleach com o sinal original alinhado pelo atraso do algoritmo."
+  },
+  "Select one of the four original WDSP neural models. Live model changes can briefly re-prime the filter.": {
+    "pt_PT": "Escolhe um dos quatro modelos WDSP originais. A mudança em execução pode exigir uma breve inicialização do filtro."
+  },
+  "Lower bound for the neural suppression mask in dB. More negative values permit deeper attenuation.": {
+    "pt_PT": "Limite inferior da máscara neural, em dB. Valores mais negativos permitem maior atenuação."
+  },
+  "Maximum gain the neural stage may add, using the original WDSP limit.": {
+    "pt_PT": "Ganho máximo que a etapa neural pode acrescentar, respeitando o limite original WDSP."
+  },
+  "Reshape neural suppression gains. One leaves the shaping exponent unchanged; higher values deepen gains below the knee.": {
+    "pt_PT": "Remodela os ganhos neurais abaixo do knee. Um mantém o expoente; valores maiores aprofundam a atenuação."
+  },
+  "Gain knee, in dB, below which Alpha reshapes the neural mask.": {
+    "pt_PT": "Limiar de ganho, em dB, abaixo do qual Alpha remodela a máscara neural."
+  },
+  "Time constant of the neural input-power normalizer, in seconds. It affects recovery after level changes.": {
+    "pt_PT": "Constante de tempo da normalização de potência da entrada neural. Afeta a recuperação após mudanças de nível."
+  },
+  "Smoothing time for suppression engaging, in milliseconds. Zero uses the immediate model response.": {
+    "pt_PT": "Suavização da entrada da supressão, em ms. Zero usa a resposta imediata do modelo."
+  },
+  "Smoothing time for suppression relaxing, in milliseconds. Zero uses the immediate model response.": {
+    "pt_PT": "Suavização da libertação da supressão, em ms. Zero usa a resposta imediata do modelo."
+  },
+  "Apply original WDSP AGC. Prepared dry and AGC paths allow live enable and disable with a short ramp.": {
+    "pt_PT": "Aplica AGC WDSP original. Os caminhos preparado e direto permitem ligar/desligar em execução com uma rampa curta."
+  },
+  "NR Pre-AGC means NR before AGC. NR Post-AGC means AGC before NR. The audio streams remain open.": {
+    "pt_PT": "NR Pre-AGC significa NR antes do AGC; Post-AGC significa AGC antes do NR. Os streams continuam abertos."
+  },
+  "Nominal AGC output envelope target in dBFS, before subsequent processing and output gain.": {
+    "pt_PT": "Alvo nominal da envolvente de saída AGC, em dBFS, antes das etapas seguintes e do ganho final."
+  },
+  "Maximum positive AGC gain. Zero only attenuates strong signals and does not amplify weak noise.": {
+    "pt_PT": "Ganho positivo máximo AGC. Zero apenas atenua sinais fortes, sem amplificar o ruído fraco."
+  },
+  "Limit the maximum AGC gain using this input threshold. This is not a muting noise gate.": {
+    "pt_PT": "Limita o ganho máximo usando este limiar de entrada. Não é um gate que silencia o ruído."
+  },
+  "Original AGC attack time. Lookahead is four times this value per prepared stage; changing it can alter latency and cause a short transient.": {
+    "pt_PT": "Ataque original AGC. Cada etapa preparada reserva antecipação de quatro vezes este valor; alterá-lo muda a latência e pode causar um transiente curto."
+  },
+  "Original AGC decay time, controlling recovery after a strong input.": {
+    "pt_PT": "Tempo de recuperação AGC após uma entrada forte."
+  },
+  "Enable level-based selection between the chosen NR pair. Both engines remain warm while AUTO is suspended with OFF.": {
+    "pt_PT": "Seleciona o NR conforme o nível. Os dois motores mantêm-se preparados quando OFF suspende o AUTO."
+  },
+  "Noise reducer used for lower input levels. Clicking either member of the pair resumes AUTO after OFF.": {
+    "pt_PT": "NR usado para níveis baixos. Clicar num dos filtros do par retoma AUTO após OFF."
+  },
+  "Noise reducer used above the upper RMS threshold. It must differ from the weak-signal filter.": {
+    "pt_PT": "NR usado acima do limiar RMS superior. Tem de ser diferente do filtro de sinais fracos."
+  },
+  "Upper RMS audio threshold after input gain and AF filtering, before AGC, NR and Leveler. This is not RF signal strength.": {
+    "pt_PT": "Limiar RMS superior após ganho de entrada e filtro AF, antes do AGC/NR/Leveler. Mede áudio, não intensidade RF."
+  },
+  "Return threshold equals upper threshold minus this value. This prevents rapid toggling near the boundary.": {
+    "pt_PT": "O limiar de regresso é o limiar superior menos este valor. Evita trocas rápidas junto da fronteira."
+  },
+  "Time the upper-threshold condition must remain true before selecting the strong-signal NR.": {
+    "pt_PT": "Tempo durante o qual a condição superior tem de persistir antes de escolher o NR de sinais fortes."
+  },
+  "Time the lower-threshold condition must remain true before returning to the weak-signal NR.": {
+    "pt_PT": "Tempo durante o qual a condição inferior tem de persistir antes de regressar ao NR de sinais fracos."
+  },
+  "Crossfade duration between latency-aligned NR paths and AUTO bypass.": {
+    "pt_PT": "Duração da mistura gradual entre os caminhos NR alinhados e o bypass AUTO."
+  },
+  "Enable the independent RX output leveler after NR and AGC.": {
+    "pt_PT": "Liga o Leveler de receção independente após o NR e AGC."
+  },
+  "Nominal receive envelope target in dBFS. Final output gain can still change the device level.": {
+    "pt_PT": "Alvo nominal de envolvente, em dBFS. O ganho final ainda pode alterar o nível no dispositivo."
+  },
+  "Maximum positive leveler gain. It does not change the noise-reduction algorithm.": {
+    "pt_PT": "Ganho positivo máximo do Leveler; não altera o algoritmo NR."
+  },
+  "Below this fast RMS threshold, positive leveler gain returns toward unity. It does not mute the input.": {
+    "pt_PT": "Abaixo deste limiar RMS rápido, o ganho positivo regressa à unidade. Não silencia a entrada."
+  },
+  "Time for reducing leveler gain when the signal becomes too strong.": {
+    "pt_PT": "Tempo para reduzir o ganho do Leveler quando o sinal fica forte."
+  },
+  "Time for recovering leveler gain. A separate fast RMS detector limits boosting in noise pauses.": {
+    "pt_PT": "Tempo para recuperar o ganho. Um detector RMS rápido separado limita a amplificação nas pausas de ruído."
+  },
+  "Visualization of real audio samples. FFT and waterfall are audio spectra, not radio RF/IQ spectra.": {
+    "pt_PT": "Mostra amostras reais de áudio. FFT e waterfall são espectros AF, não RF/IQ do rádio."
+  },
+  "FFT size. Larger values improve frequency-bin spacing but span more time; this does not add DSP audio latency.": {
+    "pt_PT": "Tamanho da FFT. Mais pontos melhoram o espaçamento em frequência e abrangem mais tempo, sem acrescentar atraso ao DSP de áudio."
+  },
+  "FFT window, with coherent-gain amplitude calibration. Hann is the default.": {
+    "pt_PT": "Janela FFT com calibração da amplitude pelo ganho coerente. Hann é o valor inicial."
+  },
+  "Weight of the previous spectrum. Higher values make the trace respond more slowly.": {
+    "pt_PT": "Peso do espectro anterior. Valores maiores tornam a resposta visual mais lenta."
+  },
+  "Lowest displayed spectral amplitude in dBFS per bin. It changes only the display.": {
+    "pt_PT": "Amplitude mínima apresentada, em dBFS por bin. Só altera a visualização."
+  },
+  "Highest displayed spectral amplitude in dBFS per bin. It changes only the display.": {
+    "pt_PT": "Amplitude máxima apresentada, em dBFS por bin. Só altera a visualização."
+  },
+  "Base visual zoom. Mouse-wheel zoom is additional; dragging pans and double-click resets mouse zoom.": {
+    "pt_PT": "Ampliação visual base. A roda amplia adicionalmente, arrastar desloca e duplo clique repõe o zoom do rato."
+  },
+  "Keep the highest observed FFT-bin levels until Peak Hold is reset.": {
+    "pt_PT": "Conserva os maiores níveis de cada bin FFT até repor Peak Hold."
+  },
+  "Show output alone or input and output together, with matching frequency and amplitude scales.": {
+    "pt_PT": "Mostra só a saída ou entrada e saída, com as mesmas escalas de frequência e amplitude."
+  },
+  "Select the true left/right channel or their mono average. Stereo is deinterleaved before FFT.": {
+    "pt_PT": "Escolhe o canal esquerdo/direito real ou a média mono. O estéreo é separado antes da FFT."
+  },
+  "Normal view stops at 10 kHz. Diagnostic Nyquist view shows the full sampled band to investigate images or harmonics.": {
+    "pt_PT": "A vista normal termina em 10 kHz. Nyquist mostra toda a banda amostrada para investigar imagens e harmónicas."
+  },
+  "Automatically choose readable rendered text when selected colors have poor contrast.": {
+    "pt_PT": "Escolhe texto legível quando as cores selecionadas têm pouco contraste."
+  },
+  "Enable or disable parameter-description balloons throughout the application.": {
+    "pt_PT": "Liga/desliga os balões de descrição dos parâmetros."
+  },
+  "Minimum": {
+    "pt_PT": "Mínimo"
+  },
+  "Maximum": {
+    "pt_PT": "Máximo"
+  },
+  "Step": {
+    "pt_PT": "Incremento"
+  },
+  "Options": {
+    "pt_PT": "Opções"
+  },
+  "Enabled": {
+    "pt_PT": "Ativado"
+  },
+  "Disabled": {
+    "pt_PT": "Desativado"
+  },
+  "Show parameter help balloons": {
+    "pt_PT": "Mostrar balões de ajuda dos parâmetros"
+  },
+  "Input and output": {
+    "pt_PT": "Entrada e saída"
+  },
+  "Output only": {
+    "pt_PT": "Só saída"
+  },
+  "Monitors": {
+    "pt_PT": "Monitores"
+  },
+  "Channel": {
+    "pt_PT": "Canal"
+  },
+  "Left": {
+    "pt_PT": "Esquerdo"
+  },
+  "Right": {
+    "pt_PT": "Direito"
+  },
+  "Range": {
+    "pt_PT": "Banda visual"
+  },
+  "AF · 10 kHz": {
+    "pt_PT": "AF · 10 kHz"
+  },
+  "Nyquist · diagnostics": {
+    "pt_PT": "Nyquist · diagnóstico"
+  },
+  "Input · before manual gain": {
+    "pt_PT": "Entrada · antes do ganho manual"
+  },
+  "Output · sent to device": {
+    "pt_PT": "Saída · enviada ao dispositivo"
+  },
+  "AGC before NR": {
+    "pt_PT": "AGC antes do NR"
+  },
+  "AGC after NR": {
+    "pt_PT": "AGC após o NR"
+  },
+  "Select two different available filters for AUTO.": {
+    "pt_PT": "Escolher dois filtros diferentes e disponíveis para AUTO."
+  },
+  "AGC unavailable": {
+    "pt_PT": "AGC indisponível"
+  },
+  "Input before gain. Frequency axes match the output. Time traces are not round-trip aligned.": {
+    "pt_PT": "Entrada antes do ganho. Eixos de frequência iguais à saída. As formas de onda não estão alinhadas pelo atraso total."
+  },
+  "Actual device output after gain and clipping. Wheel zoom, drag pan, double-click reset mouse zoom.": {
+    "pt_PT": "Saída efetiva após ganho e limitação. Roda amplia, arrastar desloca, duplo clique repõe o zoom do rato."
+  },
+  "AUTO keeps both filters warm even during OFF. Filled tabs show the audible filter; an underline marks the parameter page.": {
+    "pt_PT": "AUTO mantém ambos os filtros preparados mesmo em OFF. O fundo da aba indica o filtro audível; o sublinhado marca a página de parâmetros."
+  },
+  "AGC, its position and AUTO NR can be changed while audio runs. OFF suspends AUTO; clicking a member of its pair resumes it. External RNNoise model loading and device/rate/buffer changes still require stopping.": {
+    "pt_PT": "O AGC, a posição e AUTO NR podem mudar em execução. OFF suspende AUTO; clicar num filtro do par retoma-o. Carregar modelos RNNoise externos e mudar dispositivos/amostragem/buffer requer parar."
+  },
+  "Signal path": {
+    "pt_PT": "Cadeia de áudio",
+    "en_GB": "Signal path",
+    "fr_FR": "Chaîne audio",
+    "es_ES": "Cadena de audio",
+    "de_DE": "Signalweg",
+    "it_IT": "Percorso audio",
+    "nl_NL": "Signaalpad",
+    "pl_PL": "Tor sygnału"
+  },
+  "AF bandwidth adjusted to the sample rate.": {
+    "pt_PT": "Largura AF ajustada à taxa de amostragem.",
+    "en_GB": "AF bandwidth adjusted to the sample rate."
+  },
+  "Legacy profile: Mask Floor adjusted to the RX1 minimum of -60 dB.": {
+    "en_GB": "Legacy profile: Mask Floor adjusted to the RX1 minimum of -60 dB.",
+    "pt_PT": "Perfil antigo: Mask Floor ajustado ao mínimo RX1 de −60 dB."
+  },
+  "Smoothed peak: 300 ms average, rounded to 1 dB; updated 4 times/s. CLIP is held for 1 s.": {
+    "en_GB": "Smoothed peak: 300 ms average, rounded to 1 dB; updated 4 times/s. CLIP is held for 1 s.",
+    "pt_PT": "Pico suavizado: média de 300 ms, arredondada a 1 dB; atualização 4 vezes/s. CLIP permanece visível durante 1 s."
+  },
+  "AF Panadapter — spectrum + history": {
+    "en_GB": "AF Panadapter — spectrum + history",
+    "pt_PT": "Panadapter AF — espectro + histórico"
+  },
+  "Accumulated loud-block time before selecting the strong-signal NR. Brief dips lose evidence gradually; a 30 ms gap resets it. A decaying peak alone cannot trigger.": {
+    "en_GB": "Accumulated loud-block time before selecting the strong-signal NR. Brief dips lose evidence gradually; a 30 ms gap resets it. A decaying peak alone cannot trigger.",
+    "pt_PT": "Tempo acumulado de blocos fortes antes de selecionar o NR para sinais fortes. Pausas curtas perdem evidência gradualmente; uma pausa de 30 ms reinicia o ataque. A cauda de um pico, por si só, não provoca a comutação."
+  },
+  "Visualization of real audio samples. FFT is a calibrated line spectrum; AF Panadapter combines that spectrum with recent waterfall history. Neither is a radio RF/IQ spectrum.": {
+    "en_GB": "Visualization of real audio samples. FFT is a calibrated line spectrum; AF Panadapter combines that spectrum with recent waterfall history. Neither is a radio RF/IQ spectrum.",
+    "pt_PT": "Visualização de amostras reais de áudio. FFT mostra o espectro em linha calibrado; Panadapter AF combina esse espectro com o histórico waterfall recente. Não representam RF/IQ do rádio."
+  },
+  "Detection method": {
+    "pt_PT": "Método de deteção",
+    "en_GB": "Detection method"
+  },
+  "Fixed threshold": {
+    "pt_PT": "Limiar fixo",
+    "en_GB": "Fixed threshold"
+  },
+  "Adaptive": {
+    "pt_PT": "Adaptativo",
+    "en_GB": "Adaptive"
+  },
+  "Signal above noise (dB)": {
+    "pt_PT": "Sinal acima do ruído (dB)",
+    "en_GB": "Signal above noise (dB)"
+  },
+  "Noise tracking (ms)": {
+    "pt_PT": "Seguimento do ruído (ms)",
+    "en_GB": "Noise tracking (ms)"
+  },
+  "Detector smoothing (ms)": {
+    "pt_PT": "Suavização do detetor (ms)",
+    "en_GB": "Detector smoothing (ms)"
+  },
+  "AGC settings": {
+    "pt_PT": "Definições AGC",
+    "en_GB": "AGC settings"
+  },
+  "Tap A · Input gain": {
+    "pt_PT": "Tap A · Ganho de entrada",
+    "en_GB": "Tap A · Input gain"
+  },
+  "Tap B · Output gain": {
+    "pt_PT": "Tap B · Ganho de saída",
+    "en_GB": "Tap B · Output gain"
+  },
+  "AUTO keeps both filters warm even during OFF. Select AUTO to resume; NR tabs only open settings while AUTO is enabled.": {
+    "pt_PT": "OFF suspende o NR. AUTO abre as afinações; um novo clique, já selecionado, desativa. Com AUTO ativo, as abas NR apenas abrem afinações.",
+    "en_GB": "AUTO keeps both filters warm even during OFF. Select AUTO to resume; NR tabs only open settings while AUTO is enabled."
+  },
+  "Tap A - Input gain": {
+    "en_GB": "Tap A - Input gain",
+    "pt_PT": "Tap A · Ganho de entrada"
+  },
+  "Tap B - Output gain": {
+    "en_GB": "Tap B - Output gain",
+    "pt_PT": "Tap B · Ganho de saída"
+  },
+  "Amplitude zoom": {
+    "en_GB": "Amplitude zoom",
+    "pt_PT": "Amplitude ×"
+  },
+  "Actual device output after gain and clipping. The selected frequency range applies independently to each monitor.": {
+    "en_GB": "Actual device output after gain and clipping. The selected frequency range applies independently to each monitor.",
+    "pt_PT": "Saída enviada ao dispositivo após ganho e limitação. A banda visual escolhida aplica-se integralmente a cada monitor."
+  },
+  "Choose a fixed input RMS threshold or a threshold relative to the estimated background noise. This does not classify RF signal strength.": {
+    "en_GB": "Choose a fixed input RMS threshold or a threshold relative to the estimated background noise. This does not classify RF signal strength.",
+    "pt_PT": "Escolhe um limiar RMS fixo ou um limiar relativo ao ruído de fundo estimado. Não mede a força do sinal RF."
+  },
+  "Adaptive mode: upper threshold is estimated noise plus this dB margin. A larger margin requires stronger audio before switching.": {
+    "en_GB": "Adaptive mode: upper threshold is estimated noise plus this dB margin. A larger margin requires stronger audio before switching.",
+    "pt_PT": "Modo adaptativo: o limiar superior é o ruído estimado mais esta margem em dB. Uma margem maior exige áudio mais forte para comutar."
+  },
+  "Background-noise tracking time. Longer values make the baseline rise more slowly; quieter levels are followed faster. Initial speech may bias the baseline.": {
+    "en_GB": "Background-noise tracking time. Longer values make the baseline rise more slowly; quieter levels are followed faster. Initial speech may bias the baseline.",
+    "pt_PT": "Tempo de seguimento do ruído de fundo. Valores maiores fazem a base subir mais lentamente; níveis mais baixos são seguidos mais depressa. Fala presente no arranque pode influenciar a base."
+  },
+  "Power averaging time of the AUTO input detector, before AGC, NR and Leveler. Longer times stabilize readings but can delay transitions. This is separate from meter display smoothing.": {
+    "en_GB": "Power averaging time of the AUTO input detector, before AGC, NR and Leveler. Longer times stabilize readings but can delay transitions. This is separate from meter display smoothing.",
+    "pt_PT": "Tempo de média de potência do detetor AUTO, antes de AGC, NR e Leveler. Valores maiores estabilizam a medição, mas podem atrasar transições. É independente da suavização dos mostradores."
+  },
+  "Leveler input RMS": {
+    "en_GB": "Leveler input RMS",
+    "pt_PT": "Entrada RMS do Leveler"
+  },
+  "Restore defaults for this panel. Audio routes are unchanged.": {
+    "en_GB": "Restore defaults for this panel. Audio routes are unchanged.",
+    "pt_PT": "Restaura os valores deste painel. Não altera os dispositivos de áudio."
+  },
+  "AUTO: first click opens its settings; click again while selected to disable. When disabled, click to enable.": {
+    "en_GB": "AUTO: first click opens its settings; click again while selected to disable. When disabled, click to enable.",
+    "pt_PT": "AUTO: o primeiro clique abre as afinações; outro clique enquanto selecionado desativa. Se estiver desligado, clicar ativa."
+  },
+  "Noise reducer used for lower input levels. NR tabs edit parameters only while AUTO is enabled; click AUTO to resume after OFF.": {
+    "en_GB": "Noise reducer used for lower input levels. NR tabs edit parameters only while AUTO is enabled; click AUTO to resume after OFF.",
+    "pt_PT": "Redutor usado para níveis de entrada baixos. Com AUTO ativo, as abas NR apenas abrem afinações; clicar em AUTO retoma após OFF."
+  },
+  "Show or hide the signal-path diagram. This changes only the display; audio processing continues.": {
+    "en_GB": "Show or hide the signal-path diagram. This changes only the display; audio processing continues.",
+    "pt_PT": "Mostra ou recolhe o fluxograma. Altera apenas a visualização; o processamento de áudio continua."
+  },
+  "Relearn noise": {
+    "pt_PT": "Reaprender ruído",
+    "en_GB": "Relearn noise"
+  },
+  "Soft output gate": {
+    "pt_PT": "Gate suave de saída",
+    "en_GB": "Soft output gate"
+  },
+  "Gate threshold (dBFS)": {
+    "pt_PT": "Limiar do gate (dBFS)",
+    "en_GB": "Gate threshold (dBFS)"
+  },
+  "Gate hold (ms)": {
+    "pt_PT": "Espera do gate (ms)",
+    "en_GB": "Gate hold (ms)"
+  },
+  "Gate attenuation (dB)": {
+    "pt_PT": "Atenuação do gate (dB)",
+    "en_GB": "Gate attenuation (dB)"
+  },
+  "Open": {
+    "pt_PT": "Aberto",
+    "en_GB": "Open"
+  },
+  "Attenuating": {
+    "pt_PT": "A atenuar",
+    "en_GB": "Attenuating"
+  },
+  "Acquiring reference - use a noise-only pause": {
+    "pt_PT": "A observar referência — usar uma pausa com ruído",
+    "en_GB": "Acquiring reference - use a noise-only pause"
+  },
+  "Estimated reference - Relearn during a pause if needed": {
+    "pt_PT": "Referência estimada — reaprender numa pausa se necessário",
+    "en_GB": "Estimated reference - Relearn during a pause if needed"
+  },
+  "Margin too high for the current noise floor": {
+    "pt_PT": "Margem demasiado alta para este nível de ruído",
+    "en_GB": "Margin too high for the current noise floor"
+  },
+  "OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings.": {
+    "pt_PT": "OFF suspende o NR. Clique num filtro para modo manual ou em AUTO para retomar a comutação. Com AUTO ativo, as abas NR abrem apenas as afinações.",
+    "en_GB": "OFF bypasses NR. Click a filter for manual processing, or AUTO to resume automatic switching. While AUTO runs, NR tabs only open settings."
+  },
+  "Rebuild the noise reference from incoming audio. Use a pause with real background noise; digital silence cannot calibrate the radio noise.": {
+    "pt_PT": "Reinicia a estimativa do ruído a partir da entrada. Use uma pausa com ruído de fundo real; silêncio digital não permite calibrar o ruído do rádio.",
+    "en_GB": "Rebuild the noise reference from incoming audio. Use a pause with real background noise; digital silence cannot calibrate the radio noise."
+  },
+  "Enable a gentle stereo-linked output gate after the Leveler. Its detector reads BEFORE the Leveler. This attenuates pauses; it cannot remove hiss underneath speech and may suppress weak CW. Off by default.": {
+    "pt_PT": "Ativa um gate suave de saída estéreo após o Leveler, com deteção ANTES do Leveler. Atenua pausas; não retira sopro por baixo da voz e pode ocultar CW fraco. Desligado por defeito.",
+    "en_GB": "Enable a gentle stereo-linked output gate after the Leveler. Its detector reads BEFORE the Leveler. This attenuates pauses; it cannot remove hiss underneath speech and may suppress weak CW. Off by default."
+  },
+  "Open above this pre-Leveler RMS level. Close below threshold minus hysteresis, after the hold time. Set below the weakest wanted signal.": {
+    "pt_PT": "Abre acima deste nível RMS antes do Leveler. Fecha abaixo do limiar menos a histerese, depois da espera. Ajuste abaixo do sinal mais fraco que pretende ouvir.",
+    "en_GB": "Open above this pre-Leveler RMS level. Close below threshold minus hysteresis, after the hold time. Set below the weakest wanted signal."
+  },
+  "Difference between opening and closing thresholds. Reduces repeated opening near the boundary.": {
+    "pt_PT": "Diferença entre os limiares de abertura e fecho. Evita oscilações junto da fronteira.",
+    "en_GB": "Difference between opening and closing thresholds. Reduces repeated opening near the boundary."
+  },
+  "Keep the output gate open this long after the detector falls below the closing threshold.": {
+    "pt_PT": "Mantém o gate aberto durante este tempo após o nível descer abaixo do limiar de fecho.",
+    "en_GB": "Keep the output gate open this long after the detector falls below the closing threshold."
+  },
+  "Time constant for restoring output when a signal opens the gate. A causal gate cannot recover a masked first transient.": {
+    "pt_PT": "Constante de tempo para recuperar o volume quando o sinal abre o gate. Um gate causal não recupera um início que já foi atenuado.",
+    "en_GB": "Time constant for restoring output when a signal opens the gate. A causal gate cannot recover a masked first transient."
+  },
+  "Time constant for gently attenuating the output after the hold expires.": {
+    "pt_PT": "Constante de tempo para atenuar suavemente a saída depois de terminar a espera.",
+    "en_GB": "Time constant for gently attenuating the output after the hold expires."
+  },
+  "Maximum attenuation during pauses. A finite depth preserves some background instead of hard muting.": {
+    "pt_PT": "Atenuação máxima nas pausas. Uma profundidade finita preserva algum ambiente em vez de cortar totalmente.",
+    "en_GB": "Maximum attenuation during pauses. A finite depth preserves some background instead of hard muting."
+  },
+  "Rolling history length for the lower 10 percent of 50 ms power windows. Quieter pauses update promptly; upward changes are limited to avoid learning speech. Continuous speech alone cannot establish the true background.": {
+    "pt_PT": "Histórico para estimar os 10% mais baixos de janelas de potência de 50 ms. Segue pausas mais baixas rapidamente; limita subidas para evitar aprender a fala. Voz contínua não permite saber o verdadeiro ruído de fundo.",
+    "en_GB": "Rolling history length for the lower 10 percent of 50 ms power windows. Quieter pauses update promptly; upward changes are limited to avoid learning speech. Continuous speech alone cannot establish the true background."
+  },
+  "Gap between strong-entry and weak-return thresholds. In Adaptive mode the effective gap is limited to 75 percent of the margin, keeping the return threshold above the estimated noise floor.": {
+    "pt_PT": "Diferença entre entrada no filtro forte e retorno ao fraco. No Adaptativo limita-se a diferença efetiva a 75% da margem para manter o retorno acima do ruído estimado.",
+    "en_GB": "Gap between strong-entry and weak-return thresholds. In Adaptive mode the effective gap is limited to 75 percent of the margin, keeping the return threshold above the estimated noise floor."
+  },
+  "(test version)": {
+    "pt_PT": "(versão teste)",
+    "en_GB": "(test version)",
+    "fr_FR": "(version de test)",
+    "es_ES": "(versión de prueba)",
+    "de_DE": "(Testversion)",
+    "it_IT": "(versione di prova)",
+    "nl_NL": "(testversie)",
+    "pl_PL": "(wersja testowa)"
+  },
+  "Show or hide settings without changing processing": {
+    "pt_PT": "Mostrar ou esconder afinações sem alterar o processamento",
+    "en_GB": "Show or hide settings without changing processing"
+  },
+  "VU analógico": {
+    "pt_PT": "VU analógico",
+    "en_GB": "Analogue VU",
+    "fr_FR": "VU analogique",
+    "es_ES": "VU analógico",
+    "de_DE": "Analoge VU",
+    "it_IT": "VU analogico",
+    "nl_NL": "Analoge VU",
+    "pl_PL": "VU analogowy"
+  },
+  "VU digital": {
+    "pt_PT": "VU digital",
+    "en_GB": "Digital VU",
+    "fr_FR": "VU numérique",
+    "es_ES": "VU digital",
+    "de_DE": "Digitale VU",
+    "it_IT": "VU digitale",
+    "nl_NL": "Digitale VU",
+    "pl_PL": "VU cyfrowy"
+  },
+  "Só entrada": {
+    "pt_PT": "Só entrada",
+    "en_GB": "Input only",
+    "fr_FR": "Entrée seule",
+    "es_ES": "Solo entrada",
+    "de_DE": "Nur Eingang",
+    "it_IT": "Solo ingresso",
+    "nl_NL": "Alleen ingang",
+    "pl_PL": "Tylko wejście"
+  },
+  "Só saída": {
+    "pt_PT": "Só saída",
+    "en_GB": "Output only",
+    "fr_FR": "Sortie seule",
+    "es_ES": "Solo salida",
+    "de_DE": "Nur Ausgang",
+    "it_IT": "Solo uscita",
+    "nl_NL": "Alleen uitgang",
+    "pl_PL": "Tylko wyjście"
+  },
+  "Entrada e saída": {
+    "pt_PT": "Entrada e saída",
+    "en_GB": "Input and output",
+    "fr_FR": "Entrée et sortie",
+    "es_ES": "Entrada y salida",
+    "de_DE": "Eingang und Ausgang",
+    "it_IT": "Ingresso e uscita",
+    "nl_NL": "Ingang en uitgang",
+    "pl_PL": "Wejście i wyjście"
+  },
+  "Ocultar": {
+    "pt_PT": "Ocultar",
+    "en_GB": "Hide",
+    "fr_FR": "Masquer",
+    "es_ES": "Ocultar",
+    "de_DE": "Ausblenden",
+    "it_IT": "Nascondi",
+    "nl_NL": "Verbergen",
+    "pl_PL": "Ukryj"
+  },
+  "Esconder visualizações": {
+    "pt_PT": "Esconder visualizações",
+    "en_GB": "Hide visualizations",
+    "fr_FR": "Masquer les visualisations",
+    "es_ES": "Ocultar visualizaciones",
+    "de_DE": "Visualisierungen ausblenden",
+    "it_IT": "Nascondi visualizzazioni",
+    "nl_NL": "Visualisaties verbergen",
+    "pl_PL": "Ukryj wizualizacje"
+  },
+  "Barras": {
+    "pt_PT": "Barras",
+    "en_GB": "Bars",
+    "fr_FR": "Barres",
+    "es_ES": "Barras",
+    "de_DE": "Balken",
+    "it_IT": "Barre",
+    "nl_NL": "Balken",
+    "pl_PL": "Słupki"
+  },
+  "Lisas": {
+    "pt_PT": "Lisas",
+    "en_GB": "Solid",
+    "fr_FR": "Continues",
+    "es_ES": "Continuas",
+    "de_DE": "Durchgehend",
+    "it_IT": "Continue",
+    "nl_NL": "Doorlopend",
+    "pl_PL": "Ciągłe"
+  },
+  "Quadrados": {
+    "pt_PT": "Quadrados",
+    "en_GB": "Squares",
+    "fr_FR": "Carrés",
+    "es_ES": "Cuadrados",
+    "de_DE": "Quadrate",
+    "it_IT": "Quadrati",
+    "nl_NL": "Vierkanten",
+    "pl_PL": "Kwadraty"
+  },
+  "Segmentos": {
+    "pt_PT": "Segmentos",
+    "en_GB": "Segments",
+    "fr_FR": "Segments",
+    "es_ES": "Segmentos",
+    "de_DE": "Segmente",
+    "it_IT": "Segmenti",
+    "nl_NL": "Segmenten",
+    "pl_PL": "Segmenty"
+  },
+  "Cores por nível": {
+    "pt_PT": "Cores por nível",
+    "en_GB": "Level colors",
+    "fr_FR": "Couleurs par niveau",
+    "es_ES": "Colores por nivel",
+    "de_DE": "Pegelfarben",
+    "it_IT": "Colori per livello",
+    "nl_NL": "Niveaukleuren",
+    "pl_PL": "Kolory poziomu"
+  },
+  "Waterfall automático": {
+    "pt_PT": "Waterfall automático",
+    "en_GB": "Automatic waterfall",
+    "fr_FR": "Waterfall automatique",
+    "es_ES": "Waterfall automático",
+    "de_DE": "Automatischer Wasserfall",
+    "it_IT": "Waterfall automatico",
+    "nl_NL": "Automatische waterfall",
+    "pl_PL": "Automatyczny wodospad"
+  },
+  "Waterfall mínimo (dBFS)": {
+    "pt_PT": "Waterfall mínimo (dBFS)",
+    "en_GB": "Waterfall minimum (dBFS)",
+    "fr_FR": "Minimum waterfall (dBFS)",
+    "es_ES": "Mínimo waterfall (dBFS)",
+    "de_DE": "Wasserfall-Minimum (dBFS)",
+    "it_IT": "Minimo waterfall (dBFS)",
+    "nl_NL": "Waterfall minimum (dBFS)",
+    "pl_PL": "Minimum wodospadu (dBFS)"
+  },
+  "Waterfall máximo (dBFS)": {
+    "pt_PT": "Waterfall máximo (dBFS)",
+    "en_GB": "Waterfall maximum (dBFS)",
+    "fr_FR": "Maximum waterfall (dBFS)",
+    "es_ES": "Máximo waterfall (dBFS)",
+    "de_DE": "Wasserfall-Maximum (dBFS)",
+    "it_IT": "Massimo waterfall (dBFS)",
+    "nl_NL": "Waterfall maximum (dBFS)",
+    "pl_PL": "Maksimum wodospadu (dBFS)"
+  },
+  "Waterfall: cor de fundo": {
+    "pt_PT": "Waterfall: cor de fundo",
+    "en_GB": "Waterfall: low color",
+    "fr_FR": "Waterfall : couleur basse",
+    "es_ES": "Waterfall: color inferior",
+    "de_DE": "Wasserfall: untere Farbe",
+    "it_IT": "Waterfall: colore basso",
+    "nl_NL": "Waterfall: lage kleur",
+    "pl_PL": "Wodospad: dolny kolor"
+  },
+  "Waterfall: cor dos picos": {
+    "pt_PT": "Waterfall: cor dos picos",
+    "en_GB": "Waterfall: peak color",
+    "fr_FR": "Waterfall : couleur des pics",
+    "es_ES": "Waterfall: color de picos",
+    "de_DE": "Wasserfall: Spitzenfarbe",
+    "it_IT": "Waterfall: colore dei picchi",
+    "nl_NL": "Waterfall: piekkleur",
+    "pl_PL": "Wodospad: kolor szczytów"
+  },
+  "Hold / Hang (ms)": {
+    "pt_PT": "Hold / Hang (ms)",
+    "en_GB": "Hold / Hang (ms)",
+    "fr_FR": "Hold / Hang (ms)",
+    "es_ES": "Hold / Hang (ms)",
+    "de_DE": "Hold / Hang (ms)",
+    "it_IT": "Hold / Hang (ms)",
+    "nl_NL": "Hold / Hang (ms)",
+    "pl_PL": "Hold / Hang (ms)"
+  },
+  "Tempo (s)": {
+    "pt_PT": "Tempo (s)",
+    "en_GB": "Time (s)",
+    "fr_FR": "Temps (s)",
+    "es_ES": "Tiempo (s)",
+    "de_DE": "Zeit (s)",
+    "it_IT": "Tempo (s)",
+    "nl_NL": "Tijd (s)",
+    "pl_PL": "Czas (s)"
+  }
+}

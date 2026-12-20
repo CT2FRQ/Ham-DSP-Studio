@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RCC>
+  <qresource prefix="/i18n">
+    <file alias="pt_PT.qm">Traducoes/pt_PT.qm</file>
+    <file alias="en_GB.qm">Traducoes/en_GB.qm</file>
+    <file alias="fr_FR.qm">Traducoes/fr_FR.qm</file>
+    <file alias="es_ES.qm">Traducoes/es_ES.qm</file>
+    <file alias="de_DE.qm">Traducoes/de_DE.qm</file>
+    <file alias="it_IT.qm">Traducoes/it_IT.qm</file>
+    <file alias="nl_NL.qm">Traducoes/nl_NL.qm</file>
+    <file alias="pl_PL.qm">Traducoes/pl_PL.qm</file>
+  </qresource>
+  <qresource prefix="/flags">
+    <file alias="pt_PT.svg">Traducoes/flags/pt_PT.svg</file>
+    <file alias="en_GB.svg">Traducoes/flags/en_GB.svg</file>
+    <file alias="fr_FR.svg">Traducoes/flags/fr_FR.svg</file>
+    <file alias="es_ES.svg">Traducoes/flags/es_ES.svg</file>
+    <file alias="de_DE.svg">Traducoes/flags/de_DE.svg</file>
+    <file alias="it_IT.svg">Traducoes/flags/it_IT.svg</file>
+    <file alias="nl_NL.svg">Traducoes/flags/nl_NL.svg</file>
+    <file alias="pl_PL.svg">Traducoes/flags/pl_PL.svg</file>
+  </qresource>
+  <qresource prefix="/icons">
+    <file alias="check.svg">Traducoes/flags/check.svg</file>
+    <file alias="up.svg">Traducoes/flags/up.svg</file>
+    <file alias="down.svg">Traducoes/flags/down.svg</file>
+    <file alias="app.png">assets/app.png</file>
+  </qresource>
+</RCC>

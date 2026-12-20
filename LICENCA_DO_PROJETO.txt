@@ -1,0 +1,10 @@
+Ham DSP Studio (antes NR DSP Studio) — integração GPL-2.0-ou-posterior.
+A distribuição combinada com Qt LGPLv3 usa a opção GPL-3.0-ou-posterior permitida pela licença do projeto.
+
+Preservadas as atribuições originais: WDSP e FFTW GPL-2.0-ou-posterior; RNNoise BSD; libspecbleach LGPL-2.1-ou-posterior; PortAudio MIT; Qt 6.12 ligado dinamicamente sob LGPL-3.0, com DLLs substituíveis. Textos de licenças e SBOM Qt incluídos.
+Fontes DSP incluídas; SDK Qt completo necessário para recompilar, disponível no fornecedor.
+Microsoft CRT e componentes DirectX redistribuíveis mantêm as respetivas licenças Microsoft.
+Catálogos de tradução e recursos gráficos simples de bandeiras/check desta integração estão sob a licença do projeto.
+
+
+Gravação V23: libFLAC (BSD Xiph) e LAME 3.100 (LGPL-2.0-ou-posterior), ligados dinamicamente. NRMP3.dll usa um adaptador FFT próprio LGPL-2.0-ou-posterior em vez da FHT original. Fontes completas, avisos, modificações e licenças incluídos; ver docs/MP3_ADAPTATION_V23.md.

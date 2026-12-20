@@ -1,0 +1,8 @@
+* text=auto
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.qm binary
+*.ico binary
+*.png binary
+*.pdf binary
+external/** -text linguist-vendored

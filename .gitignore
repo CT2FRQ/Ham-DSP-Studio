@@ -1,0 +1,26 @@
+# Compilação
+build*/
+*.log
+CMakeUserPresets.json
+.vs/
+# Programa compilado: publicar em Releases, não no repositório
+NR-DSP-Portable/
+Ham-DSP-Studio/
+*.exe
+*.dll
+*.pdb
+*.obj
+# Dados pessoais
+config/
+Gravacoes/
+*.dmp
+session.json
+gravações-audio/
+*.flac
+*.wav
+*.mp3
+build-log.txt
+reports/
+Releases/
+# Modelos do NR3: não são publicados (cada um vai buscá-los)
+rnnoise_weights_*.bin

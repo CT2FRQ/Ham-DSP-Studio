@@ -1,0 +1,3 @@
+# MP3 encoder adaptation
+
+NRMP3.dll uses LAME 3.100 under LGPL-2.0-or-later, linked dynamically. All original source files and license texts are supplied. The original libmp3lame/fft.c contains an old, ambiguous copyright/patent notice and is explicitly excluded from the runtime build. src/lame_fft_clean.c is a new LGPL-2.0-or-later mathematical radix-2 DFT/Hartley adapter. It implements the existing window/transform interface without using the Mayer FHT code. A direct O(N²) DHT oracle verifies long/short windows, impulse, DC, sinusoid and noise. Original archives remain unmodified and SHA-256 pinned. No Waves/Clarity files are used in this build.
