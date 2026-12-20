@@ -4,6 +4,8 @@ Real-time noise reduction for any radio, on a Windows PC. It takes the audio fro
 
 By CT2FRQ. Formerly called NR DSP Studio.
 
+![Ham DSP Studio main window: input and output spectrum, audio chain and the NR5+ controls](docs/screenshot.png)
+
 *Versão em português mais abaixo.*
 
 ## Filters
