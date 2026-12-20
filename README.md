@@ -19,6 +19,12 @@ By CT2FRQ. Formerly called NR DSP Studio.
 
 Also: AUTO switching between two filters by signal-to-noise ratio, automatic and manual notch, SSB tuning correction (manual or automatic, from the audio alone), adaptive noise blanker for repetitive clicks, AGC, RX leveler, gate, IN/OUT recording to WAV, FLAC or MP3, and spectrum displays.
 
+## Requirements
+
+- Windows 10 or 11, 64-bit (x64). Does not run on 32-bit Windows.
+- Any 64-bit Intel or AMD processor. NR5 and NR5+ use AVX2 when available and SSE2 otherwise.
+- Windows on ARM may work through x64 emulation, but it has not been tested.
+
 ## Use
 
 1. Download the ZIP from **Releases**, unzip it anywhere and run `HamDSPStudio.exe`.
@@ -63,6 +69,12 @@ Por CT2FRQ. Antes chamava-se NR DSP Studio.
 | NR5+ | NR5 com mais controlos e memória corrigida | Sinais fracos. Ver [controlos do NR5 e NR5+](docs/CONTROLOS_NR5_NR6.md) |
 
 Inclui também: troca automática entre dois filtros pela relação sinal/ruído (AUTO), notch automático e manual, correção de sintonia SSB (manual ou automática, só pelo áudio), NB adaptativo para estalidos repetitivos, AGC, nivelador, gate, gravação IN/OUT em WAV, FLAC ou MP3 e monitores de espetro.
+
+## Requisitos
+
+- Windows 10 ou 11 de 64 bits (x64). Não corre em Windows de 32 bits.
+- Qualquer processador Intel ou AMD de 64 bits. O NR5 e o NR5+ usam AVX2 quando existe e SSE2 nos outros casos.
+- Windows em ARM pode funcionar por emulação x64, mas não foi testado.
 
 ## Usar
 

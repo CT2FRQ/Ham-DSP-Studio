@@ -24,3 +24,6 @@ reports/
 Releases/
 # Modelos do NR3: não são publicados (cada um vai buscá-los)
 rnnoise_weights_*.bin
+# Notas internas: ficam fora do GitHub (estão em ..\Notas)
+TODO.md
+docs/ANTES_DE_PUBLICAR.md

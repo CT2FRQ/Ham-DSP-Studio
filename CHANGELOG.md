@@ -4,6 +4,7 @@
 
 - **Traduções:** com o idioma em inglês, todos os textos passam a aparecer em inglês: painéis Notch, NB e Sintonia SSB, NR2+, NR5+, AUTO, gravação, definições, avisos e estados. Os textos curtos ficam também em francês, espanhol, alemão, italiano, neerlandês e polaco; as ajudas longas aparecem em inglês nessas línguas.
 - `Traducoes/gerar_traducoes.py` gera os ficheiros de tradução a partir de `catalog.json`.
+- README: requisitos (Windows 10/11 de 64 bits).
 
 ## V2.7.12 (20/12/2026)
 
